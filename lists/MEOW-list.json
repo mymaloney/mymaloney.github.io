@@ -9,7 +9,7 @@
     },
     {
         "card_name": "CU01 Flash Leaper",
-        "number": 51,
+        "number": 24,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -20,11 +20,11 @@
     },
     {
         "card_name": "CR01 Cheetah Charm",
-        "number": 101,
+        "number": 47,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "37"
+        "position": "35"
     },
     {
         "card_name": "e"
@@ -39,7 +39,7 @@
     },
     {
         "card_name": "CU02 Wise Leaper",
-        "number": 52,
+        "number": 25,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -50,11 +50,11 @@
     },
     {
         "card_name": "CR02 Coalition Fanatic",
-        "number": 102,
+        "number": 48,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "38"
+        "position": "36"
     },
     {
         "card_name": "e"
@@ -69,7 +69,7 @@
     },
     {
         "card_name": "CU03 Change of Spots",
-        "number": 53,
+        "number": 26,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -80,11 +80,11 @@
     },
     {
         "card_name": "CR03 Shock",
-        "number": 103,
+        "number": 49,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "157"
+        "position": "67"
     },
     {
         "card_name": "e"
@@ -99,7 +99,7 @@
     },
     {
         "card_name": "CU04 Leap Looter",
-        "number": 54,
+        "number": 27,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -110,11 +110,11 @@
     },
     {
         "card_name": "CR04 Pride Deserter",
-        "number": 104,
+        "number": 50,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "39"
+        "position": "37"
     },
     {
         "card_name": "e"
@@ -129,7 +129,7 @@
     },
     {
         "card_name": "CU05 Leap Opportunist",
-        "number": 55,
+        "number": 28,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -140,11 +140,11 @@
     },
     {
         "card_name": "CR05 Coalition Radical",
-        "number": 105,
+        "number": 51,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "40"
+        "position": "38"
     },
     {
         "card_name": "e"
@@ -159,7 +159,7 @@
     },
     {
         "card_name": "CU06 Mischievous Leaper",
-        "number": 56,
+        "number": 29,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -170,11 +170,11 @@
     },
     {
         "card_name": "CR06 Coalition Engineer",
-        "number": 106,
+        "number": 52,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "41"
+        "position": "39"
     },
     {
         "card_name": "e"
@@ -189,7 +189,7 @@
     },
     {
         "card_name": "CU07 Run Away Together",
-        "number": 57,
+        "number": 30,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -200,11 +200,11 @@
     },
     {
         "card_name": "CR07 Coalition Archer",
-        "number": 107,
+        "number": 53,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "42"
+        "position": "40"
     },
     {
         "card_name": "e"
@@ -219,22 +219,22 @@
     },
     {
         "card_name": "CU08 Rude Interruption",
-        "number": 58,
+        "number": 31,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "160"
+        "position": "69"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR08 Tormenting Voice",
-        "number": 108,
+        "number": 54,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "85"
+        "position": "53"
     },
     {
         "card_name": "e"
@@ -245,26 +245,26 @@
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "163"
+        "position": "72"
     },
     {
         "card_name": "CU09 Leap Scoundrel",
-        "number": 59,
+        "number": 32,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "161"
+        "position": "70"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR09 Recruit the Serfs",
-        "number": 109,
+        "number": 55,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "44"
+        "position": "41"
     },
     {
         "card_name": "e"
@@ -279,7 +279,7 @@
     },
     {
         "card_name": "CU10 The Twiddler",
-        "number": 60,
+        "number": 33,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
@@ -290,11 +290,11 @@
     },
     {
         "card_name": "CR10 Hastemaker",
-        "number": 110,
+        "number": 56,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "164"
+        "position": "73"
     },
     {
         "card_name": "e"
@@ -305,26 +305,26 @@
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "79"
+        "position": "52"
     },
     {
         "card_name": "CU11 Flying Dork",
-        "number": 61,
+        "number": 34,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "138"
+        "position": "57"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR11 Coalition Vanguard",
-        "number": 111,
+        "number": 57,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "45"
+        "position": "42"
     },
     {
         "card_name": "e"
@@ -339,22 +339,22 @@
     },
     {
         "card_name": "CU12 Treeclimber",
-        "number": 62,
+        "number": 35,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "27"
+        "position": "26"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR12 Seize the Hour",
-        "number": 112,
+        "number": 58,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "46"
+        "position": "43"
     },
     {
         "card_name": "e"
@@ -369,22 +369,22 @@
     },
     {
         "card_name": "CU13 Amazing Acrobatics",
-        "number": 63,
+        "number": 36,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "28"
+        "position": "27"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR13 Kindlesparker",
-        "number": 113,
+        "number": 59,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "47"
+        "position": "44"
     },
     {
         "card_name": "e"
@@ -399,22 +399,22 @@
     },
     {
         "card_name": "CU14 Confuscate and Bebother",
-        "number": 64,
+        "number": 37,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "29"
+        "position": "28"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR14 Leap Deserter",
-        "number": 114,
+        "number": 60,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "48"
+        "position": "45"
     },
     {
         "card_name": "e"
@@ -429,22 +429,22 @@
     },
     {
         "card_name": "CU15 Leap Mercenary",
-        "number": 65,
+        "number": 38,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "30"
+        "position": "29"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR15 Coalition Cannonmaster",
-        "number": 115,
+        "number": 61,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "49"
+        "position": "46"
     },
     {
         "card_name": "e"
@@ -459,22 +459,22 @@
     },
     {
         "card_name": "CU16 Words, Words, Words",
-        "number": 66,
+        "number": 39,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "159"
+        "position": "68"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR16 Headsman's Stroke",
-        "number": 116,
+        "number": 62,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "149"
+        "position": "59"
     },
     {
         "card_name": "e"
@@ -489,22 +489,22 @@
     },
     {
         "card_name": "CU17 Leap Outrider",
-        "number": 67,
+        "number": 40,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "165"
+        "position": "74"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR17 Leopard Hunter",
-        "number": 117,
+        "number": 63,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "50"
+        "position": "47"
     },
     {
         "card_name": "e"
@@ -515,26 +515,26 @@
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "162"
+        "position": "71"
     },
     {
         "card_name": "CU18 Bouncy Boy",
-        "number": 68,
+        "number": 41,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "35"
+        "position": "34"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR18 Swaggering Braggart",
-        "number": 118,
+        "number": 64,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "51"
+        "position": "48"
     },
     {
         "card_name": "e"
@@ -545,26 +545,26 @@
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "168"
+        "position": "75"
     },
     {
         "card_name": "CU19 Apprentice Rememberer",
-        "number": 69,
+        "number": 42,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "31"
+        "position": "30"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR19 Thief in the Night",
-        "number": 119,
+        "number": 65,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "52"
+        "position": "49"
     },
     {
         "card_name": "e"
@@ -579,22 +579,22 @@
     },
     {
         "card_name": "CU20 Thief's Stroke",
-        "number": 70,
+        "number": 43,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "151"
+        "position": "61"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR20 Rogue Rememberer",
-        "number": 120,
+        "number": 66,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "172"
+        "position": "76"
     },
     {
         "card_name": "e"
@@ -609,22 +609,22 @@
     },
     {
         "card_name": "CU21 Flinger",
-        "number": 71,
+        "number": 44,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "32"
+        "position": "31"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR21 Handfixer",
-        "number": 121,
+        "number": 67,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "54"
+        "position": "50"
     },
     {
         "card_name": "e"
@@ -635,26 +635,26 @@
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "173"
+        "position": "77"
     },
     {
         "card_name": "CU22 Belated Reinforcement",
-        "number": 72,
+        "number": 45,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "33"
+        "position": "32"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR22 Really Big Cat",
-        "number": 122,
+        "number": 68,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "55"
+        "position": "51"
     },
     {
         "card_name": "e"
@@ -669,22 +669,22 @@
     },
     {
         "card_name": "CU23 Skyskipper",
-        "number": 73,
+        "number": 46,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "34"
+        "position": "33"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CR23 The Violent Majority",
-        "number": 123,
+        "number": 69,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "156"
+        "position": "66"
     },
     {
         "card_name": "e"
@@ -704,11 +704,11 @@
     "a->gold",
     {
         "card_name": "CM01 Bird Counsel",
-        "number": 163,
+        "number": 70,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "148"
+        "position": "58"
     },
     {
         "card_name": "e"
@@ -742,22 +742,22 @@
     },
     {
         "card_name": "CM03 Elder Counsel",
-        "number": 165,
+        "number": 72,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "150"
+        "position": "60"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CM05 Violent Counsel",
-        "number": 167,
+        "number": 74,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "155"
+        "position": "65"
     },
     {
         "card_name": "e"
@@ -779,19 +779,19 @@
     },
     {
         "card_name": "CM02 Coalition Smuggler",
-        "number": 164,
+        "number": 71,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "174"
+        "position": "78"
     },
     {
         "card_name": "CM04 Leap Smuggler",
-        "number": 166,
+        "number": 73,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "175"
+        "position": "79"
     },
     {
         "card_name": "e"
@@ -817,30 +817,30 @@
     "a->land",
     {
         "card_name": "CL04 Pride Cathedral",
-        "number": 171,
+        "number": 78,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "152"
+        "position": "62"
     },
     {
         "card_name": "CL05 Leap Library",
-        "number": 172,
+        "number": 79,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "153"
+        "position": "63"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CL06 Coalition Armory",
-        "number": 173,
+        "number": 80,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "154"
+        "position": "64"
     },
     {
         "card_name": "e"
@@ -862,11 +862,11 @@
     },
     {
         "card_name": "CL02 Sentinel Kopje",
-        "number": 169,
+        "number": 76,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "132"
+        "position": "55"
     },
     {
         "card_name": "e"
@@ -900,22 +900,22 @@
     },
     {
         "card_name": "CL03 Thornwood Kloof",
-        "number": 170,
+        "number": 77,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "131"
+        "position": "54"
     },
     {
         "card_name": "e"
     },
     {
         "card_name": "CL01 Amber Veldt",
-        "number": 168,
+        "number": 75,
         "shape": "normal",
         "set": "MEOW",
         "rotated": false,
-        "position": "133"
+        "position": "56"
     },
     {
         "card_name": "e"

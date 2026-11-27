@@ -328,7 +328,7 @@ Cycling {1}{W} ({1}{W}, Discard this card: Draw a card.)</text>
 			<text>Flash (You may cast this spell any time you could cast an instant.)
 Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 {2}, Sacrifice this creature: Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/18.jpg" num="51">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/18.jpg" num="24">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -346,7 +346,7 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 			<name>CU02 Wise Leaper</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 Whenever you cast a spell on an opponent&apos;s turn, draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/19.jpg" num="52">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/19.jpg" num="25">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -364,7 +364,7 @@ Whenever you cast a spell on an opponent&apos;s turn, draw a card, then discard 
 			<name>CU03 Change of Spots</name>
 			<text>Target creature gets +1/+2 and gains hexproof until end of turn. (That creature can&apos;t be the target of spells or abilities your opponents control.)
 Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/20.jpg" num="53">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/20.jpg" num="26">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -381,7 +381,7 @@ Draw a card.</text>
 			<name>CU04 Leap Looter</name>
 			<text>Pounce {U} (You may cast this spell for {U} if you also return a tapped creature you control to its owner&apos;s hand.)
 When this creature enters, draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/21.jpg" num="54">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/21.jpg" num="27">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -398,7 +398,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU05 Leap Opportunist</name>
 			<text>Whenever you cast your second spell each turn, this creature gains flying until end of turn. (This creature can&apos;t be blocked except by creatures with flying or reach.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/22.jpg" num="55">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/22.jpg" num="28">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -415,7 +415,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU06 Mischievous Leaper</name>
 			<text>Whenever you cast your second spell each turn, draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/23.jpg" num="56">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/23.jpg" num="29">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -432,7 +432,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU07 Run Away Together</name>
 			<text>Choose two target creatures controlled by different players. Return those creatures to their owners&apos; hands.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/24.jpg" num="57">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/24.jpg" num="30">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -448,7 +448,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU10 The Twiddler</name>
 			<text>{1}, {T}: Tap or untap target creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/25.jpg" num="60">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/25.jpg" num="33">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -466,7 +466,7 @@ When this creature enters, draw a card, then discard a card.</text>
 			<name>CU12 Treeclimber</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 Whenever you cast your second spell each turn, up to one target creature you control gains flying until end of turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/27.jpg" num="62">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/26.jpg" num="35">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -485,7 +485,7 @@ Whenever you cast your second spell each turn, up to one target creature you con
 			<text>Choose one or both —
 • Counter target spell.
 • Tap one or two target creatures.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/28.jpg" num="63">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/27.jpg" num="36">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -503,7 +503,7 @@ Whenever you cast your second spell each turn, up to one target creature you con
 			<text>Choose one —
 • Counter target spell unless its controller pays {4}.
 • Draw two cards, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/29.jpg" num="64">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/28.jpg" num="37">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -519,7 +519,7 @@ Whenever you cast your second spell each turn, up to one target creature you con
 		<card>
 			<name>CU15 Leap Mercenary</name>
 			<text>Whenever you draw your second card each turn, this creature gets +2/+0 and gains flying until end of turn. (This creature can&apos;t be blocked except by creatures with flying or reach.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/30.jpg" num="65">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/29.jpg" num="38">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -536,7 +536,7 @@ Whenever you cast your second spell each turn, up to one target creature you con
 		<card>
 			<name>CU19 Apprentice Rememberer</name>
 			<text>When this creature enters, return target instant or sorcery card from your graveyard to your hand.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/31.jpg" num="69">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/30.jpg" num="42">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -554,7 +554,7 @@ Whenever you cast your second spell each turn, up to one target creature you con
 			<name>CU21 Flinger</name>
 			<text>Pounce {2}{U} (You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
 Whenever this creature attacks, return target creature an opponent controls to its owner&apos;s hand.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/32.jpg" num="71">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/31.jpg" num="44">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -573,7 +573,7 @@ Whenever this creature attacks, return target creature an opponent controls to i
 			<text>Flash (You may cast this spell any time you could cast an instant.)
 This creature enters tapped.
 Whenever this creature becomes tapped, draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/33.jpg" num="72">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/32.jpg" num="45">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -591,7 +591,7 @@ Whenever this creature becomes tapped, draw a card, then discard a card.</text>
 			<name>CU23 Skyskipper</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 When this creature enters, exile up to one other target creature and return that card to the battlefield under its owner&apos;s control.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/34.jpg" num="73">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/33.jpg" num="46">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -608,7 +608,7 @@ When this creature enters, exile up to one other target creature and return that
 		<card>
 			<name>CU18 Bouncy Boy</name>
 			<text>Whenever you draw your second card each turn, exile up to one target creature and return that card to the battlefield under its owner&apos;s control.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/35.jpg" num="68">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/34.jpg" num="41">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -627,7 +627,7 @@ When this creature enters, exile up to one other target creature and return that
 			<text>Choose one —
 • Target creature gains haste until end of turn. (That creature can attack and {T} as soon as it comes under your control.)
 • This spell deals 1 damage to any target.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/37.jpg" num="101">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/35.jpg" num="47">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -644,7 +644,7 @@ When this creature enters, exile up to one other target creature and return that
 			<name>CR02 Coalition Fanatic</name>
 			<text>Haste (This creature can attack and {T} as soon as it comes under your control.)
 {T}, Sacrifice this creature: This creature deals 1 damage to any target.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/38.jpg" num="102">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/36.jpg" num="48">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -661,7 +661,7 @@ When this creature enters, exile up to one other target creature and return that
 		<card>
 			<name>CR04 Pride Deserter</name>
 			<text>Whenever you attack with two or more creatures, this creature deals 1 damage to each opponent.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/39.jpg" num="104">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/37.jpg" num="50">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -678,7 +678,7 @@ When this creature enters, exile up to one other target creature and return that
 		<card>
 			<name>CR05 Coalition Radical</name>
 			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/40.jpg" num="105">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/38.jpg" num="51">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -695,7 +695,7 @@ When this creature enters, exile up to one other target creature and return that
 		<card>
 			<name>CR06 Coalition Engineer</name>
 			<text>{T}: Target creature with power 2 or less can&apos;t be blocked this turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/41.jpg" num="106">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/39.jpg" num="52">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -714,7 +714,7 @@ When this creature enters, exile up to one other target creature and return that
 			<text>Reach (This creature can block creatures with flying.)
 {1}, {T}: This creature deals 1 damage to each opponent.
 Whenever you discard a card, untap this creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/42.jpg" num="107">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/40.jpg" num="53">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -731,7 +731,7 @@ Whenever you discard a card, untap this creature.</text>
 		<card>
 			<name>CR09 Recruit the Serfs</name>
 			<text>Soldiers target player controls get +2/+0 until end of turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/44.jpg" num="109">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/41.jpg" num="55">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -748,7 +748,7 @@ Whenever you discard a card, untap this creature.</text>
 			<name>CR11 Coalition Vanguard</name>
 			<text>Haste, trample (This creature can attack and {T} as soon as it comes under your control. This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)
 Discard a card, Sacrifice this creature: Draw two cards.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/45.jpg" num="111">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/42.jpg" num="57">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -767,7 +767,7 @@ Discard a card, Sacrifice this creature: Draw two cards.</text>
 			<text>Choose one —
 • Discard two cards. Draw two cards.
 • Up to two target creatures each get +2/+0 and gain first strike until end of turn. (That creature deals combat damage before creatures without first strike.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/46.jpg" num="112">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/43.jpg" num="58">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -784,7 +784,7 @@ Discard a card, Sacrifice this creature: Draw two cards.</text>
 			<name>CR13 Kindlesparker</name>
 			<text>{T}: This creature deals 1 damage to each opponent.
 Whenever you cast a noncreature spell, untap this creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/47.jpg" num="113">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/44.jpg" num="59">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -802,7 +802,7 @@ Whenever you cast a noncreature spell, untap this creature.</text>
 			<name>CR14 Leap Deserter</name>
 			<text>Reach (This creature can block creatures with flying.)
 Whenever this creature becomes tapped, you may discard a card. If you do, draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/48.jpg" num="114">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/45.jpg" num="60">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -821,7 +821,7 @@ Whenever this creature becomes tapped, you may discard a card. If you do, draw a
 			<text>Whenever you discard one or more cards, this creature deals damage equal to the number of cards you discarded to each opponent.
 Cycling {1}{R} ({1}{R}, Discard this card: Draw a card.)
 When you cycle this card, it deals 1 damage to each opponent.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/49.jpg" num="115">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/46.jpg" num="61">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -839,7 +839,7 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 			<name>CR17 Leopard Hunter</name>
 			<text>Reach (This creature can block creatures with flying.)
 {2}{R}, Discard a card: Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/50.jpg" num="117">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/47.jpg" num="63">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -857,7 +857,7 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 			<name>CR18 Swaggering Braggart</name>
 			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
 When this creature enters, target creature can&apos;t block this turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/51.jpg" num="118">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/48.jpg" num="64">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -874,7 +874,7 @@ When this creature enters, target creature can&apos;t block this turn.</text>
 		<card>
 			<name>CR19 Thief in the Night</name>
 			<text>Whenever you discard a card, add {R}.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/52.jpg" num="119">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/49.jpg" num="65">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -892,7 +892,7 @@ When this creature enters, target creature can&apos;t block this turn.</text>
 			<name>CR21 Handfixer</name>
 			<text>Reach (This creature can block creatures with flying.)
 Discard a card: Draw a card. Activate only once each turn and only as a sorcery.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/54.jpg" num="121">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/50.jpg" num="67">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -911,7 +911,7 @@ Discard a card: Draw a card. Activate only once each turn and only as a sorcery.
 			<text>Trample (This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)
 Cycling {2}{R} ({2}{R}, Discard this card: Draw a card.)
 When you cycle this card, it deals 2 damage to any target.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/55.jpg" num="122">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/51.jpg" num="68">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -929,7 +929,7 @@ When you cycle this card, it deals 2 damage to any target.</text>
 			<name>CW11 Acrobatic Maneuver</name>
 			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control.
 Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/79.jpg" num="11">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/52.jpg" num="11">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -946,7 +946,7 @@ Draw a card.</text>
 			<name>CR08 Tormenting Voice</name>
 			<text>As an additional cost to cast this spell, discard a card.
 Draw two cards.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/85.jpg" num="108">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/53.jpg" num="54">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -964,7 +964,7 @@ Draw two cards.</text>
 			<text>This land enters tapped.
 {T}: Add {U} or {R}.
 {4}, {T}, Sacrifice this land: Return target instant or sorcery card from your graveyard to your hand. Activate only as a sorcery.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/131.jpg" num="170">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/54.jpg" num="77">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -981,7 +981,7 @@ Draw two cards.</text>
 			<text>{3}, Return a tapped creature you control to its owner&apos;s hand: Put this card from your hand onto the battlefield. Activate only as a sorcery.
 This land enters tapped.
 {T}: Add {W} or {U}.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/132.jpg" num="169">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/55.jpg" num="76">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -998,7 +998,7 @@ This land enters tapped.
 			<text>This land enters tapped.
 {T}: Add {R} or {W}.
 Cycling {2} ({2}, Discard this card: Draw a card.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/133.jpg" num="168">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/56.jpg" num="75">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1014,7 +1014,7 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<name>CU11 Flying Dork</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 Whenever you draw your second card each turn, add {U}.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/138.jpg" num="61">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/57.jpg" num="34">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1032,7 +1032,7 @@ Whenever you draw your second card each turn, add {U}.</text>
 			<name>CM01 Bird Counsel</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 When this creature enters, tap target creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/148.jpg" num="163">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/58.jpg" num="70">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1050,7 +1050,7 @@ When this creature enters, tap target creature.</text>
 			<name>CR16 Headsman&apos;s Stroke</name>
 			<text>Pounce {1}{W} (You may cast this spell for {1}{W} if you also return a tapped creature you control to its owner&apos;s hand.)
 This spell deals 4 damage to any target. If this spell was pounced, it can target only a tapped creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/149.jpg" num="116">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/59.jpg" num="62">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1068,7 +1068,7 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 			<text>When this creature enters, choose one —
 • Target creature gets +1/+1 until end of turn.
 • Draw a card, then discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/150.jpg" num="165">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/60.jpg" num="72">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1086,7 +1086,7 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 			<name>CU20 Thief&apos;s Stroke</name>
 			<text>Pounce {1}{R} (You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
 Draw two cards. Then if this spell was pounced, discard two cards.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/151.jpg" num="70">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/61.jpg" num="43">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1104,7 +1104,7 @@ Draw two cards. Then if this spell was pounced, discard two cards.</text>
 			<text>This land enters tapped.
 {T}: Add {W}.
 {1}{W}, {T}, Sacrifice this land: Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/152.jpg" num="171">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/62.jpg" num="78">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1121,7 +1121,7 @@ Draw two cards. Then if this spell was pounced, discard two cards.</text>
 			<text>This land enters tapped.
 {T}: Add {U}.
 {1}{U}, {T}, Sacrifice this land: Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/153.jpg" num="172">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/63.jpg" num="79">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1138,7 +1138,7 @@ Draw two cards. Then if this spell was pounced, discard two cards.</text>
 			<text>This land enters tapped.
 {T}: Add {R}.
 {1}{R}, {T}, Sacrifice this land: Draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/154.jpg" num="173">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/64.jpg" num="80">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1153,7 +1153,7 @@ Draw two cards. Then if this spell was pounced, discard two cards.</text>
 		<card>
 			<name>CM05 Violent Counsel</name>
 			<text></text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/155.jpg" num="167">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/65.jpg" num="74">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1171,7 +1171,7 @@ Draw two cards. Then if this spell was pounced, discard two cards.</text>
 			<name>CR23 The Violent Majority</name>
 			<text>Pounce {2}{R} (You may cast this spell for {2}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
 Menace, trample (This creature can&apos;t be blocked except by two or more creatures. This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/156.jpg" num="123">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/66.jpg" num="69">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1188,7 +1188,7 @@ Menace, trample (This creature can&apos;t be blocked except by two or more creat
 		<card>
 			<name>CR03 Shock</name>
 			<text>This spell deals 2 damage to any target.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/157.jpg" num="103">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/67.jpg" num="49">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1205,7 +1205,7 @@ Menace, trample (This creature can&apos;t be blocked except by two or more creat
 			<name>CU16 Words, Words, Words</name>
 			<text>Pounce {3}{U} (You may cast this spell for {3}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
 Draw three cards. If this spell wasn&apos;t pounced, discard a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/159.jpg" num="66">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/68.jpg" num="39">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1221,7 +1221,7 @@ Draw three cards. If this spell wasn&apos;t pounced, discard a card.</text>
 		<card>
 			<name>CU08 Rude Interruption</name>
 			<text>Counter target spell unless its controller pays {3}.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/160.jpg" num="58">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/69.jpg" num="31">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1238,7 +1238,7 @@ Draw three cards. If this spell wasn&apos;t pounced, discard a card.</text>
 			<name>CU09 Leap Scoundrel</name>
 			<text>Flash (You may cast this spell any time you could cast an instant.)
 When this creature enters, return target creature an opponent controls to its owner&apos;s hand.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/161.jpg" num="59">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/70.jpg" num="32">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1256,7 +1256,7 @@ When this creature enters, return target creature an opponent controls to its ow
 			<name>CW18 Coalition Mediator</name>
 			<text>As long as you control a red permanent, this creature has menace. (This creature can&apos;t be blocked except by two or more creatures.)
 Cycling {R} ({R}, Discard this card: Draw a card.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/162.jpg" num="18">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/71.jpg" num="18">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1273,7 +1273,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>CW09 Big Cat</name>
 			<text></text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/163.jpg" num="9">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/72.jpg" num="9">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1290,7 +1290,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>CR10 Hastemaker</name>
 			<text>{T}: Target creature gains haste until end of turn. (That creature can attack and {T} as soon as it comes under your control.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/164.jpg" num="110">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/73.jpg" num="56">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1308,7 +1308,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 			<name>CU17 Leap Outrider</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 When this creature leaves the battlefield, draw a card.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/165.jpg" num="67">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/74.jpg" num="40">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1326,7 +1326,7 @@ When this creature leaves the battlefield, draw a card.</text>
 			<name>CW19 Leap Mediator</name>
 			<text>Pounce {2}{U} (You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
 As long as you control a blue Cat, this creature has flying. (This creature can&apos;t be blocked except by creatures with flying or reach.)</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/168.jpg" num="19">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/75.jpg" num="19">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1344,7 +1344,7 @@ As long as you control a blue Cat, this creature has flying. (This creature can&
 			<name>CR20 Rogue Rememberer</name>
 			<text>When this creature enters, exile up to one target instant or sorcery card from a graveyard.
 You may cast spells from among cards exiled with this creature.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/172.jpg" num="120">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/76.jpg" num="66">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1362,7 +1362,7 @@ You may cast spells from among cards exiled with this creature.</text>
 			<name>CW22 Swordsman&apos;s Stroke</name>
 			<text>Pounce {1}{U} (You may cast this spell for {1}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
 Exile target creature. If this spell was pounced, return it to the battlefield under its owner&apos;s control.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/173.jpg" num="22">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/77.jpg" num="22">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1379,7 +1379,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 			<name>CM02 Coalition Smuggler</name>
 			<text>Whenever you cast your second spell each turn, add {R}.
 {1}: Add {U} or {W}. Activate only once each turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/174.jpg" num="164">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/78.jpg" num="71">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1397,7 +1397,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 			<name>CM04 Leap Smuggler</name>
 			<text>Whenever you draw your second card each turn, add {U}.
 {1}: Add {R} or {W}. Activate only once each turn.</text>
-			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/175.jpg" num="166">MEOW</set>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/79.jpg" num="73">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
