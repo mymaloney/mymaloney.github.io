@@ -1,4 +1,505 @@
-﻿VERSION 4 CHANGELOG
+﻿VERSION 5 CHANGELOG
+====================
+
+CW10 Pride Outrider added.
+UU13 Thirst for Identity added.
+CU19 Apprentice Rememberer added.
+UU15 Mana Drinker added.
+UR03 Lightning Pounce added.
+CR09 Recruit the Serfs added.
+CR19 Thief in the Night added.
+UR12 Rebuff and Rout added.
+CR21 Handfixer added.
+CR22 Really Big Cat added.
+MW01 Reskar, Prince of Lions added.
+MU01 Lela, Princess of Leopards added.
+MR01 Timok, Prince of Cheetahs added.
+RW01 Growcat added.
+RW02 Drill Sergeant added.
+RW03 End Day added.
+RW04 Flickering Kitty added.
+RW05 Raise the Past added.
+RW06 Split Up added.
+UW01 Kitty Commander added.
+UW02 Helping Hand added.
+UW03 To Arms! added.
+UW04 Big Cat Removal added.
+UW05 Flashcat added.
+UW06 Elected Official added.
+UW07 Pride Healer added.
+UW08 Pride Guardian added.
+UW09 added.
+UW10 Mischievous Kitten added.
+UW11 Bicyclist added.
+UW12 Webber added.
+UW13 Fleet Footwork added.
+UW14 Alliance Cat added.
+CW11 Acrobatic Maneuver added.
+UW16 Stasis Cat added.
+UW17 War Scribe added.
+UW18 Cat Collector added.
+UW19 Claws Out added.
+UW20 Pride Solidarity added.
+RR01 Endseer added.
+RR02 Grassroots Support added.
+RU06 Stepping Stone added.
+UR16 Scoria, Last of the Spendthrifts added.
+RR04 Ball Lightning added.
+RR05 Hand Manager added.
+RR06 Pounce Wheel added.
+UR01 Act Alone added.
+UR02 Pounce Fodder added.
+UR04 Playful Shove added.
+UR05 Summon Up the Blood added.
+UR06 Coalition Usurer added.
+UR07 Brief Aside added.
+UR08 Reckless Wastrel added.
+UR09 Hisser from the Pit added.
+UR11 Breathless Page added.
+UR10 Mindsparker added.
+UR13 Pounce Bump added.
+UR15 Cheetah Bomblayer added.
+UR17 Two-Sworded Duelist added.
+UR18 Hireling Charger added.
+UR19 The Biggest Cat added.
+UR20 empty fields and empty hands added.
+RU01 Leap Librarian added.
+RU02 Leap Loremaster added.
+RU03 Leap Wasp added.
+RU04 Pounce Cancel added.
+RU05 Flash Enabler added.
+UU01 Pouncewave added.
+UU02 Spell Pierce added.
+UU03 Noncreature Reducer added.
+UU04 Gifter added.
+UU05 Tappy Steve added.
+UU07 Defy the Pride added.
+UU08 Defy the Coalition added.
+UU09 Library Dork added.
+UU10 Field Reporter added.
+UU11 Pounce Draw added.
+UU12 Field Looter added.
+UU14 Thrifty Steward added.
+UU16 Swat Away added.
+UU18 Illusory Ambusher added.
+UU17 Raise the Tempest added.
+UU19 Rowdy Research added.
+UU20 Chief Rememberer added.
+UL01 Living Kloof added.
+UL03 Living Kopje added.
+UL02 Living Veldt added.
+UU06 Flying Wizard Cat added.
+UM08 Overhead Elector added.
+UM02 Willing Volunteer added.
+UM03 Conjurer of Cheap Tricks added.
+UM07 Swear Eternal added.
+UM06 Surprise Bureaucrat added.
+UM05 Revealer of Potential added.
+RM01 Voice of the Wise added.
+RM02 Voice of the Cunning added.
+RM03 Voice of the Proud added.
+CR16 Headsman's Stroke added.
+CU20 Thief's Stroke added.
+CM05 Violent Counsel added.
+CR23 The Violent Majority added.
+UR14 Shocking Pouncer added.
+CU17 Leap Outrider added.
+UM01 Goldmane added.
+UW15 Glueman added.
+UM04 Many-Pocketed Hands added.
+UM09 Thundering Legions added.
+RR03 Cutting Wordsmith added.
+CR20 Rogue Rememberer added.
+CW22 Swordsman's Stroke added.
+CM02 Coalition Smuggler added.
+CM04 Leap Smuggler added.
+
+CW10 Goldmane removed.
+CW22 Settle This Like Cats removed.
+CU20 Cat O' War removed.
+CU19 Chief Rememberer removed.
+CR09 Incite the Serfs removed.
+CR16 Catch! removed.
+CR19 Turn of Coat removed.
+CR22 Rebuff and Rout removed.
+CR20 Handfixer removed.
+CR21 Really Big Cat removed.
+CM02 Loyal Masses removed.
+CM04 Well-Armed Courier removed.
+CM05 Savannah Lions is Boros removed.
+CM06 Cat-Owl 2 removed.
+CR23 Headsman's Stroke removed.
+CW11 Kitty Coordinator removed.
+CU17 The Peeker removed.
+
+CW01 Constable of the Watch
+type: Creature — Cat Soldier => Creature — Cat Advisor
+flavor_text: [i]“Rebellious subjects, enemies to peace,
+Profaners of this neighbour-stained steel—“
+-Romeo and Juliet, Act 1, Scene 1[/i] => [i][/i]
+
+CW02 Stalwart Second
+rules_text: {1}, {T}: Target creature gets +1/+1 until end of turn. Activate only as a sorcery. => Whenever you attack with two or more creatures, target attacking creature gets +1/+1 until end of turn.
+flavor_text: [i]“Sweet are the uses of adversity.”
+-As You Like It, Act II, Scene 1[/i] => [i]“Sweet are the uses of adversity.”
+—As You Like It, Act II, Scene 1[/i]
+
+CW03 Proud Instinct
+rules_text: Target creature gets +2/+2 and gains flying and first strike until end of turn. Untap it. [i](That creature can't be blocked except by creatures with flying or reach. That creature deals combat damage before creatures without first strike.)[/i] => Target creature gets +2/+2 and gains first strike until end of turn. Untap it. [i](That creature deals combat damage before creatures without first strike.)[/i]
+Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+flavor_text: [i]“I strike quickly, being moved.”
+-Romeo and Juliet, Act I, Scene 1[/i] => [i]“I strike quickly, being moved.”
+—Romeo and Juliet, Act I, Scene 1[/i]
+
+CW04 Court Cutpurse
+type: Creature — Cat Rogue => Creature — Cat Shaman
+flavor_text: [i]“Change places; and, handy-dandy, which is the justice, which is the thief?”
+-King Lear, Act IV, Scene 6[/i] => [i]“Change places; and, handy-dandy, which is the justice, which is the thief?”
+—King Lear, Act IV, Scene 6[/i]
+
+CW05 Feline Flicker
+rules_text: Pounce {W} [i](You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Exile target creature, then return it to the battlefield under its owner's control. => Pounce {W} [i](You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Exile target creature, then return that card to the battlefield under its owner's control.
+artist: Maloney => 
+
+CW06 Well-Fed Patrician
+type: Creature — Cat Noble => Creature — Cat Advisor
+flavor_text: [i]“Let me have men about me that are fat;
+Sleek-headed men and such as sleep o' nights.”
+-Julius Caesar, Act I, Scene 2[/i] => [i]“Let me have men about me that are fat;
+Sleek-headed men and such as sleep o' nights.”
+—Julius Caesar, Act I, Scene 2[/i]
+
+CW07 Feed the Fields
+flavor_text: [i]“There is thy gold, worse poison to men's souls.”
+-Romeo and Juliet, Act V, Scene 1[/i] => [i]“There is thy gold, worse poison to men's souls.”
+—Romeo and Juliet, Act V, Scene 1[/i]
+
+CW08 Drowsy Watchman
+flavor_text: [i]“We are such stuff as dreams are made on; and our little life is rounded with a sleep.”
+-The Tempest, Act IV, Scene 1[/i] => [i]“We are such stuff as dreams are made on; and our little life is rounded with a sleep.”
+—The Tempest, Act IV, Scene 1[/i]
+
+CW12 Cue-Quick Understudy
+type: Creature — Cat Soldier => Creature — Cat Shaman
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, exile up to one other target creature you control, then return that card to the battlefield under its owner's control.
+
+CW14 Pridelaw Verdict
+flavor_text: [i]“Mercy but murders, pardoning those that kill.”
+-Romeo and Juliet, Act III, Scene 1[/i] => [i]“Mercy but murders, pardoning those that kill.”
+—Romeo and Juliet, Act III, Scene 1[/i]
+
+CW13 Still-Soliciting Eye
+rules_text: Vigilance [i](Attacking doesn't cause this creature to tap.)[/i]
+This creature gets +3/+0 as long as you've cast two or more spells this turn. => Vigilance [i](Attacking doesn't cause this creature to tap.)[/i]
+Whenever you attack with two or more creatures, this creature gets +2/+0 until end of turn.
+flavor_text: [i]“I am as vigilant as a cat to steal cream.”
+-Henry IV, Part 1, Act IV, Scene 2[/i] => [i]“I am as vigilant as a cat to steal cream.”
+—Henry IV, Part 1, Act IV, Scene 2[/i]
+
+CW15 Lurking Captor
+type: Creature — Cat Rogue => Creature — Cat Shaman
+
+CW20 Morale Officer
+flavor_text: [i]“All things are ready, if our minds be so.”
+-Henry V, Act IV, Scene 3[/i] => [i]“All things are ready, if our minds be so.”
+—Henry V, Act IV, Scene 3[/i]
+
+CW16 Muster Sergeant
+type: Creature — Cat Soldier => Creature — Cat Noble
+rules_text: Pounce {2}{W} [i](You may cast this spell for {2}{W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Soldiers you cast cost {1} less to cast. => Pounce {W}{W} [i](You may cast this spell for {W}{W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Soldier spells you cast cost {1} less to cast.
+pt: 3/1 => 2/2
+
+CW23 Pride Protector
+type: Creature — Cat Soldier => Creature — Cat Advisor
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+{W}, {T}: Tap target creature. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+{W}, {T}: Tap target creature.
+Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+
+CU01 Flash Leaper
+type: Creature — Cat Rogue => Creature — Cat Advisor
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{2}, Sacrifice this creature: Draw a card.
+flavor_text: [i]“Love's heralds should be thoughts, 
+Which ten times faster glide than the sun's beams.”
+-Romeo and Juliet, Act II, Scene 5[/i] => [i]“Love's heralds should be thoughts, 
+Which ten times faster glide than the sun's beams.”
+—Romeo and Juliet, Act II, Scene 5[/i]
+
+CU02 Wise Leaper
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{2}{U}: Draw a card, then discard a card. => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+Whenever you cast a spell on an opponent's turn, draw a card, then discard a card.
+flavor_text: [i]“Thou shouldst not have been old till thou hadst been wise.”
+-King Lear, Act I, Scene 5[/i] => [i]“Thou shouldst not have been old till thou hadst been wise.”
+—King Lear, Act I, Scene 5[/i]
+
+CU03 Change of Spots
+rules_text: Target creature gets +1/+2 and gains hexproof until end of turn. [i](This permanent can't be the target of spells or abilities your opponents control.)[/i] => Target creature gets +1/+2 and gains hexproof until end of turn. [i](That creature can't be the target of spells or abilities your opponents control.)[/i]
+Draw a card.
+flavor_text: [i]“We know what we are, but know not what we may be.”
+-Hamlet, Act IV, Scene 5[/i] => [i]“We know what we are, but know not what we may be.”
+—Hamlet, Act IV, Scene 5[/i]
+
+CU04 Leap Looter
+flavor_text: [i]“A snapper-up of unconsidered trifles.”
+-The Winter's Tale, Act IV, Scene 3[/i] => [i]“A snapper-up of unconsidered trifles.”
+—The Winter's Tale, Act IV, Scene 3[/i]
+
+CU05 Leap Opportunist
+type: Creature — Cat Assassin => Creature — Cat Wizard
+rules_text: This creature has flying as long as it's attacking the player with the most life or tied for the most life. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Whenever you cast your second spell each turn, this creature gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+
+CU06 Mischievous Leaper
+type: Creature — Cat Rogue => Creature — Cat Rogue Wizard
+rules_text: Whenever this creature becomes tapped, draw a card, then discard a card. => Whenever you cast your second spell each turn, draw a card, then discard a card.
+flavor_text: [i]“By indirections find directions out.”
+-Hamlet, Act II, Scene 1[/i] => [i]“By indirections find directions out.”
+—Hamlet, Act II, Scene 1[/i]
+pt: 1/2 => 2/2
+
+CU07 Run Away Together
+flavor_text: [i]“Deny thy father and refuse thy name;
+Or, if thou wilt not, be but sworn my love,
+And I'll no longer be a Capulet.”
+-Romeo and Juliet, Act II, Scene 2[/i] => [i]“Deny thy father and refuse thy name;
+Or, if thou wilt not, be but sworn my love,
+And I'll no longer be a Capulet.”
+—Romeo and Juliet, Act II, Scene 2[/i]
+
+CU10 The Twiddler
+rules_text: {T}: Tap or untap target creature you control. => {1}, {T}: Tap or untap target creature.
+flavor_text: [i]“Up and down, up and down, 
+I will lead them up and down.”
+-A Midsummer Night's Dream, Act III, Scene 2[/i] => [i]“Up and down, up and down, 
+I will lead them up and down.”
+—A Midsummer Night's Dream, Act III, Scene 2[/i]
+
+CU12 Treeclimber
+type: Creature — Cat Rogue => Creature — Cat Wizard
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+Whenever you draw your second card each turn, up to one target creature you control gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+Whenever you cast your second spell each turn, up to one target creature you control gains flying until end of turn.
+
+CU14 Confuscate and Bebother
+flavor_text: [i]“Riddling confession finds but riddling shrift.”
+-Romeo and Juliet, Act II, Scene 3[/i] => [i]“Riddling confession finds but riddling shrift.”
+—Romeo and Juliet, Act II, Scene 3[/i]
+
+CU15 Leap Mercenary
+type: Creature — Cat Mercenary => Creature — Cat Rogue
+rules_text: Whenever you draw your second card each turn, this creature gets +3/+3 until end of turn. => Whenever you draw your second card each turn, this creature gets +2/+0 and gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+pt: 2/2 => 3/2
+
+CU21 Flinger
+rules_text: Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+Whenever this creature attacks, another target attacking creature gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+Whenever this creature attacks, return target creature an opponent controls to its owner's hand.
+pt: 2/4 => 3/2
+
+CU22 Belated Reinforcement
+type: Creature — Cat Soldier => Creature — Cat Rogue Advisor
+
+CU23 Skyskipper
+type: Creature — Cat Soldier => Creature — Cat Shaman
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, exile up to one other target creature. Return it to the battlefield under its owner's control at the beginning of the next end step. => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, exile up to one other target creature and return that card to the battlefield under its owner's control.
+
+CU18 Bouncy Boy
+type: Creature — Cat Wizard => Creature — Cat Rogue Shaman
+rules_text: Whenever you draw your second card each turn, exile up to one target creature and return it to the battlefield under its owner's control. => Whenever you draw your second card each turn, exile up to one target creature and return that card to the battlefield under its owner's control.
+
+CR02 Coalition Fanatic
+type: Creature — Cat Soldier => Creature — Cat Scout
+flavor_text: [i]“Tempt not a desperate man.”
+-Romeo and Juliet, Act V, Scene 3[/i] => [i]“Tempt not a desperate man.”
+—Romeo and Juliet, Act V, Scene 3[/i]
+
+CR04 Pride Deserter
+rules_text: {T}: Target creature gains first strike until end of turn. [i](This creature deals combat damage before creatures without first strike.)[/i] => Whenever you attack with two or more creatures, this creature deals 1 damage to each opponent.
+flavor_text: [i]“That sir which serves and seeks for gain, 
+And follows but for form, 
+Will pack when it begins to rain, 
+And leave thee in the storm.”
+-King Lear, Act II, Scene 4[/i] => [i]“That sir which serves and seeks for gain, 
+And follows but for form, 
+Will pack when it begins to rain, 
+And leave thee in the storm.”
+—King Lear, Act II, Scene 4[/i]
+
+CR05 Coalition Radical
+rules_text: Firebreathing [i]({R}: This creature gets +1/+0 until end of turn.)[/i]
+Trample [i](This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i] => Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+flavor_text: [i]“For now, these hot days, is the mad blood stirring.”
+-Romeo and Juliet, Act III, Scene 1[/i] => [i]“For now, these hot days, is the mad blood stirring.”
+—Romeo and Juliet, Act III, Scene 1[/i]
+pt: 1/1 => 2/2
+
+CR06 Coalition Engineer
+type: Creature — Cat Advisor => Creature — Cat Soldier
+flavor_text: [i]“Some Cupid kills with arrows, some with traps.”
+-Much Ado About Nothing, Act III, Scene 1[/i] => [i]“Some Cupid kills with arrows, some with traps.”
+—Much Ado About Nothing, Act III, Scene 1[/i]
+
+CR07 Coalition Archer
+type: Creature — Cat Archer => Creature — Cat Scout Archer
+rules_text: Reach [i](This creature can block creatures with flying.)[/i]
+{1}, {T}: This creature deals 1 damage to target player. => Reach [i](This creature can block creatures with flying.)[/i]
+{1}, {T}: This creature deals 1 damage to each opponent.
+Whenever you discard a card, untap this creature.
+
+CR11 Coalition Vanguard
+type: Creature — Cat Soldier => Creature — Cat Rogue Soldier
+rules_text: Trample [i](This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i]
+Discard a card, Sacrifice this creature: Draw two cards. => Haste, trample [i](This creature can attack and {T} as soon as it comes under your control. This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i]
+Discard a card, Sacrifice this creature: Draw two cards.
+flavor_text: [i]“He that dies pays all debts.”
+-The Tempest, Act III, Scene 2[/i] => [i]“He that dies pays all debts.”
+—The Tempest, Act III, Scene 2[/i]
+
+CR12 Seize the Hour
+rules_text: Choose one —
+• Discard two cards. Draw two cards.
+• Up to two target creatures each get +2/+1 until end of turn. => Choose one —
+• Discard two cards. Draw two cards.
+• Up to two target creatures each get +2/+0 and gain first strike until end of turn. [i](That creature deals combat damage before creatures without first strike.)[/i]
+flavor_text: [i]“There is a tide in the affairs of men, 
+Which, taken at the flood, leads on to fortune.”
+-Julius Caesar, Act IV, Scene 3[/i] => [i]“There is a tide in the affairs of men, 
+Which, taken at the flood, leads on to fortune.”
+—Julius Caesar, Act IV, Scene 3[/i]
+
+CR13 Kindlesparker
+rules_text: {T}: This creature deals 1 damage to target opponent.
+Whenever you cast a noncreature spell, untap this creature. => {T}: This creature deals 1 damage to each opponent.
+Whenever you cast a noncreature spell, untap this creature.
+flavor_text: [i]“Here's my fiddlestick; here's that shall make you dance.”
+-Romeo and Juliet, Act III, Scene 1[/i] => [i]“Here's my fiddlestick; here's that shall make you dance.”
+—Romeo and Juliet, Act III, Scene 1[/i]
+
+CR15 Coalition Cannonmaster
+type: Creature — Cat Wizard => Creature — Cat Scout
+rules_text: Whenever you discard one or more cards, this creature deals that much damage to each opponent.
+Cycling {1}{R} [i]({1}{R}, Discard this card: Draw a card.)[/i]
+When you cycle this card, it deals 1 damage to each opponent. => Whenever you discard one or more cards, this creature deals damage equal to the number of cards you discarded to each opponent.
+Cycling {1}{R} [i]({1}{R}, Discard this card: Draw a card.)[/i]
+When you cycle this card, it deals 1 damage to each opponent.
+pt: 2/3 => 3/2
+
+CR17 Leopard Hunter
+flavor_text: [i]“They have tied me to a stake; I cannot fly, 
+But, bear-like, I must fight the course.”
+-Macbeth, Act V, Scene 7[/i] => [i]“They have tied me to a stake; I cannot fly,
+But, bear-like, I must fight the course.”
+—Macbeth, Act V, Scene 7[/i]
+pt: 4/4 => 4/3
+
+CR18 Swaggering Braggart
+rules_text: Reach [i](This creature can block creatures with flying.)[/i]
+When this creature enters, target creature can't block this turn. => Menace [i](This creature can't be blocked except by two or more creatures.)[/i]
+When this creature enters, target creature can't block this turn.
+
+CR08 Tormenting Voice
+flavor_text: [i]“What devil art thou, that dost torment me thus?
+This torture should be roar'd in dismal hell.”
+-Romeo and Juliet, Act III, Scene 2[/i] => [i]“What devil art thou, that dost torment me thus?
+This torture should be roar'd in dismal hell.”
+—Romeo and Juliet, Act III, Scene 2[/i]
+
+CL03 Thornwood Kloof
+rules_text: This land enters tapped.
+{T}: Add {U} or {R}.
+{4}, {T}, Sacrifice this land: This land deals 2 damage to any target. Draw a card. Activate only as a sorcery. => This land enters tapped.
+{T}: Add {U} or {R}.
+{4}, {T}, Sacrifice this land: Return target instant or sorcery card from your graveyard to your hand. Activate only as a sorcery.
+
+CL02 Sentinel Kopje
+rules_text: This land enters tapped.
+{T}: Add {W} or {U}.
+{4}, {T}, Sacrifice this land: Return target creature to its owner's hand. Draw a card. Activate only as a sorcery. => {3}, Return a tapped creature you control to its owner's hand: Put this card from your hand onto the battlefield. Activate only as a sorcery.
+This land enters tapped.
+{T}: Add {W} or {U}.
+
+CL01 Amber Veldt
+rules_text: This land enters tapped.
+{T}: Add {R} or {W}.
+{4}, {T}, Sacrifice this land: Target creature gains first strike until end of turn. Draw a card. Activate only as a sorcery. [i](That creature deals combat damage before creatures without first strike.)[/i] => This land enters tapped.
+{T}: Add {R} or {W}.
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i]
+
+CU11 Flying Dork
+type: Creature — Cat Wizard => Creature — Cat Rogue
+
+CM01 Bird Counsel
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, tap target permanent. => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, tap target creature.
+
+CM03 Elder Counsel
+type: Creature => Creature — Cat Rogue
+rules_text: When this creature enters, choose one —
+• Target creature gets +1/+1 until end of turn.
+• Surveil 1. [i](Look at the top card of your library. You may put it into your graveyard.)[/i] => When this creature enters, choose one —
+• Target creature gets +1/+1 until end of turn.
+• Draw a card, then discard a card.
+flavor_text: [i]“The oldest hath borne most: we that are young
+Shall never see so much, nor live so long.”
+-King Lear, Act V, Scene 3[/i] => [i]“The oldest hath borne most: we that are young
+Shall never see so much, nor live so long.”
+—King Lear, Act V, Scene 3[/i]
+
+CR03 Shock
+flavor_text: [i]“It is too rash, too unadvised, too sudden;
+Too like the lightning, which doth cease to be
+Ere one can say ‘It lightens.'”
+-Romeo and Juliet, Act II, Scene 2[/i] => [i]“It is too rash, too unadvised, too sudden;
+Too like the lightning, which doth cease to be
+Ere one can say ‘It lightens.'”
+—Romeo and Juliet, Act II, Scene 2[/i]
+
+CU08 Rude Interruption
+rules_text: Counter target spell unless its controller returns a tapped creature they control to its owner's hand. => Counter target spell unless its controller pays {3}.
+
+CU09 Leap Scoundrel
+type: Creature — Cat Rogue => Creature — Cat Advisor
+rules_text: Whenever this creature attacks, you may tap another untapped creature you control. If you do, this creature gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return target creature an opponent controls to its owner's hand.
+
+CW18 Coalition Mediator
+type: Creature — Cat Advisor => Creature — Cat Scout
+rules_text: As long as you control a red permanent, this creature has first strike. [i](This creature deals combat damage before creatures without first strike.)[/i] => As long as you control a red permanent, this creature has menace. [i](This creature can't be blocked except by two or more creatures.)[/i]
+Cycling {R} [i]({R}, Discard this card: Draw a card.)[/i]
+
+CW09 Big Cat
+flavor_text: [i]“Sir, ‘tis my occupation to be plain.”
+-King Lear, Act II, Scene 2[/i] => [i]“Sir, ‘tis my occupation to be plain.”
+—King Lear, Act II, Scene 2[/i]
+
+CR10 Hastemaker
+type: Creature — Cat Advisor => Creature — Cat Soldier
+rules_text: {T}: Target creature gains haste until end of turn. [i](This creature can attack and {T} as soon as it comes under your control.)[/i] => {T}: Target creature gains haste until end of turn. [i](That creature can attack and {T} as soon as it comes under your control.)[/i]
+flavor_text: [i]“Nay, but make haste; the better foot before.”
+-King John, Act IV, Scene 2[/i] => [i]“Nay, but make haste; the better foot before.”
+—King John, Act IV, Scene 2[/i]
+
+CW19 Leap Mediator
+rules_text: As long as you control a blue permanent, this creature has flying. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+As long as you control a blue Cat, this creature has flying. [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+flavor_text: [i]“They'll take suggestion as a cat laps milk.”
+-The Tempest, Act II, Scene 1[/i] => [i][/i]
+artist: Maloney => 
+
+
+VERSION 4 CHANGELOG
 ====================
 
 CW05 Feline Flicker added.
