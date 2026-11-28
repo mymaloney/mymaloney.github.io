@@ -581,7 +581,7 @@
 			}
 		},
 		{
-			"name": "CM01 Bird Counsel",
+			"name": "CZ01 Bird Counsel",
 			"rarity": "common",
 			"mana_cost": "{W/U}",
 			"type": "Creature — Bird Advisor",
@@ -601,7 +601,7 @@
 			}
 		},
 		{
-			"name": "CM03 Elder Counsel",
+			"name": "CZ03 Elder Counsel",
 			"rarity": "common",
 			"mana_cost": "{U/R}",
 			"type": "Creature — Cat Rogue",
@@ -651,7 +651,7 @@
 			}
 		},
 		{
-			"name": "CM05 Violent Counsel",
+			"name": "CZ05 Violent Counsel",
 			"rarity": "common",
 			"mana_cost": "{R/W}",
 			"type": "Creature — Cat Soldier",
@@ -781,7 +781,7 @@
 			}
 		},
 		{
-			"name": "CM02 Coalition Smuggler",
+			"name": "CZ02 Coalition Smuggler",
 			"rarity": "common",
 			"mana_cost": "{R}{W/U}",
 			"type": "Creature — Cat Wizard",
@@ -791,7 +791,7 @@
 			}
 		},
 		{
-			"name": "CM04 Leap Smuggler",
+			"name": "CZ04 Leap Smuggler",
 			"rarity": "common",
 			"mana_cost": "{U}{R/W}",
 			"type": "Creature — Cat Advisor",
@@ -863,14 +863,14 @@
 	8 CL02 Sentinel Kopje
 	8 CL01 Amber Veldt
 	8 CU11 Treeborne Pouncer
-	8 CM01 Bird Counsel
+	8 CZ01 Bird Counsel
 	8 CR16 Headsman’s Stroke
-	8 CM03 Elder Counsel
+	8 CZ03 Elder Counsel
 	8 CU20 Thief’s Stroke
 	8 CL04 Pride Cathedral
 	8 CL05 Leap Library
 	8 CL06 Coalition Armory
-	8 CM05 Violent Counsel
+	8 CZ05 Violent Counsel
 	8 CR23 The Violent Majority
 	8 CR03 Shock
 	8 CU16 Words, Words, Words
@@ -883,8 +883,8 @@
 	8 CW19 Leap Mediator
 	8 CR20 Rogue Rememberer
 	8 CW22 Swordsman’s Stroke
-	8 CM02 Coalition Smuggler
-	8 CM04 Leap Smuggler
+	8 CZ02 Coalition Smuggler
+	8 CZ04 Leap Smuggler
 [common | masterpiece(1)]
 	8 CW01 Constable of the Watch
 	8 CW02 Stalwart Second
@@ -944,14 +944,14 @@
 	8 CL02 Sentinel Kopje
 	8 CL01 Amber Veldt
 	8 CU11 Treeborne Pouncer
-	8 CM01 Bird Counsel
+	8 CZ01 Bird Counsel
 	8 CR16 Headsman’s Stroke
-	8 CM03 Elder Counsel
+	8 CZ03 Elder Counsel
 	8 CU20 Thief’s Stroke
 	8 CL04 Pride Cathedral
 	8 CL05 Leap Library
 	8 CL06 Coalition Armory
-	8 CM05 Violent Counsel
+	8 CZ05 Violent Counsel
 	8 CR23 The Violent Majority
 	8 CR03 Shock
 	8 CU16 Words, Words, Words
@@ -964,8 +964,8 @@
 	8 CW19 Leap Mediator
 	8 CR20 Rogue Rememberer
 	8 CW22 Swordsman’s Stroke
-	8 CM02 Coalition Smuggler
-	8 CM04 Leap Smuggler
+	8 CZ02 Coalition Smuggler
+	8 CZ04 Leap Smuggler
 [foil(1)]
 	12 CW01 Constable of the Watch
 	12 CW02 Stalwart Second
@@ -1025,14 +1025,14 @@
 	12 CL02 Sentinel Kopje
 	12 CL01 Amber Veldt
 	12 CU11 Treeborne Pouncer
-	12 CM01 Bird Counsel
+	12 CZ01 Bird Counsel
 	12 CR16 Headsman’s Stroke
-	12 CM03 Elder Counsel
+	12 CZ03 Elder Counsel
 	12 CU20 Thief’s Stroke
 	12 CL04 Pride Cathedral
 	12 CL05 Leap Library
 	12 CL06 Coalition Armory
-	12 CM05 Violent Counsel
+	12 CZ05 Violent Counsel
 	12 CR23 The Violent Majority
 	12 CR03 Shock
 	12 CU16 Words, Words, Words
@@ -1045,8 +1045,8 @@
 	12 CW19 Leap Mediator
 	12 CR20 Rogue Rememberer
 	12 CW22 Swordsman’s Stroke
-	12 CM02 Coalition Smuggler
-	12 CM04 Leap Smuggler
+	12 CZ02 Coalition Smuggler
+	12 CZ04 Leap Smuggler
 [wildcard(1)]
 	6 CW01 Constable of the Watch
 	6 CW02 Stalwart Second
@@ -1106,14 +1106,14 @@
 	6 CL02 Sentinel Kopje
 	6 CL01 Amber Veldt
 	6 CU11 Treeborne Pouncer
-	6 CM01 Bird Counsel
+	6 CZ01 Bird Counsel
 	6 CR16 Headsman’s Stroke
-	6 CM03 Elder Counsel
+	6 CZ03 Elder Counsel
 	6 CU20 Thief’s Stroke
 	6 CL04 Pride Cathedral
 	6 CL05 Leap Library
 	6 CL06 Coalition Armory
-	6 CM05 Violent Counsel
+	6 CZ05 Violent Counsel
 	6 CR23 The Violent Majority
 	6 CR03 Shock
 	6 CU16 Words, Words, Words
@@ -1126,5 +1126,5 @@
 	6 CW19 Leap Mediator
 	6 CR20 Rogue Rememberer
 	6 CW22 Swordsman’s Stroke
-	6 CM02 Coalition Smuggler
-	6 CM04 Leap Smuggler
+	6 CZ02 Coalition Smuggler
+	6 CZ04 Leap Smuggler

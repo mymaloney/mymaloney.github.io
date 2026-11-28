@@ -1,4 +1,20 @@
-﻿VERSION 13 CHANGELOG
+﻿VERSION 14 CHANGELOG
+====================
+
+CZ01 Bird Counsel added.
+CZ03 Elder Counsel added.
+CZ05 Violent Counsel added.
+CZ02 Coalition Smuggler added.
+CZ04 Leap Smuggler added.
+
+CM01 Bird Counsel removed.
+CM03 Elder Counsel removed.
+CM05 Violent Counsel removed.
+CM02 Coalition Smuggler removed.
+CM04 Leap Smuggler removed.
+
+
+VERSION 13 CHANGELOG
 ====================
 
 CR16 Headsman’s Stroke added.

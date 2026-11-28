@@ -703,7 +703,7 @@
     },
     "a->gold",
     {
-        "card_name": "CM01 Bird Counsel",
+        "card_name": "CZ01 Bird Counsel",
         "number": 59,
         "shape": "normal",
         "set": "MEOW",
@@ -741,7 +741,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CM03 Elder Counsel",
+        "card_name": "CZ03 Elder Counsel",
         "number": 61,
         "shape": "normal",
         "set": "MEOW",
@@ -752,7 +752,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CM05 Violent Counsel",
+        "card_name": "CZ05 Violent Counsel",
         "number": 66,
         "shape": "normal",
         "set": "MEOW",
@@ -778,7 +778,7 @@
         "card_name": "er"
     },
     {
-        "card_name": "CM02 Coalition Smuggler",
+        "card_name": "CZ02 Coalition Smuggler",
         "number": 79,
         "shape": "normal",
         "set": "MEOW",
@@ -786,7 +786,7 @@
         "position": "78"
     },
     {
-        "card_name": "CM04 Leap Smuggler",
+        "card_name": "CZ04 Leap Smuggler",
         "number": 80,
         "shape": "normal",
         "set": "MEOW",

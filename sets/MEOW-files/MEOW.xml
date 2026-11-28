@@ -1033,7 +1033,7 @@ When this creature enters, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CM01 Bird Counsel</name>
+			<name>CZ01 Bird Counsel</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
 When this creature enters, tap target creature.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/58.png" num="59">MEOW</set>
@@ -1068,7 +1068,7 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CM03 Elder Counsel</name>
+			<name>CZ03 Elder Counsel</name>
 			<text>When this creature enters, choose one —
 • Target creature gets +1/+1 until end of turn.
 • Draw a card, then discard a card.</text>
@@ -1155,7 +1155,7 @@ Draw three cards. Then if this spell was pounced, discard three cards.</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CM05 Violent Counsel</name>
+			<name>CZ05 Violent Counsel</name>
 			<text></text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/65.png" num="66">MEOW</set>
 			<prop>
@@ -1380,7 +1380,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CM02 Coalition Smuggler</name>
+			<name>CZ02 Coalition Smuggler</name>
 			<text>Whenever you cast your second spell each turn, add {R}.
 {1}: Add {U} or {W}. Activate only once each turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/78.png" num="79">MEOW</set>
@@ -1398,7 +1398,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CM04 Leap Smuggler</name>
+			<name>CZ04 Leap Smuggler</name>
 			<text>Whenever you draw your second card each turn, add {U}.
 {1}: Add {R} or {W}. Activate only once each turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/79.png" num="80">MEOW</set>

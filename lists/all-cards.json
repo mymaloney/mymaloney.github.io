@@ -1335,7 +1335,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "CM01 Bird Counsel",
+            "card_name": "CZ01 Bird Counsel",
             "color": "WU",
             "rarity": "common",
             "type": "Creature \u2013 Bird Advisor",
@@ -1381,7 +1381,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "CM03 Elder Counsel",
+            "card_name": "CZ03 Elder Counsel",
             "color": "UR",
             "rarity": "common",
             "type": "Creature \u2013 Cat Rogue",
@@ -1496,7 +1496,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "CM05 Violent Counsel",
+            "card_name": "CZ05 Violent Counsel",
             "color": "WR",
             "rarity": "common",
             "type": "Creature \u2013 Cat Soldier",
@@ -1795,7 +1795,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "CM02 Coalition Smuggler",
+            "card_name": "CZ02 Coalition Smuggler",
             "color": "WUR",
             "rarity": "common",
             "type": "Creature \u2013 Cat Wizard",
@@ -1818,7 +1818,7 @@
             "v_mana": ""
         },
         {
-            "card_name": "CM04 Leap Smuggler",
+            "card_name": "CZ04 Leap Smuggler",
             "color": "WUR",
             "rarity": "common",
             "type": "Creature \u2013 Cat Advisor",

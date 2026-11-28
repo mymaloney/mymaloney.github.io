@@ -1226,7 +1226,7 @@
             "notes": "!tag flash\n!tag etb\n!tag tapper-creature\n!tag untap\n!tag card-draw\n!tag discard-outlet\n!tag small"
         },
         {
-            "card_name": "CM01 Bird Counsel",
+            "card_name": "CZ01 Bird Counsel",
             "color": "WU",
             "rarity": "common",
             "type": "Creature \u2014 Bird Advisor",
@@ -1268,7 +1268,7 @@
             "notes": "!tag spot-removal\n!tag tap-hate"
         },
         {
-            "card_name": "CM03 Elder Counsel",
+            "card_name": "CZ03 Elder Counsel",
             "color": "UR",
             "rarity": "common",
             "type": "Creature \u2014 Cat Rogue",
@@ -1373,7 +1373,7 @@
             "notes": "!tag card-draw"
         },
         {
-            "card_name": "CM05 Violent Counsel",
+            "card_name": "CZ05 Violent Counsel",
             "color": "WR",
             "rarity": "common",
             "type": "Creature \u2014 Cat Soldier",
@@ -1646,7 +1646,7 @@
             "notes": "!tag spot-removal\n!tag flicker"
         },
         {
-            "card_name": "CM02 Coalition Smuggler",
+            "card_name": "CZ02 Coalition Smuggler",
             "color": "WUR",
             "rarity": "common",
             "type": "Creature \u2014 Cat Wizard",
@@ -1667,7 +1667,7 @@
             "notes": "!tag second-spell\n!tag mana\n!tag small"
         },
         {
-            "card_name": "CM04 Leap Smuggler",
+            "card_name": "CZ04 Leap Smuggler",
             "color": "WUR",
             "rarity": "common",
             "type": "Creature \u2014 Cat Advisor",
@@ -1688,5 +1688,5 @@
             "notes": "!tag second-draw\n!tag mana\n!tag small"
         }
     ],
-    "version": 13
+    "version": 14
 }
