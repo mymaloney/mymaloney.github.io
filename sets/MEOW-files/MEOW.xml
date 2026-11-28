@@ -731,7 +731,7 @@ Whenever you discard a card, untap this creature.</text>
 		</card>
 		<card>
 			<name>CR09 Recruit the Serfs</name>
-			<text>Soldiers target player controls get +2/+0 until end of turn.</text>
+			<text>Up to two target creatures each get +2/+0 until end of turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/41.png" num="42">MEOW</set>
 			<prop>
 				<layout>normal</layout>

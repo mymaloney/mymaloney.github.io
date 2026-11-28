@@ -1,4 +1,31 @@
-﻿VERSION 14 CHANGELOG
+﻿VERSION 15 CHANGELOG
+====================
+
+
+
+CW05 Feline Flicker
+artist:  => Maloney
+
+CW10 Pride Outrider
+artist:  => Maloney
+
+CR09 Recruit the Serfs
+rules_text: Soldiers target player controls get +2/+0 until end of turn. => Up to two target creatures each get +2/+0 until end of turn.
+
+CW11 Acrobatic Maneuver
+artist:  => Maloney
+
+CU20 Thief’s Stroke
+artist:  => Maloney
+
+CU17 Leap Outrider
+artist:  => Maloney
+
+CW19 Leap Mediator
+artist:  => Maloney
+
+
+VERSION 14 CHANGELOG
 ====================
 
 CZ01 Bird Counsel added.
