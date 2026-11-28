@@ -1,4 +1,331 @@
-﻿VERSION 12 CHANGELOG
+﻿VERSION 13 CHANGELOG
+====================
+
+CR16 Headsman’s Stroke added.
+CU20 Thief’s Stroke added.
+CW22 Swordsman’s Stroke added.
+
+CR16 Headsman's Stroke removed.
+CU20 Thief's Stroke removed.
+CW22 Swordsman's Stroke removed.
+
+CW01 Constable of the Watch
+
+CW02 Stalwart Second
+
+CW03 Proud Instinct
+
+CW04 Court Cutpurse
+
+CW05 Feline Flicker
+rules_text: Pounce {W} [i](You may cast this spell for {W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Exile target creature, then return that card to the battlefield under its owner's control. => Pounce {W} [i](You may cast this spell for {W} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Exile target creature, then return that card to the battlefield under its owner’s control.
+
+CW06 Well-Fed Patrician
+flavor_text: [i]“Let me have men about me that are fat;
+Sleek-headed men and such as sleep o' nights.”
+—Julius Caesar, Act I, Scene 2[/i] => [i]“Let me have men about me that are fat;
+Sleek-headed men and such as sleep o’ nights.”
+—Julius Caesar, Act I, Scene 2[/i]
+
+CW07 Feed the Fields
+flavor_text: [i]“There is thy gold, worse poison to men's souls.”
+—Romeo and Juliet, Act V, Scene 1[/i] => [i]“There is thy gold, worse poison to men’s souls.”
+—Romeo and Juliet, Act V, Scene 1[/i]
+
+CW08 Drowsy Watchman
+
+CW12 Cue-Quick Understudy
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, exile up to one other target creature you control, then return that card to the battlefield under its owner's control. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, exile up to one other target creature you control, then return that card to the battlefield under its owner’s control.
+
+CW10 Pride Outrider
+rules_text: Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+When you cycle this card, tap target creature. It doesn't untap during its controller's next untap step. => Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+When you cycle this card, tap target creature. It doesn’t untap during its controller’s next untap step.
+
+CW14 Pridelaw Verdict
+
+CW13 Still-Soliciting Eye
+rules_text: Vigilance [i](Attacking doesn't cause this creature to tap.)[/i]
+Whenever you attack with two or more creatures, this creature gets +2/+0 until end of turn. => Vigilance [i](Attacking doesn’t cause this creature to tap.)[/i]
+Whenever you attack with two or more creatures, this creature gets +2/+0 until end of turn.
+
+CW15 Lurking Captor
+
+CW20 Morale Officer
+
+CW16 Muster Sergeant
+rules_text: Pounce {W}{W} [i](You may cast this spell for {W}{W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Soldier spells you cast cost {1} less to cast. => Pounce {W}{W} [i](You may cast this spell for {W}{W} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Soldier spells you cast cost {1} less to cast.
+
+CW17 Rousing Returner
+
+CW21 Return
+rules_text: Pounce {2}{W} [i](You may cast this spell for {2}{W} if you also return a tapped creature you control to its owner's hand.)[/i]
+Return target creature card from your graveyard to the battlefield. => Pounce {2}{W} [i](You may cast this spell for {2}{W} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Return target creature card from your graveyard to the battlefield.
+
+CW23 Pride Protector
+
+CU01 Flash Leaper
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{2}, Sacrifice this creature: Draw a card. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+{2}, Sacrifice this creature: Draw a card.
+flavor_text: [i]“Love's heralds should be thoughts, 
+Which ten times faster glide than the sun's beams.”
+—Romeo and Juliet, Act II, Scene 5[/i] => [i]“Love’s heralds should be thoughts,
+Which ten times faster glide than the sun’s beams.”
+—Romeo and Juliet, Act II, Scene 5[/i]
+
+CU02 Wise Leaper
+rules_text: {1}{U}, {T}: Target creature gains flying until end of turn. [i](That creature can't be blocked except by creatures with flying or reach.)[/i] => {1}{U}, {T}: Target creature gains flying until end of turn. [i](That creature can’t be blocked except by creatures with flying or reach.)[/i]
+
+CU03 Change of Spots
+rules_text: Target creature gets +1/+2 and gains hexproof until end of turn. [i](That creature can't be the target of spells or abilities your opponents control.)[/i]
+Draw a card. => Target creature gets +1/+2 and gains hexproof until end of turn. [i](That creature can’t be the target of spells or abilities your opponents control.)[/i]
+Draw a card.
+
+CU04 Leap Looter
+rules_text: Pounce {U} [i](You may cast this spell for {U} if you also return a tapped creature you control to its owner's hand.)[/i]
+When this creature enters, draw a card, then discard a card. => Pounce {U} [i](You may cast this spell for {U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+When this creature enters, draw a card, then discard a card.
+flavor_text: [i]“A snapper-up of unconsidered trifles.”
+—The Winter's Tale, Act IV, Scene 3[/i] => [i]“A snapper-up of unconsidered trifles.”
+—The Winter’s Tale, Act IV, Scene 3[/i]
+
+CU05 Leap Opportunist
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{U}, {T}: Draw a card, then discard a card. => Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+{1}{U}, {T}: Draw a card, then discard a card.
+
+CU06 Mischievous Leaper
+
+CU07 Run Away Together
+rules_text: Choose two target creatures controlled by different players. Return those creatures to their owners' hands. => Choose two target creatures controlled by different players. Return those creatures to their owners’ hands.
+flavor_text: [i]“Deny thy father and refuse thy name;
+Or, if thou wilt not, be but sworn my love,
+And I'll no longer be a Capulet.”
+—Romeo and Juliet, Act II, Scene 2[/i] => [i]“Deny thy father and refuse thy name;
+Or, if thou wilt not, be but sworn my love,
+And I’ll no longer be a Capulet.”
+—Romeo and Juliet, Act II, Scene 2[/i]
+
+CU10 The Twiddler
+flavor_text: [i]“Up and down, up and down, 
+I will lead them up and down.”
+—A Midsummer Night's Dream, Act III, Scene 2[/i] => [i]“Up and down, up and down,
+I will lead them up and down.”
+—A Midsummer Night’s Dream, Act III, Scene 2[/i]
+
+CU12 Flying Dork
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{T}: Add {U}. Spend this mana only to cast an instant or sorcery spell.
+{1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell. => Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+{T}: Add {U}. Spend this mana only to cast an instant or sorcery spell.
+{1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.
+
+CU13 Amazing Acrobatics
+
+CU14 Confuscate and Bebother
+
+CU15 Leap Mercenary
+rules_text: Whenever you draw your second card each turn, this creature gets +2/+0 and gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Whenever you draw your second card each turn, this creature gets +2/+0 and gains flying until end of turn. [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+
+CU19 Apprentice Rememberer
+
+CU21 Flinger
+rules_text: Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+Whenever this creature attacks, return target creature an opponent controls to its owner's hand. => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Whenever this creature attacks, return up to one target creature to its owner’s hand.
+
+CU22 Belated Reinforcement
+
+CU23 Skyskipper
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, exile up to one other target creature and return that card to the battlefield under its owner's control. => Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, exile up to one other target creature and return that card to the battlefield under its owner’s control.
+
+CU18 Bouncy Boy
+rules_text: Whenever you draw your second card each turn, exile up to one target creature and return that card to the battlefield under its owner's control. => Whenever you draw your second card each turn, exile up to one target creature and return that card to the battlefield under its owner’s control.
+
+CR01 Cheetah Charm
+
+CR02 Coalition Fanatic
+
+CR04 Pride Deserter
+flavor_text: [i]“That sir which serves and seeks for gain, 
+And follows but for form, 
+Will pack when it begins to rain, 
+And leave thee in the storm.”
+—King Lear, Act II, Scene 4[/i] => [i]“That sir which serves and seeks for gain,
+And follows but for form,
+Will pack when it begins to rain,
+And leave thee in the storm.”
+—King Lear, Act II, Scene 4[/i]
+
+CR05 Coalition Radical
+
+CR06 Coalition Engineer
+rules_text: {T}: Target creature with power 2 or less can't be blocked this turn. => {T}: Target creature with power 2 or less can’t be blocked this turn.
+
+CR07 Coalition Archer
+
+CR09 Recruit the Serfs
+
+CR11 Coalition Vanguard
+rules_text: Haste, trample [i](This creature can attack and {T} as soon as it comes under your control. This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i]
+Discard a card, Sacrifice this creature: Draw two cards. => Haste, trample [i](This creature can attack and {T} as soon as it comes under your control. This creature can deal excess combat damage to the player or planeswalker it’s attacking.)[/i]
+Discard a card, Sacrifice this creature: Draw two cards.
+
+CR12 Seize the Hour
+flavor_text: [i]“There is a tide in the affairs of men, 
+Which, taken at the flood, leads on to fortune.”
+—Julius Caesar, Act IV, Scene 3[/i] => [i]“There is a tide in the affairs of men,
+Which, taken at the flood, leads on to fortune.”
+—Julius Caesar, Act IV, Scene 3[/i]
+
+CR13 Kindlesparker
+flavor_text: [i]“Here's my fiddlestick; here's that shall make you dance.”
+—Romeo and Juliet, Act III, Scene 1[/i] => [i]“Here’s my fiddlestick; here’s that shall make you dance.”
+—Romeo and Juliet, Act III, Scene 1[/i]
+
+CR14 Leap Deserter
+
+CR15 Coalition Cannonmaster
+
+CR17 Leopard Hunter
+
+CR18 Swaggering Braggart
+rules_text: Menace [i](This creature can't be blocked except by two or more creatures.)[/i]
+When this creature enters, target creature can't block this turn. => Menace [i](This creature can’t be blocked except by two or more creatures.)[/i]
+When this creature enters, target creature can’t block this turn.
+
+CR19 Thief in the Night
+
+CR21 Handfixer
+
+CR22 Really Big Cat
+rules_text: Trample [i](This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i]
+Cycling {2}{R} [i]({2}{R}, Discard this card: Draw a card.)[/i]
+When you cycle this card, it deals 2 damage to any target. => Trample [i](This creature can deal excess combat damage to the player or planeswalker it’s attacking.)[/i]
+Cycling {2}{R} [i]({2}{R}, Discard this card: Draw a card.)[/i]
+When you cycle this card, it deals 2 damage to any target.
+
+CW11 Acrobatic Maneuver
+rules_text: Exile target creature you control, then return that card to the battlefield under its owner's control.
+Draw a card. => Exile target creature you control, then return that card to the battlefield under its owner’s control.
+Draw a card.
+
+CR08 Tormenting Voice
+flavor_text: [i]“What devil art thou, that dost torment me thus?
+This torture should be roar'd in dismal hell.”
+—Romeo and Juliet, Act III, Scene 2[/i] => [i]“What devil art thou, that dost torment me thus?
+This torture should be roar’d in dismal hell.”
+—Romeo and Juliet, Act III, Scene 2[/i]
+
+CL03 Thornwood Kloof
+rules_text: This land enters tapped.
+{T}: Add {U} or {R}.
+{4}, {T}, Sacrifice this land: Return target instant or sorcery card from your graveyard to your hand. Activate only as a sorcery. => This land enters tapped.
+{T}: Add {U} or {R}.
+{3}{R}, {T}, Sacrifice this land: This land deals 1 damage to any target. Draw a card.
+
+CL02 Sentinel Kopje
+rules_text: {3}, Return a tapped creature you control to its owner's hand: Put this card from your hand onto the battlefield. Activate only as a sorcery.
+This land enters tapped.
+{T}: Add {W} or {U}. => This land enters tapped.
+{T}: Add {W} or {U}.
+{3}{U}, {T}, Sacrifice this land: Return up to one target creature you control to its owner's hand. Draw a card.
+
+CL01 Amber Veldt
+rules_text: This land enters tapped.
+{T}: Add {R} or {W}.
+Cycling {2} [i]({2}, Discard this card: Draw a card.)[/i] => This land enters tapped.
+{T}: Add {R} or {W}.
+{3}{W}, {T}, Sacrifice this land: Target creature gets +1/+1 and first strike until end of turn. Draw a card.
+
+CU11 Treeborne Pouncer
+
+CM01 Bird Counsel
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, tap target creature. => Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+When this creature enters, tap target creature.
+
+CM03 Elder Counsel
+
+CL04 Pride Cathedral
+
+CL05 Leap Library
+
+CL06 Coalition Armory
+
+CM05 Violent Counsel
+
+CR23 The Violent Majority
+rules_text: Pounce {2}{R} [i](You may cast this spell for {2}{R} if you also return a tapped creature you control to its owner's hand.)[/i]
+Menace, trample [i](This creature can't be blocked except by two or more creatures. This creature can deal excess combat damage to the player or planeswalker it's attacking.)[/i] => Pounce {2}{R} [i](You may cast this spell for {2}{R} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Menace, trample [i](This creature can’t be blocked except by two or more creatures. This creature can deal excess combat damage to the player or planeswalker it’s attacking.)[/i]
+
+CR03 Shock
+flavor_text: [i]“It is too rash, too unadvised, too sudden;
+Too like the lightning, which doth cease to be
+Ere one can say ‘It lightens.'”
+—Romeo and Juliet, Act II, Scene 2[/i] => [i]“It is too rash, too unadvised, too sudden;
+Too like the lightning, which doth cease to be
+Ere one can say ‘It lightens.’”
+—Romeo and Juliet, Act II, Scene 2[/i]
+
+CU16 Words, Words, Words
+rules_text: Pounce {3}{U} [i](You may cast this spell for {3}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+Draw three cards. If this spell wasn't pounced, discard a card. => Pounce {3}{U} [i](You may cast this spell for {3}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Draw three cards. If this spell wasn’t pounced, discard a card.
+
+CU08 Rude Interruption
+
+CU09 Leap Scoundrel
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return target creature to its owner's hand. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return up to one target creature to its owner’s hand.
+
+CW18 Coalition Mediator
+rules_text: As long as you control a red permanent, this creature has menace. [i](This creature can't be blocked except by two or more creatures.)[/i]
+Cycling {R} [i]({R}, Discard this card: Draw a card.)[/i] => As long as you control a red permanent, this creature has menace. [i](This creature can’t be blocked except by two or more creatures.)[/i]
+Cycling {R} [i]({R}, Discard this card: Draw a card.)[/i]
+
+CW09 Big Cat
+rules_text: Pounce {1}{W} [i](You may cast this spell for {1}{W} if you also return a tapped creature you control to its owner's hand.)[/i] => Pounce {1}{W} [i](You may cast this spell for {1}{W} if you also return a tapped creature you control to its owner’s hand.)[/i]
+
+CR10 Hastemaker
+
+CU17 Leap Outrider
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{U}, {T}, Discard a card: Return target permanent you control to its owner's hand. => Flying [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+{U}, {T}, Discard a card: Return target permanent you control to its owner’s hand.
+
+CW19 Leap Mediator
+rules_text: Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner's hand.)[/i]
+As long as you control a blue Cat, this creature has flying. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+As long as you control a blue Cat, this creature has flying. [i](This creature can’t be blocked except by creatures with flying or reach.)[/i]
+
+CR20 Rogue Rememberer
+artist:  => Maloney
+
+CM02 Coalition Smuggler
+cost: {WU}{R} => {R}{WU}
+artist:  => Maloney
+
+CM04 Leap Smuggler
+cost: {RW}{U} => {U}{RW}
+artist:  => Maloney
+
+
+VERSION 12 CHANGELOG
 ====================
 
 CU12 Flying Dork added.

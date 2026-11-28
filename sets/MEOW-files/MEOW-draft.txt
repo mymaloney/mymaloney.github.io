@@ -2,884 +2,1129 @@
 	[
 		{
 			"name": "CW01 Constable of the Watch",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Advisor",
 			"collector_number": "1",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/0.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/0.png"
 			}
 		},
 		{
 			"name": "CW02 Stalwart Second",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Soldier",
 			"collector_number": "2",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/1.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/1.png"
 			}
 		},
 		{
 			"name": "CW03 Proud Instinct",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "3",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/2.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/2.png"
 			}
 		},
 		{
 			"name": "CW04 Court Cutpurse",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Shaman",
 			"collector_number": "4",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/3.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/3.png"
 			}
 		},
 		{
 			"name": "CW05 Feline Flicker",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "5",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/4.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/4.png"
 			}
 		},
 		{
 			"name": "CW06 Well-Fed Patrician",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Soldier Advisor",
 			"collector_number": "6",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/5.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/5.png"
 			}
 		},
 		{
 			"name": "CW07 Feed the Fields",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "7",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/6.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/6.png"
 			}
 		},
 		{
 			"name": "CW08 Drowsy Watchman",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Soldier",
 			"collector_number": "8",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/7.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/7.png"
 			}
 		},
 		{
 			"name": "CW12 Cue-Quick Understudy",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "12",
+			"collector_number": "9",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/8.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/8.png"
 			}
 		},
 		{
 			"name": "CW10 Pride Outrider",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Creature — Cat Scout Advisor",
 			"collector_number": "10",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/9.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/9.png"
 			}
 		},
 		{
 			"name": "CW14 Pridelaw Verdict",
-			"rarity": "special",
-			"mana_cost": "{2}{W}",
-			"type": "Instant",
-			"collector_number": "14",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/10.jpg"
-			}
-		},
-		{
-			"name": "CW13 Still-Soliciting Eye",
-			"rarity": "special",
-			"mana_cost": "{2}{W}",
-			"type": "Creature — Cat Soldier",
-			"collector_number": "13",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/11.jpg"
-			}
-		},
-		{
-			"name": "CW15 Lurking Captor",
-			"rarity": "special",
-			"mana_cost": "{2}{W}",
-			"type": "Creature — Cat Shaman",
-			"collector_number": "15",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/12.jpg"
-			}
-		},
-		{
-			"name": "CW20 Morale Officer",
-			"rarity": "special",
-			"mana_cost": "{3}{W}",
-			"type": "Creature — Cat Soldier",
-			"collector_number": "20",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/13.jpg"
-			}
-		},
-		{
-			"name": "CW16 Muster Sergeant",
-			"rarity": "special",
-			"mana_cost": "{3}{W}",
-			"type": "Creature — Cat Noble",
-			"collector_number": "16",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/14.jpg"
-			}
-		},
-		{
-			"name": "CW17 Rousing Returner",
-			"rarity": "special",
-			"mana_cost": "{3}{W}",
-			"type": "Creature — Cat Shaman",
-			"collector_number": "17",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/15.jpg"
-			}
-		},
-		{
-			"name": "CW21 Return",
-			"rarity": "special",
-			"mana_cost": "{4}{W}",
-			"type": "Sorcery",
-			"collector_number": "21",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/16.jpg"
-			}
-		},
-		{
-			"name": "CW23 Pride Protector",
-			"rarity": "special",
-			"mana_cost": "{4}{W}",
-			"type": "Creature — Cat Advisor",
-			"collector_number": "23",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/17.jpg"
-			}
-		},
-		{
-			"name": "CU01 Flash Leaper",
-			"rarity": "special",
-			"mana_cost": "{U}",
-			"type": "Creature — Cat Advisor",
-			"collector_number": "24",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/18.jpg"
-			}
-		},
-		{
-			"name": "CU02 Wise Leaper",
-			"rarity": "special",
-			"mana_cost": "{U}",
-			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "25",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/19.jpg"
-			}
-		},
-		{
-			"name": "CU03 Change of Spots",
-			"rarity": "special",
-			"mana_cost": "{U}",
-			"type": "Instant",
-			"collector_number": "26",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/20.jpg"
-			}
-		},
-		{
-			"name": "CU04 Leap Looter",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "27",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/21.jpg"
-			}
-		},
-		{
-			"name": "CU05 Leap Opportunist",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "28",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/22.jpg"
-			}
-		},
-		{
-			"name": "CU06 Mischievous Leaper",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Rogue Wizard",
-			"collector_number": "29",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/23.jpg"
-			}
-		},
-		{
-			"name": "CU07 Run Away Together",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Instant",
-			"collector_number": "30",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/24.jpg"
-			}
-		},
-		{
-			"name": "CU10 The Twiddler",
-			"rarity": "special",
-			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Advisor",
-			"collector_number": "33",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/25.jpg"
-			}
-		},
-		{
-			"name": "CU12 Flying Dork",
-			"rarity": "special",
-			"mana_cost": "{2}{U}",
-			"type": "Creature — Cat Wizard",
-			"collector_number": "35",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/26.jpg"
-			}
-		},
-		{
-			"name": "CU13 Amazing Acrobatics",
-			"rarity": "special",
-			"mana_cost": "{1}{U}{U}",
-			"type": "Instant",
-			"collector_number": "36",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/27.jpg"
-			}
-		},
-		{
-			"name": "CU14 Confuscate and Bebother",
-			"rarity": "special",
-			"mana_cost": "{1}{U}{U}",
-			"type": "Instant",
-			"collector_number": "37",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/28.jpg"
-			}
-		},
-		{
-			"name": "CU15 Leap Mercenary",
-			"rarity": "special",
-			"mana_cost": "{2}{U}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "38",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/29.jpg"
-			}
-		},
-		{
-			"name": "CU19 Apprentice Rememberer",
-			"rarity": "special",
-			"mana_cost": "{2}{U}{U}",
-			"type": "Creature — Cat Wizard Shaman",
-			"collector_number": "42",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/30.jpg"
-			}
-		},
-		{
-			"name": "CU21 Flinger",
-			"rarity": "special",
-			"mana_cost": "{4}{U}",
-			"type": "Creature — Cat Advisor",
-			"collector_number": "44",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/31.jpg"
-			}
-		},
-		{
-			"name": "CU22 Belated Reinforcement",
-			"rarity": "special",
-			"mana_cost": "{4}{U}",
-			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "45",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/32.jpg"
-			}
-		},
-		{
-			"name": "CU23 Skyskipper",
-			"rarity": "special",
-			"mana_cost": "{4}{U}",
-			"type": "Creature — Cat Shaman",
-			"collector_number": "46",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/33.jpg"
-			}
-		},
-		{
-			"name": "CU18 Bouncy Boy",
-			"rarity": "special",
-			"mana_cost": "{3}{U}",
-			"type": "Creature — Cat Rogue Shaman",
-			"collector_number": "41",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/34.jpg"
-			}
-		},
-		{
-			"name": "CR01 Cheetah Charm",
-			"rarity": "special",
-			"mana_cost": "{R}",
-			"type": "Instant",
-			"collector_number": "47",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/35.jpg"
-			}
-		},
-		{
-			"name": "CR02 Coalition Fanatic",
-			"rarity": "special",
-			"mana_cost": "{R}",
-			"type": "Creature — Cat Scout",
-			"collector_number": "48",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/36.jpg"
-			}
-		},
-		{
-			"name": "CR04 Pride Deserter",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Creature — Cat Soldier",
-			"collector_number": "50",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/37.jpg"
-			}
-		},
-		{
-			"name": "CR05 Coalition Radical",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Creature — Cat Wizard",
-			"collector_number": "51",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/38.jpg"
-			}
-		},
-		{
-			"name": "CR06 Coalition Engineer",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Creature — Cat Soldier",
-			"collector_number": "52",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/39.jpg"
-			}
-		},
-		{
-			"name": "CR07 Coalition Archer",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Creature — Cat Scout Archer",
-			"collector_number": "53",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/40.jpg"
-			}
-		},
-		{
-			"name": "CR09 Recruit the Serfs",
-			"rarity": "special",
-			"mana_cost": "{1}{R}",
-			"type": "Instant",
-			"collector_number": "55",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/41.jpg"
-			}
-		},
-		{
-			"name": "CR11 Coalition Vanguard",
-			"rarity": "special",
-			"mana_cost": "{2}{R}",
-			"type": "Creature — Cat Rogue Soldier",
-			"collector_number": "57",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/42.jpg"
-			}
-		},
-		{
-			"name": "CR12 Seize the Hour",
-			"rarity": "special",
-			"mana_cost": "{2}{R}",
-			"type": "Instant",
-			"collector_number": "58",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/43.jpg"
-			}
-		},
-		{
-			"name": "CR13 Kindlesparker",
-			"rarity": "special",
-			"mana_cost": "{2}{R}",
-			"type": "Creature — Cat Wizard",
-			"collector_number": "59",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/44.jpg"
-			}
-		},
-		{
-			"name": "CR14 Leap Deserter",
-			"rarity": "special",
-			"mana_cost": "{2}{R}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "60",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/45.jpg"
-			}
-		},
-		{
-			"name": "CR15 Coalition Cannonmaster",
-			"rarity": "special",
-			"mana_cost": "{2}{R}",
-			"type": "Creature — Cat Scout",
-			"collector_number": "61",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/46.jpg"
-			}
-		},
-		{
-			"name": "CR17 Leopard Hunter",
-			"rarity": "special",
-			"mana_cost": "{3}{R}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "63",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/47.jpg"
-			}
-		},
-		{
-			"name": "CR18 Swaggering Braggart",
-			"rarity": "special",
-			"mana_cost": "{3}{R}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "64",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/48.jpg"
-			}
-		},
-		{
-			"name": "CR19 Thief in the Night",
-			"rarity": "special",
-			"mana_cost": "{3}{R}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "65",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/49.jpg"
-			}
-		},
-		{
-			"name": "CR21 Handfixer",
-			"rarity": "special",
-			"mana_cost": "{4}{R}",
-			"type": "Creature — Cat Rogue",
-			"collector_number": "67",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/50.jpg"
-			}
-		},
-		{
-			"name": "CR22 Really Big Cat",
-			"rarity": "special",
-			"mana_cost": "{4}{R}",
-			"type": "Creature — Cat Scout",
-			"collector_number": "68",
-			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/51.jpg"
-			}
-		},
-		{
-			"name": "CW11 Acrobatic Maneuver",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
 			"collector_number": "11",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/52.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/10.png"
+			}
+		},
+		{
+			"name": "CW13 Still-Soliciting Eye",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Cat Soldier",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/11.png"
+			}
+		},
+		{
+			"name": "CW15 Lurking Captor",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Cat Shaman",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/12.png"
+			}
+		},
+		{
+			"name": "CW20 Morale Officer",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Cat Soldier",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/13.png"
+			}
+		},
+		{
+			"name": "CW16 Muster Sergeant",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Cat Noble",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/14.png"
+			}
+		},
+		{
+			"name": "CW17 Rousing Returner",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Cat Shaman",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/15.png"
+			}
+		},
+		{
+			"name": "CW21 Return",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Sorcery",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/16.png"
+			}
+		},
+		{
+			"name": "CW23 Pride Protector",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Creature — Cat Advisor",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/17.png"
+			}
+		},
+		{
+			"name": "CU01 Flash Leaper",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Cat Advisor",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/18.png"
+			}
+		},
+		{
+			"name": "CU02 Wise Leaper",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Creature — Cat Rogue Advisor",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/19.png"
+			}
+		},
+		{
+			"name": "CU03 Change of Spots",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/20.png"
+			}
+		},
+		{
+			"name": "CU04 Leap Looter",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/21.png"
+			}
+		},
+		{
+			"name": "CU05 Leap Opportunist",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cat Rogue Advisor",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/22.png"
+			}
+		},
+		{
+			"name": "CU06 Mischievous Leaper",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cat Rogue Wizard",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/23.png"
+			}
+		},
+		{
+			"name": "CU07 Run Away Together",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/24.png"
+			}
+		},
+		{
+			"name": "CU10 The Twiddler",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Cat Advisor",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/25.png"
+			}
+		},
+		{
+			"name": "CU12 Flying Dork",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cat Wizard",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/26.png"
+			}
+		},
+		{
+			"name": "CU13 Amazing Acrobatics",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/27.png"
+			}
+		},
+		{
+			"name": "CU14 Confuscate and Bebother",
+			"rarity": "common",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Instant",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/28.png"
+			}
+		},
+		{
+			"name": "CU15 Leap Mercenary",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/29.png"
+			}
+		},
+		{
+			"name": "CU19 Apprentice Rememberer",
+			"rarity": "common",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Creature — Cat Wizard Shaman",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/30.png"
+			}
+		},
+		{
+			"name": "CU21 Flinger",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Cat Advisor",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/31.png"
+			}
+		},
+		{
+			"name": "CU22 Belated Reinforcement",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Cat Rogue Advisor",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/32.png"
+			}
+		},
+		{
+			"name": "CU23 Skyskipper",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Cat Shaman",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/33.png"
+			}
+		},
+		{
+			"name": "CU18 Bouncy Boy",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Cat Rogue Shaman",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/34.png"
+			}
+		},
+		{
+			"name": "CR01 Cheetah Charm",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Instant",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/35.png"
+			}
+		},
+		{
+			"name": "CR02 Coalition Fanatic",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Cat Scout",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/36.png"
+			}
+		},
+		{
+			"name": "CR04 Pride Deserter",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Cat Soldier",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/37.png"
+			}
+		},
+		{
+			"name": "CR05 Coalition Radical",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Cat Wizard",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/38.png"
+			}
+		},
+		{
+			"name": "CR06 Coalition Engineer",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Cat Soldier",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/39.png"
+			}
+		},
+		{
+			"name": "CR07 Coalition Archer",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Cat Scout Archer",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/40.png"
+			}
+		},
+		{
+			"name": "CR09 Recruit the Serfs",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Instant",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/41.png"
+			}
+		},
+		{
+			"name": "CR11 Coalition Vanguard",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Cat Rogue Soldier",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/42.png"
+			}
+		},
+		{
+			"name": "CR12 Seize the Hour",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/43.png"
+			}
+		},
+		{
+			"name": "CR13 Kindlesparker",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Cat Wizard",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/44.png"
+			}
+		},
+		{
+			"name": "CR14 Leap Deserter",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/45.png"
+			}
+		},
+		{
+			"name": "CR15 Coalition Cannonmaster",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Cat Scout",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/46.png"
+			}
+		},
+		{
+			"name": "CR17 Leopard Hunter",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/47.png"
+			}
+		},
+		{
+			"name": "CR18 Swaggering Braggart",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/48.png"
+			}
+		},
+		{
+			"name": "CR19 Thief in the Night",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/49.png"
+			}
+		},
+		{
+			"name": "CR21 Handfixer",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/50.png"
+			}
+		},
+		{
+			"name": "CR22 Really Big Cat",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Cat Scout",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/51.png"
+			}
+		},
+		{
+			"name": "CW11 Acrobatic Maneuver",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/52.png"
 			}
 		},
 		{
 			"name": "CR08 Tormenting Voice",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
 			"collector_number": "54",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/53.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/53.png"
 			}
 		},
 		{
 			"name": "CL03 Thornwood Kloof",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "77",
+			"collector_number": "55",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/54.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/54.png"
 			}
 		},
 		{
 			"name": "CL02 Sentinel Kopje",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "76",
+			"collector_number": "56",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/55.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/55.png"
 			}
 		},
 		{
 			"name": "CL01 Amber Veldt",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "75",
+			"collector_number": "57",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/56.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/56.png"
 			}
 		},
 		{
 			"name": "CU11 Treeborne Pouncer",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "34",
+			"collector_number": "58",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/57.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/57.png"
 			}
 		},
 		{
 			"name": "CM01 Bird Counsel",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{W/U}",
 			"type": "Creature — Bird Advisor",
-			"collector_number": "70",
+			"collector_number": "59",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/58.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/58.png"
 			}
 		},
 		{
-			"name": "CR16 Headsman's Stroke",
-			"rarity": "special",
+			"name": "CR16 Headsman’s Stroke",
+			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Instant",
-			"collector_number": "62",
+			"collector_number": "60",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/59.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/59.png"
 			}
 		},
 		{
 			"name": "CM03 Elder Counsel",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{U/R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "72",
+			"collector_number": "61",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/60.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/60.png"
 			}
 		},
 		{
-			"name": "CU20 Thief's Stroke",
-			"rarity": "special",
+			"name": "CU20 Thief’s Stroke",
+			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Instant",
-			"collector_number": "43",
+			"collector_number": "62",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/61.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/61.png"
 			}
 		},
 		{
 			"name": "CL04 Pride Cathedral",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "78",
+			"collector_number": "63",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/62.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/62.png"
 			}
 		},
 		{
 			"name": "CL05 Leap Library",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "79",
+			"collector_number": "64",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/63.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/63.png"
 			}
 		},
 		{
 			"name": "CL06 Coalition Armory",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "80",
+			"collector_number": "65",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/64.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/64.png"
 			}
 		},
 		{
 			"name": "CM05 Violent Counsel",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{R/W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "74",
+			"collector_number": "66",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/65.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/65.png"
 			}
 		},
 		{
 			"name": "CR23 The Violent Majority",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "69",
+			"collector_number": "67",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/66.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/66.png"
 			}
 		},
 		{
 			"name": "CR03 Shock",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "49",
+			"collector_number": "68",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/67.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/67.png"
 			}
 		},
 		{
 			"name": "CU16 Words, Words, Words",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Sorcery",
-			"collector_number": "39",
+			"collector_number": "69",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/68.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/68.png"
 			}
 		},
 		{
 			"name": "CU08 Rude Interruption",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "31",
+			"collector_number": "70",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/69.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/69.png"
 			}
 		},
 		{
 			"name": "CU09 Leap Scoundrel",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Shaman Advisor",
-			"collector_number": "32",
+			"collector_number": "71",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/70.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/70.png"
 			}
 		},
 		{
 			"name": "CW18 Coalition Mediator",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "18",
+			"collector_number": "72",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/71.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/71.png"
 			}
 		},
 		{
 			"name": "CW09 Big Cat",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "9",
+			"collector_number": "73",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/72.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/72.png"
 			}
 		},
 		{
 			"name": "CR10 Hastemaker",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "56",
+			"collector_number": "74",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/73.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/73.png"
 			}
 		},
 		{
 			"name": "CU17 Leap Outrider",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "40",
+			"collector_number": "75",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/74.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/74.png"
 			}
 		},
 		{
 			"name": "CW19 Leap Mediator",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "19",
+			"collector_number": "76",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/75.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/75.png"
 			}
 		},
 		{
 			"name": "CR20 Rogue Rememberer",
-			"rarity": "special",
+			"rarity": "common",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "66",
+			"collector_number": "77",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/76.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/76.png"
 			}
 		},
 		{
-			"name": "CW22 Swordsman's Stroke",
-			"rarity": "special",
+			"name": "CW22 Swordsman’s Stroke",
+			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Instant",
-			"collector_number": "22",
+			"collector_number": "78",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/77.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/77.png"
 			}
 		},
 		{
 			"name": "CM02 Coalition Smuggler",
-			"rarity": "special",
-			"mana_cost": "{W/U}{R}",
+			"rarity": "common",
+			"mana_cost": "{R}{W/U}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "71",
+			"collector_number": "79",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/78.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/78.png"
 			}
 		},
 		{
 			"name": "CM04 Leap Smuggler",
-			"rarity": "special",
-			"mana_cost": "{R/W}{U}",
+			"rarity": "common",
+			"mana_cost": "{U}{R/W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "73",
+			"collector_number": "80",
 			"image_uris": {
-				"en": "https://mymaloney.github.io/sets/MEOW-files/img/79.jpg"
+				"en": "https://mymaloney.github.io/sets/MEOW-files/img/79.png"
 			}
 		}
 	]
 
-[cube(15)]
-	1 CW01 Constable of the Watch
-	1 CW02 Stalwart Second
-	1 CW03 Proud Instinct
-	1 CW04 Court Cutpurse
-	1 CW05 Feline Flicker
-	1 CW06 Well-Fed Patrician
-	1 CW07 Feed the Fields
-	1 CW08 Drowsy Watchman
-	1 CW12 Cue-Quick Understudy
-	1 CW10 Pride Outrider
-	1 CW14 Pridelaw Verdict
-	1 CW13 Still-Soliciting Eye
-	1 CW15 Lurking Captor
-	1 CW20 Morale Officer
-	1 CW16 Muster Sergeant
-	1 CW17 Rousing Returner
-	1 CW21 Return
-	1 CW23 Pride Protector
-	1 CU01 Flash Leaper
-	1 CU02 Wise Leaper
-	1 CU03 Change of Spots
-	1 CU04 Leap Looter
-	1 CU05 Leap Opportunist
-	1 CU06 Mischievous Leaper
-	1 CU07 Run Away Together
-	1 CU10 The Twiddler
-	1 CU12 Flying Dork
-	1 CU13 Amazing Acrobatics
-	1 CU14 Confuscate and Bebother
-	1 CU15 Leap Mercenary
-	1 CU19 Apprentice Rememberer
-	1 CU21 Flinger
-	1 CU22 Belated Reinforcement
-	1 CU23 Skyskipper
-	1 CU18 Bouncy Boy
-	1 CR01 Cheetah Charm
-	1 CR02 Coalition Fanatic
-	1 CR04 Pride Deserter
-	1 CR05 Coalition Radical
-	1 CR06 Coalition Engineer
-	1 CR07 Coalition Archer
-	1 CR09 Recruit the Serfs
-	1 CR11 Coalition Vanguard
-	1 CR12 Seize the Hour
-	1 CR13 Kindlesparker
-	1 CR14 Leap Deserter
-	1 CR15 Coalition Cannonmaster
-	1 CR17 Leopard Hunter
-	1 CR18 Swaggering Braggart
-	1 CR19 Thief in the Night
-	1 CR21 Handfixer
-	1 CR22 Really Big Cat
-	1 CW11 Acrobatic Maneuver
-	1 CR08 Tormenting Voice
-	1 CL03 Thornwood Kloof
-	1 CL02 Sentinel Kopje
-	1 CL01 Amber Veldt
-	1 CU11 Treeborne Pouncer
-	1 CM01 Bird Counsel
-	1 CR16 Headsman's Stroke
-	1 CM03 Elder Counsel
-	1 CU20 Thief's Stroke
-	1 CL04 Pride Cathedral
-	1 CL05 Leap Library
-	1 CL06 Coalition Armory
-	1 CM05 Violent Counsel
-	1 CR23 The Violent Majority
-	1 CR03 Shock
-	1 CU16 Words, Words, Words
-	1 CU08 Rude Interruption
-	1 CU09 Leap Scoundrel
-	1 CW18 Coalition Mediator
-	1 CW09 Big Cat
-	1 CR10 Hastemaker
-	1 CU17 Leap Outrider
-	1 CW19 Leap Mediator
-	1 CR20 Rogue Rememberer
-	1 CW22 Swordsman's Stroke
-	1 CM02 Coalition Smuggler
-	1 CM04 Leap Smuggler
+[rare(1)]
+[uncommon(3)]
+[common(6)]
+	8 CW01 Constable of the Watch
+	8 CW02 Stalwart Second
+	8 CW03 Proud Instinct
+	8 CW04 Court Cutpurse
+	8 CW05 Feline Flicker
+	8 CW06 Well-Fed Patrician
+	8 CW07 Feed the Fields
+	8 CW08 Drowsy Watchman
+	8 CW12 Cue-Quick Understudy
+	8 CW10 Pride Outrider
+	8 CW14 Pridelaw Verdict
+	8 CW13 Still-Soliciting Eye
+	8 CW15 Lurking Captor
+	8 CW20 Morale Officer
+	8 CW16 Muster Sergeant
+	8 CW17 Rousing Returner
+	8 CW21 Return
+	8 CW23 Pride Protector
+	8 CU01 Flash Leaper
+	8 CU02 Wise Leaper
+	8 CU03 Change of Spots
+	8 CU04 Leap Looter
+	8 CU05 Leap Opportunist
+	8 CU06 Mischievous Leaper
+	8 CU07 Run Away Together
+	8 CU10 The Twiddler
+	8 CU12 Flying Dork
+	8 CU13 Amazing Acrobatics
+	8 CU14 Confuscate and Bebother
+	8 CU15 Leap Mercenary
+	8 CU19 Apprentice Rememberer
+	8 CU21 Flinger
+	8 CU22 Belated Reinforcement
+	8 CU23 Skyskipper
+	8 CU18 Bouncy Boy
+	8 CR01 Cheetah Charm
+	8 CR02 Coalition Fanatic
+	8 CR04 Pride Deserter
+	8 CR05 Coalition Radical
+	8 CR06 Coalition Engineer
+	8 CR07 Coalition Archer
+	8 CR09 Recruit the Serfs
+	8 CR11 Coalition Vanguard
+	8 CR12 Seize the Hour
+	8 CR13 Kindlesparker
+	8 CR14 Leap Deserter
+	8 CR15 Coalition Cannonmaster
+	8 CR17 Leopard Hunter
+	8 CR18 Swaggering Braggart
+	8 CR19 Thief in the Night
+	8 CR21 Handfixer
+	8 CR22 Really Big Cat
+	8 CW11 Acrobatic Maneuver
+	8 CR08 Tormenting Voice
+	8 CL03 Thornwood Kloof
+	8 CL02 Sentinel Kopje
+	8 CL01 Amber Veldt
+	8 CU11 Treeborne Pouncer
+	8 CM01 Bird Counsel
+	8 CR16 Headsman’s Stroke
+	8 CM03 Elder Counsel
+	8 CU20 Thief’s Stroke
+	8 CL04 Pride Cathedral
+	8 CL05 Leap Library
+	8 CL06 Coalition Armory
+	8 CM05 Violent Counsel
+	8 CR23 The Violent Majority
+	8 CR03 Shock
+	8 CU16 Words, Words, Words
+	8 CU08 Rude Interruption
+	8 CU09 Leap Scoundrel
+	8 CW18 Coalition Mediator
+	8 CW09 Big Cat
+	8 CR10 Hastemaker
+	8 CU17 Leap Outrider
+	8 CW19 Leap Mediator
+	8 CR20 Rogue Rememberer
+	8 CW22 Swordsman’s Stroke
+	8 CM02 Coalition Smuggler
+	8 CM04 Leap Smuggler
+[common | masterpiece(1)]
+	8 CW01 Constable of the Watch
+	8 CW02 Stalwart Second
+	8 CW03 Proud Instinct
+	8 CW04 Court Cutpurse
+	8 CW05 Feline Flicker
+	8 CW06 Well-Fed Patrician
+	8 CW07 Feed the Fields
+	8 CW08 Drowsy Watchman
+	8 CW12 Cue-Quick Understudy
+	8 CW10 Pride Outrider
+	8 CW14 Pridelaw Verdict
+	8 CW13 Still-Soliciting Eye
+	8 CW15 Lurking Captor
+	8 CW20 Morale Officer
+	8 CW16 Muster Sergeant
+	8 CW17 Rousing Returner
+	8 CW21 Return
+	8 CW23 Pride Protector
+	8 CU01 Flash Leaper
+	8 CU02 Wise Leaper
+	8 CU03 Change of Spots
+	8 CU04 Leap Looter
+	8 CU05 Leap Opportunist
+	8 CU06 Mischievous Leaper
+	8 CU07 Run Away Together
+	8 CU10 The Twiddler
+	8 CU12 Flying Dork
+	8 CU13 Amazing Acrobatics
+	8 CU14 Confuscate and Bebother
+	8 CU15 Leap Mercenary
+	8 CU19 Apprentice Rememberer
+	8 CU21 Flinger
+	8 CU22 Belated Reinforcement
+	8 CU23 Skyskipper
+	8 CU18 Bouncy Boy
+	8 CR01 Cheetah Charm
+	8 CR02 Coalition Fanatic
+	8 CR04 Pride Deserter
+	8 CR05 Coalition Radical
+	8 CR06 Coalition Engineer
+	8 CR07 Coalition Archer
+	8 CR09 Recruit the Serfs
+	8 CR11 Coalition Vanguard
+	8 CR12 Seize the Hour
+	8 CR13 Kindlesparker
+	8 CR14 Leap Deserter
+	8 CR15 Coalition Cannonmaster
+	8 CR17 Leopard Hunter
+	8 CR18 Swaggering Braggart
+	8 CR19 Thief in the Night
+	8 CR21 Handfixer
+	8 CR22 Really Big Cat
+	8 CW11 Acrobatic Maneuver
+	8 CR08 Tormenting Voice
+	8 CL03 Thornwood Kloof
+	8 CL02 Sentinel Kopje
+	8 CL01 Amber Veldt
+	8 CU11 Treeborne Pouncer
+	8 CM01 Bird Counsel
+	8 CR16 Headsman’s Stroke
+	8 CM03 Elder Counsel
+	8 CU20 Thief’s Stroke
+	8 CL04 Pride Cathedral
+	8 CL05 Leap Library
+	8 CL06 Coalition Armory
+	8 CM05 Violent Counsel
+	8 CR23 The Violent Majority
+	8 CR03 Shock
+	8 CU16 Words, Words, Words
+	8 CU08 Rude Interruption
+	8 CU09 Leap Scoundrel
+	8 CW18 Coalition Mediator
+	8 CW09 Big Cat
+	8 CR10 Hastemaker
+	8 CU17 Leap Outrider
+	8 CW19 Leap Mediator
+	8 CR20 Rogue Rememberer
+	8 CW22 Swordsman’s Stroke
+	8 CM02 Coalition Smuggler
+	8 CM04 Leap Smuggler
+[foil(1)]
+	12 CW01 Constable of the Watch
+	12 CW02 Stalwart Second
+	12 CW03 Proud Instinct
+	12 CW04 Court Cutpurse
+	12 CW05 Feline Flicker
+	12 CW06 Well-Fed Patrician
+	12 CW07 Feed the Fields
+	12 CW08 Drowsy Watchman
+	12 CW12 Cue-Quick Understudy
+	12 CW10 Pride Outrider
+	12 CW14 Pridelaw Verdict
+	12 CW13 Still-Soliciting Eye
+	12 CW15 Lurking Captor
+	12 CW20 Morale Officer
+	12 CW16 Muster Sergeant
+	12 CW17 Rousing Returner
+	12 CW21 Return
+	12 CW23 Pride Protector
+	12 CU01 Flash Leaper
+	12 CU02 Wise Leaper
+	12 CU03 Change of Spots
+	12 CU04 Leap Looter
+	12 CU05 Leap Opportunist
+	12 CU06 Mischievous Leaper
+	12 CU07 Run Away Together
+	12 CU10 The Twiddler
+	12 CU12 Flying Dork
+	12 CU13 Amazing Acrobatics
+	12 CU14 Confuscate and Bebother
+	12 CU15 Leap Mercenary
+	12 CU19 Apprentice Rememberer
+	12 CU21 Flinger
+	12 CU22 Belated Reinforcement
+	12 CU23 Skyskipper
+	12 CU18 Bouncy Boy
+	12 CR01 Cheetah Charm
+	12 CR02 Coalition Fanatic
+	12 CR04 Pride Deserter
+	12 CR05 Coalition Radical
+	12 CR06 Coalition Engineer
+	12 CR07 Coalition Archer
+	12 CR09 Recruit the Serfs
+	12 CR11 Coalition Vanguard
+	12 CR12 Seize the Hour
+	12 CR13 Kindlesparker
+	12 CR14 Leap Deserter
+	12 CR15 Coalition Cannonmaster
+	12 CR17 Leopard Hunter
+	12 CR18 Swaggering Braggart
+	12 CR19 Thief in the Night
+	12 CR21 Handfixer
+	12 CR22 Really Big Cat
+	12 CW11 Acrobatic Maneuver
+	12 CR08 Tormenting Voice
+	12 CL03 Thornwood Kloof
+	12 CL02 Sentinel Kopje
+	12 CL01 Amber Veldt
+	12 CU11 Treeborne Pouncer
+	12 CM01 Bird Counsel
+	12 CR16 Headsman’s Stroke
+	12 CM03 Elder Counsel
+	12 CU20 Thief’s Stroke
+	12 CL04 Pride Cathedral
+	12 CL05 Leap Library
+	12 CL06 Coalition Armory
+	12 CM05 Violent Counsel
+	12 CR23 The Violent Majority
+	12 CR03 Shock
+	12 CU16 Words, Words, Words
+	12 CU08 Rude Interruption
+	12 CU09 Leap Scoundrel
+	12 CW18 Coalition Mediator
+	12 CW09 Big Cat
+	12 CR10 Hastemaker
+	12 CU17 Leap Outrider
+	12 CW19 Leap Mediator
+	12 CR20 Rogue Rememberer
+	12 CW22 Swordsman’s Stroke
+	12 CM02 Coalition Smuggler
+	12 CM04 Leap Smuggler
+[wildcard(1)]
+	6 CW01 Constable of the Watch
+	6 CW02 Stalwart Second
+	6 CW03 Proud Instinct
+	6 CW04 Court Cutpurse
+	6 CW05 Feline Flicker
+	6 CW06 Well-Fed Patrician
+	6 CW07 Feed the Fields
+	6 CW08 Drowsy Watchman
+	6 CW12 Cue-Quick Understudy
+	6 CW10 Pride Outrider
+	6 CW14 Pridelaw Verdict
+	6 CW13 Still-Soliciting Eye
+	6 CW15 Lurking Captor
+	6 CW20 Morale Officer
+	6 CW16 Muster Sergeant
+	6 CW17 Rousing Returner
+	6 CW21 Return
+	6 CW23 Pride Protector
+	6 CU01 Flash Leaper
+	6 CU02 Wise Leaper
+	6 CU03 Change of Spots
+	6 CU04 Leap Looter
+	6 CU05 Leap Opportunist
+	6 CU06 Mischievous Leaper
+	6 CU07 Run Away Together
+	6 CU10 The Twiddler
+	6 CU12 Flying Dork
+	6 CU13 Amazing Acrobatics
+	6 CU14 Confuscate and Bebother
+	6 CU15 Leap Mercenary
+	6 CU19 Apprentice Rememberer
+	6 CU21 Flinger
+	6 CU22 Belated Reinforcement
+	6 CU23 Skyskipper
+	6 CU18 Bouncy Boy
+	6 CR01 Cheetah Charm
+	6 CR02 Coalition Fanatic
+	6 CR04 Pride Deserter
+	6 CR05 Coalition Radical
+	6 CR06 Coalition Engineer
+	6 CR07 Coalition Archer
+	6 CR09 Recruit the Serfs
+	6 CR11 Coalition Vanguard
+	6 CR12 Seize the Hour
+	6 CR13 Kindlesparker
+	6 CR14 Leap Deserter
+	6 CR15 Coalition Cannonmaster
+	6 CR17 Leopard Hunter
+	6 CR18 Swaggering Braggart
+	6 CR19 Thief in the Night
+	6 CR21 Handfixer
+	6 CR22 Really Big Cat
+	6 CW11 Acrobatic Maneuver
+	6 CR08 Tormenting Voice
+	6 CL03 Thornwood Kloof
+	6 CL02 Sentinel Kopje
+	6 CL01 Amber Veldt
+	6 CU11 Treeborne Pouncer
+	6 CM01 Bird Counsel
+	6 CR16 Headsman’s Stroke
+	6 CM03 Elder Counsel
+	6 CU20 Thief’s Stroke
+	6 CL04 Pride Cathedral
+	6 CL05 Leap Library
+	6 CL06 Coalition Armory
+	6 CM05 Violent Counsel
+	6 CR23 The Violent Majority
+	6 CR03 Shock
+	6 CU16 Words, Words, Words
+	6 CU08 Rude Interruption
+	6 CU09 Leap Scoundrel
+	6 CW18 Coalition Mediator
+	6 CW09 Big Cat
+	6 CR10 Hastemaker
+	6 CU17 Leap Outrider
+	6 CW19 Leap Mediator
+	6 CR20 Rogue Rememberer
+	6 CW22 Swordsman’s Stroke
+	6 CM02 Coalition Smuggler
+	6 CM04 Leap Smuggler
