@@ -101,7 +101,7 @@ Exile target creature, then return that card to the battlefield under its owner&
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Advisor</type>
+				<type>Creature — Cat Soldier Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>1W</manacost>
 				<cmc>2</cmc>
@@ -344,13 +344,12 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 		</card>
 		<card>
 			<name>CU02 Wise Leaper</name>
-			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-Whenever you cast a spell on an opponent&apos;s turn, draw a card, then discard a card.</text>
+			<text>{1}{U}, {T}: Target creature gains flying until end of turn. (That creature can&apos;t be blocked except by creatures with flying or reach.)</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/19.jpg" num="25">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Advisor</type>
+				<type>Creature — Cat Rogue Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>U</manacost>
 				<cmc>1</cmc>
@@ -397,12 +396,13 @@ When this creature enters, draw a card, then discard a card.</text>
 		</card>
 		<card>
 			<name>CU05 Leap Opportunist</name>
-			<text>Whenever you cast your second spell each turn, this creature gains flying until end of turn. (This creature can&apos;t be blocked except by creatures with flying or reach.)</text>
+			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
+{U}, {T}: Draw a card, then discard a card.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/22.jpg" num="28">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Wizard</type>
+				<type>Creature — Cat Rogue Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>1U</manacost>
 				<cmc>2</cmc>
@@ -447,7 +447,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		</card>
 		<card>
 			<name>CU10 The Twiddler</name>
-			<text>{1}, {T}: Tap or untap target creature.</text>
+			<text>{T}: Tap or untap target creature.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/25.jpg" num="33">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -463,9 +463,10 @@ When this creature enters, draw a card, then discard a card.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU12 Treeclimber</name>
+			<name>CU12 Flying Dork</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-Whenever you cast your second spell each turn, up to one target creature you control gains flying until end of turn.</text>
+{T}: Add {U}. Spend this mana only to cast an instant or sorcery spell.
+{1}, {T}: Add one mana of any color. Spend this mana only to cast an instant or sorcery spell.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/26.jpg" num="35">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -1011,14 +1012,17 @@ Cycling {2} ({2}, Discard this card: Draw a card.)</text>
 			<tablerow>0</tablerow>
 		</card>
 		<card>
-			<name>CU11 Flying Dork</name>
-			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-Whenever you draw your second card each turn, add {U}.</text>
+			<name>CU11 Treeborne Pouncer</name>
+			<text>Flash (You may cast this spell any time you could cast an instant.)
+When this creature enters, choose one —
+• Tap target creature.
+• Untap target creature.
+• Draw a card, then discard a card.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/57.jpg" num="34">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Rogue</type>
+				<type>Creature — Cat Rogue Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>2U</manacost>
 				<cmc>3</cmc>
@@ -1085,15 +1089,15 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 		<card>
 			<name>CU20 Thief&apos;s Stroke</name>
 			<text>Pounce {1}{R} (You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
-Draw two cards. Then if this spell was pounced, discard two cards.</text>
+Draw three cards. Then if this spell was pounced, discard three cards.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/61.jpg" num="43">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>2U</manacost>
-				<cmc>3</cmc>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>UR</coloridentity>
 			</prop>
@@ -1237,12 +1241,12 @@ Draw three cards. If this spell wasn&apos;t pounced, discard a card.</text>
 		<card>
 			<name>CU09 Leap Scoundrel</name>
 			<text>Flash (You may cast this spell any time you could cast an instant.)
-When this creature enters, return target creature an opponent controls to its owner&apos;s hand.</text>
+When this creature enters, return target creature to its owner&apos;s hand.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/70.jpg" num="32">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Advisor</type>
+				<type>Creature — Cat Shaman Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>1U</manacost>
 				<cmc>2</cmc>
@@ -1272,7 +1276,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 		</card>
 		<card>
 			<name>CW09 Big Cat</name>
-			<text></text>
+			<text>Pounce {1}{W} (You may cast this spell for {1}{W} if you also return a tapped creature you control to its owner&apos;s hand.)</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/72.jpg" num="9">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -1307,7 +1311,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 		<card>
 			<name>CU17 Leap Outrider</name>
 			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-When this creature leaves the battlefield, draw a card.</text>
+{U}, {T}, Discard a card: Return target permanent you control to its owner&apos;s hand.</text>
 			<set rarity="rare" picurl="https://mymaloney.github.io/sets/MEOW-files/img/74.jpg" num="40">MEOW</set>
 			<prop>
 				<layout>normal</layout>

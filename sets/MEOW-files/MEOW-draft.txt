@@ -54,7 +54,7 @@
 			"name": "CW06 Well-Fed Patrician",
 			"rarity": "special",
 			"mana_cost": "{1}{W}",
-			"type": "Creature — Cat Advisor",
+			"type": "Creature — Cat Soldier Advisor",
 			"collector_number": "6",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/5.jpg"
@@ -194,7 +194,7 @@
 			"name": "CU02 Wise Leaper",
 			"rarity": "special",
 			"mana_cost": "{U}",
-			"type": "Creature — Cat Advisor",
+			"type": "Creature — Cat Rogue Advisor",
 			"collector_number": "25",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/19.jpg"
@@ -224,7 +224,7 @@
 			"name": "CU05 Leap Opportunist",
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Wizard",
+			"type": "Creature — Cat Rogue Advisor",
 			"collector_number": "28",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/22.jpg"
@@ -261,7 +261,7 @@
 			}
 		},
 		{
-			"name": "CU12 Treeclimber",
+			"name": "CU12 Flying Dork",
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Cat Wizard",
@@ -571,10 +571,10 @@
 			}
 		},
 		{
-			"name": "CU11 Flying Dork",
+			"name": "CU11 Treeborne Pouncer",
 			"rarity": "special",
 			"mana_cost": "{2}{U}",
-			"type": "Creature — Cat Rogue",
+			"type": "Creature — Cat Rogue Advisor",
 			"collector_number": "34",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/57.jpg"
@@ -613,7 +613,7 @@
 		{
 			"name": "CU20 Thief's Stroke",
 			"rarity": "special",
-			"mana_cost": "{2}{U}",
+			"mana_cost": "{3}{U}",
 			"type": "Instant",
 			"collector_number": "43",
 			"image_uris": {
@@ -704,7 +704,7 @@
 			"name": "CU09 Leap Scoundrel",
 			"rarity": "special",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Advisor",
+			"type": "Creature — Cat Shaman Advisor",
 			"collector_number": "32",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/70.jpg"
@@ -829,7 +829,7 @@
 	1 CU06 Mischievous Leaper
 	1 CU07 Run Away Together
 	1 CU10 The Twiddler
-	1 CU12 Treeclimber
+	1 CU12 Flying Dork
 	1 CU13 Amazing Acrobatics
 	1 CU14 Confuscate and Bebother
 	1 CU15 Leap Mercenary
@@ -860,7 +860,7 @@
 	1 CL03 Thornwood Kloof
 	1 CL02 Sentinel Kopje
 	1 CL01 Amber Veldt
-	1 CU11 Flying Dork
+	1 CU11 Treeborne Pouncer
 	1 CM01 Bird Counsel
 	1 CR16 Headsman's Stroke
 	1 CM03 Elder Counsel

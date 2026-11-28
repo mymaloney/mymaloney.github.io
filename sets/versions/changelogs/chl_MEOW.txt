@@ -1,4 +1,50 @@
-﻿VERSION 11 CHANGELOG
+﻿VERSION 12 CHANGELOG
+====================
+
+CU12 Flying Dork added.
+CU11 Treeborne Pouncer added.
+
+CU12 Treeclimber removed.
+CU11 Flying Dork removed.
+
+CW06 Well-Fed Patrician
+type: Creature — Cat Advisor => Creature — Cat Soldier Advisor
+
+CU02 Wise Leaper
+type: Creature — Cat Advisor => Creature — Cat Rogue Advisor
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+Whenever you cast a spell on an opponent's turn, draw a card, then discard a card. => {1}{U}, {T}: Target creature gains flying until end of turn. [i](That creature can't be blocked except by creatures with flying or reach.)[/i]
+
+CU05 Leap Opportunist
+type: Creature — Cat Wizard => Creature — Cat Rogue Advisor
+rules_text: Whenever you cast your second spell each turn, this creature gains flying until end of turn. [i](This creature can't be blocked except by creatures with flying or reach.)[/i] => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{U}, {T}: Draw a card, then discard a card.
+
+CU10 The Twiddler
+rules_text: {1}, {T}: Tap or untap target creature. => {T}: Tap or untap target creature.
+
+CU20 Thief's Stroke
+cost: {2}{U} => {3}{U}
+rules_text: Pounce {1}{R} [i](You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner's hand.)[/i]
+Draw two cards. Then if this spell was pounced, discard two cards. => Pounce {1}{R} [i](You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner's hand.)[/i]
+Draw three cards. Then if this spell was pounced, discard three cards.
+
+CU09 Leap Scoundrel
+type: Creature — Cat Advisor => Creature — Cat Shaman Advisor
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return target creature an opponent controls to its owner's hand. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return target creature to its owner's hand.
+
+CW09 Big Cat
+rules_text:  => Pounce {1}{W} [i](You may cast this spell for {1}{W} if you also return a tapped creature you control to its owner's hand.)[/i]
+
+CU17 Leap Outrider
+rules_text: Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+When this creature leaves the battlefield, draw a card. => Flying [i](This creature can't be blocked except by creatures with flying or reach.)[/i]
+{U}, {T}, Discard a card: Return target permanent you control to its owner's hand.
+
+
+VERSION 11 CHANGELOG
 ====================
 
 No changes.
