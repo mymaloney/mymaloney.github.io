@@ -5,7 +5,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "1",
+			"collector_number": "53",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/0.png"
 			}
@@ -15,7 +15,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "2",
+			"collector_number": "54",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/1.png"
 			}
@@ -25,7 +25,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "3",
+			"collector_number": "55",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/2.png"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "4",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/3.png"
 			}
@@ -45,7 +45,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "5",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/4.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Soldier Advisor",
-			"collector_number": "6",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Instant",
-			"collector_number": "7",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/6.png"
 			}
@@ -75,7 +75,7 @@
 			"rarity": "common",
 			"mana_cost": "{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "8",
+			"collector_number": "60",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/7.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "9",
+			"collector_number": "64",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/8.png"
 			}
@@ -95,7 +95,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}{W}",
 			"type": "Creature — Cat Scout Advisor",
-			"collector_number": "10",
+			"collector_number": "62",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/9.png"
 			}
@@ -105,7 +105,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "11",
+			"collector_number": "66",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/10.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "12",
+			"collector_number": "65",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/11.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "13",
+			"collector_number": "67",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/12.png"
 			}
@@ -135,7 +135,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "14",
+			"collector_number": "72",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/13.png"
 			}
@@ -145,7 +145,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Noble",
-			"collector_number": "15",
+			"collector_number": "68",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/14.png"
 			}
@@ -155,7 +155,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "16",
+			"collector_number": "69",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/15.png"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}",
 			"type": "Sorcery",
-			"collector_number": "17",
+			"collector_number": "73",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/16.png"
 			}
@@ -175,7 +175,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "18",
+			"collector_number": "75",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/17.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "19",
+			"collector_number": "30",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/18.png"
 			}
@@ -195,7 +195,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}",
 			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "20",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}",
 			"type": "Instant",
-			"collector_number": "21",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/20.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "22",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/21.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "23",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/22.png"
 			}
@@ -235,7 +235,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Rogue Wizard",
-			"collector_number": "24",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/23.png"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "25",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/24.png"
 			}
@@ -255,7 +255,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "26",
+			"collector_number": "39",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/25.png"
 			}
@@ -265,7 +265,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "27",
+			"collector_number": "41",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/26.png"
 			}
@@ -275,7 +275,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
-			"collector_number": "28",
+			"collector_number": "42",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/27.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
-			"collector_number": "29",
+			"collector_number": "43",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/28.png"
 			}
@@ -295,7 +295,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "30",
+			"collector_number": "44",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/29.png"
 			}
@@ -305,7 +305,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Creature — Cat Wizard Shaman",
-			"collector_number": "31",
+			"collector_number": "48",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/30.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{U}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "32",
+			"collector_number": "50",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/31.png"
 			}
@@ -325,7 +325,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{U}",
 			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "33",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{U}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "34",
+			"collector_number": "52",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Cat Rogue Shaman",
-			"collector_number": "35",
+			"collector_number": "47",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "36",
+			"collector_number": "7",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/35.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "37",
+			"collector_number": "8",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "38",
+			"collector_number": "10",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "39",
+			"collector_number": "11",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "40",
+			"collector_number": "12",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/39.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Scout Archer",
-			"collector_number": "41",
+			"collector_number": "13",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/40.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "42",
+			"collector_number": "15",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/41.png"
 			}
@@ -425,7 +425,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Cat Rogue Soldier",
-			"collector_number": "43",
+			"collector_number": "17",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/42.png"
 			}
@@ -435,7 +435,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Instant",
-			"collector_number": "44",
+			"collector_number": "18",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/43.png"
 			}
@@ -445,7 +445,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "45",
+			"collector_number": "19",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/44.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "46",
+			"collector_number": "20",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/45.png"
 			}
@@ -465,7 +465,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "47",
+			"collector_number": "21",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/46.png"
 			}
@@ -475,7 +475,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "48",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/47.png"
 			}
@@ -485,7 +485,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "49",
+			"collector_number": "24",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/48.png"
 			}
@@ -495,7 +495,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "50",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/49.png"
 			}
@@ -505,7 +505,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "51",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/50.png"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "52",
+			"collector_number": "28",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/51.png"
 			}
@@ -525,7 +525,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
 			"type": "Instant",
-			"collector_number": "53",
+			"collector_number": "63",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/52.png"
 			}
@@ -535,7 +535,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "54",
+			"collector_number": "14",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/53.png"
 			}
@@ -545,7 +545,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "55",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/54.png"
 			}
@@ -555,7 +555,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "56",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/55.png"
 			}
@@ -565,7 +565,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "57",
+			"collector_number": "1",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/56.png"
 			}
@@ -575,7 +575,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{U}",
 			"type": "Creature — Cat Rogue Advisor",
-			"collector_number": "58",
+			"collector_number": "40",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/57.png"
 			}
@@ -585,7 +585,7 @@
 			"rarity": "common",
 			"mana_cost": "{W/U}",
 			"type": "Creature — Bird Advisor",
-			"collector_number": "59",
+			"collector_number": "76",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/58.png"
 			}
@@ -595,7 +595,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Instant",
-			"collector_number": "60",
+			"collector_number": "22",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/59.png"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "common",
 			"mana_cost": "{U/R}",
 			"type": "Creature — Cat Rogue",
-			"collector_number": "61",
+			"collector_number": "78",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/60.png"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Instant",
-			"collector_number": "62",
+			"collector_number": "49",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/61.png"
 			}
@@ -625,7 +625,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "63",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/62.png"
 			}
@@ -635,7 +635,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "64",
+			"collector_number": "5",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/63.png"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "65",
+			"collector_number": "6",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/64.png"
 			}
@@ -655,7 +655,7 @@
 			"rarity": "common",
 			"mana_cost": "{R/W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "66",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/65.png"
 			}
@@ -665,7 +665,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "67",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/66.png"
 			}
@@ -675,7 +675,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "68",
+			"collector_number": "9",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/67.png"
 			}
@@ -685,7 +685,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Sorcery",
-			"collector_number": "69",
+			"collector_number": "45",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/68.png"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Instant",
-			"collector_number": "70",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/69.png"
 			}
@@ -705,7 +705,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
 			"type": "Creature — Cat Shaman Advisor",
-			"collector_number": "71",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/70.png"
 			}
@@ -715,7 +715,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Scout",
-			"collector_number": "72",
+			"collector_number": "70",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/71.png"
 			}
@@ -725,7 +725,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{W}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "73",
+			"collector_number": "61",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/72.png"
 			}
@@ -735,7 +735,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Soldier",
-			"collector_number": "74",
+			"collector_number": "16",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/73.png"
 			}
@@ -745,7 +745,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
 			"type": "Creature — Cat Shaman",
-			"collector_number": "75",
+			"collector_number": "46",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/74.png"
 			}
@@ -755,7 +755,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "76",
+			"collector_number": "71",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/75.png"
 			}
@@ -765,7 +765,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "77",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/76.png"
 			}
@@ -775,7 +775,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Instant",
-			"collector_number": "78",
+			"collector_number": "74",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/77.png"
 			}
@@ -785,7 +785,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}{W/U}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "79",
+			"collector_number": "77",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/78.png"
 			}
@@ -795,7 +795,7 @@
 			"rarity": "common",
 			"mana_cost": "{U}{R/W}",
 			"type": "Creature — Cat Advisor",
-			"collector_number": "80",
+			"collector_number": "79",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/79.png"
 			}
