@@ -5,7 +5,7 @@
 			<name>MEOW</name>
 			<longname>MEOW</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-29</releasedate>
+			<releasedate>2026-12-03</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -344,7 +344,7 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 		</card>
 		<card>
 			<name>CU02 Wise Leaper</name>
-			<text>{1}{U}, {T}: Target creature gains flying until end of turn. (That creature can&apos;t be blocked except by creatures with flying or reach.)</text>
+			<text>{U}, {T}: Target creature gains flying until end of turn. (That creature can&apos;t be blocked except by creatures with flying or reach.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/19.png" num="31">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -361,7 +361,7 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 		</card>
 		<card>
 			<name>CU03 Change of Spots</name>
-			<text>Target creature gets +1/+2 and gains hexproof until end of turn. (That creature can&apos;t be the target of spells or abilities your opponents control.)
+			<text>Target creature gets +1/+2 and gains ward 2 until end of turn. (Whenever that creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
 Draw a card.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/20.png" num="32">MEOW</set>
 			<prop>

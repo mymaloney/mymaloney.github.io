@@ -1,4 +1,169 @@
-﻿VERSION 16 CHANGELOG
+﻿VERSION 17 CHANGELOG
+====================
+
+
+
+CW01 Constable of the Watch
+
+CW02 Stalwart Second
+
+CW03 Proud Instinct
+
+CW04 Court Cutpurse
+
+CW05 Feline Flicker
+
+CW06 Well-Fed Patrician
+
+CW07 Feed the Fields
+
+CW12 Cue-Quick Understudy
+
+CW10 Pride Outrider
+
+CW14 Pridelaw Verdict
+
+CW13 Still-Soliciting Eye
+
+CW15 Lurking Captor
+
+CW20 Morale Officer
+
+CW16 Muster Sergeant
+
+CW17 Rousing Returner
+
+CW21 Return
+
+CW23 Pride Protector
+
+CU01 Flash Leaper
+
+CU02 Wise Leaper
+rules_text: {1}{U}, {T}: Target creature gains flying until end of turn. [i](That creature can’t be blocked except by creatures with flying or reach.)[/i] => {U}, {T}: Target creature gains flying until end of turn. [i](That creature can’t be blocked except by creatures with flying or reach.)[/i]
+
+CU03 Change of Spots
+rules_text: Target creature gets +1/+2 and gains hexproof until end of turn. [i](That creature can’t be the target of spells or abilities your opponents control.)[/i]
+Draw a card. => Target creature gets +1/+2 and gains ward 2 until end of turn. [i](Whenever that creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+Draw a card.
+
+CU04 Leap Looter
+
+CU05 Leap Opportunist
+
+CU06 Mischievous Leaper
+
+CU07 Run Away Together
+
+CU10 The Twiddler
+
+CU12 Flying Dork
+
+CU13 Amazing Acrobatics
+
+CU14 Confuscate and Bebother
+
+CU15 Leap Mercenary
+
+CU19 Apprentice Rememberer
+
+CU21 Flinger
+
+CU22 Belated Reinforcement
+
+CU23 Skyskipper
+
+CU18 Bouncy Boy
+
+CR01 Cheetah Charm
+
+CR02 Coalition Fanatic
+
+CR04 Pride Deserter
+
+CR05 Coalition Radical
+
+CR06 Coalition Engineer
+
+CR07 Coalition Archer
+
+CR09 Recruit the Serfs
+
+CR11 Coalition Vanguard
+
+CR12 Seize the Hour
+
+CR13 Kindlesparker
+
+CR14 Leap Deserter
+
+CR15 Coalition Cannonmaster
+
+CR17 Leopard Hunter
+
+CR18 Swaggering Braggart
+
+CR19 Thief in the Night
+
+CR21 Handfixer
+
+CR22 Really Big Cat
+
+CW11 Acrobatic Maneuver
+
+CR08 Tormenting Voice
+
+CL03 Thornwood Kloof
+
+CL02 Sentinel Kopje
+
+CL01 Amber Veldt
+
+CU11 Treeborne Pouncer
+flavor_text: [i]flavor text fixes formatting somehow[/i] => [i][/i]
+
+CZ01 Bird Counsel
+
+CR16 Headsman’s Stroke
+
+CZ03 Elder Counsel
+
+CU20 Thief’s Stroke
+
+CL04 Pride Cathedral
+
+CL05 Leap Library
+
+CL06 Coalition Armory
+
+CR23 The Violent Majority
+
+CR03 Shock
+
+CU16 Words, Words, Words
+
+CU08 Rude Interruption
+
+CU09 Leap Scoundrel
+
+CW18 Coalition Mediator
+
+CR10 Hastemaker
+
+CU17 Leap Outrider
+
+CW19 Leap Mediator
+
+CR20 Rogue Rememberer
+
+CW22 Swordsman’s Stroke
+
+CZ02 Coalition Smuggler
+
+CZ04 Leap Smuggler
+
+
+VERSION 16 CHANGELOG
 ====================
 
 No changes.

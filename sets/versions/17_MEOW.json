@@ -26,7 +26,7 @@
             "alias": "",
             "position": "0",
             "rotated": false,
-            "notes": "!tag tapper-creature\n!tag small"
+            "notes": "!tag tapper-creature\n!tag small\n!tag activated-ability\n!tag repeatable-crime"
         },
         {
             "card_name": "CW02 Stalwart Second",
@@ -47,7 +47,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": "!tag two-attackers\n!tag small"
+            "notes": "!tag two-attackers\n!tag small\n!tag attack-trigger\n!tag attacking-matters\n!tag triggered-ability"
         },
         {
             "card_name": "CW03 Proud Instinct",
@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": "!tag protects-creature\n!tag combat-trick\n!tag cycling"
+            "notes": "!tag protects-creature\n!tag combat-trick\n!tag cycling\n!tag draw\n!tag activate-from-hand\n!tag gives-first-strike\n!tag activated-ability"
         },
         {
             "card_name": "CW04 Court Cutpurse",
@@ -89,7 +89,7 @@
             "alias": "",
             "position": "3",
             "rotated": false,
-            "notes": "!tag etb\n!tag small"
+            "notes": "!tag etb\n!tag small\n!tag triggered-ability\n!tag pure-draw\n!tag leaves-trigger-self\n!tag draw"
         },
         {
             "card_name": "CW05 Feline Flicker",
@@ -110,7 +110,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": "!tag flicker"
+            "notes": "!tag flicker\n!tag flicker-creature"
         },
         {
             "card_name": "CW06 Well-Fed Patrician",
@@ -131,7 +131,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": "!tag etb\n!tag tapper-creature\n!tag small"
+            "notes": "!tag etb\n!tag tapper-creature\n!tag small\n!tag triggered-ability"
         },
         {
             "card_name": "CW07 Feed the Fields",
@@ -152,7 +152,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": "!tag spot-removal\n!tag cycling\n!tag tap-hate"
+            "notes": "!tag spot-removal\n!tag cycling\n!tag tap-hate\n!tag draw\n!tag activate-from-hand\n!tag burn-creature\n!tag activated-ability\n!tag removal-creature"
         },
         {
             "card_name": "CW08 Drowsy Watchman",
@@ -194,7 +194,7 @@
             "alias": "",
             "position": "8",
             "rotated": false,
-            "notes": "!tag flash\n!tag etb\n!tag flicker"
+            "notes": "!tag flash\n!tag etb\n!tag flicker\n!tag triggered-ability\n!tag flicker-creature"
         },
         {
             "card_name": "CW10 Pride Outrider",
@@ -215,7 +215,7 @@
             "alias": "",
             "position": "9",
             "rotated": false,
-            "notes": "!tag cycling\n!tag tap-down"
+            "notes": "!tag cycling\n!tag tap-down\n!tag triggered-ability\n!tag draw\n!tag activate-from-hand\n!tag tapper-creature\n!tag activated-ability"
         },
         {
             "card_name": "CW14 Pridelaw Verdict",
@@ -236,7 +236,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": "!tag spot-removal"
+            "notes": "!tag spot-removal\n!tag modal\n!tag removal-creature\n!tag removal-destroy\n!tag hate-attacker"
         },
         {
             "card_name": "CW13 Still-Soliciting Eye",
@@ -257,7 +257,7 @@
             "alias": "",
             "position": "11",
             "rotated": false,
-            "notes": "!tag small\n!tag two-attackers"
+            "notes": "!tag small\n!tag two-attackers\n!tag attack-trigger\n!tag attacking-matters\n!tag triggered-ability"
         },
         {
             "card_name": "CW15 Lurking Captor",
@@ -278,7 +278,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": "!tag etb\n!tag removal-tuck"
+            "notes": "!tag etb\n!tag removal-tuck\n!tag triggered-ability\n!tag spot-removal\n!tag removal-exile\n!tag removal-nonland\n!tag removal-artifact\n!tag removal-creature\n!tag removal-enchantment\n!tag removal-planeswalker"
         },
         {
             "card_name": "CW20 Morale Officer",
@@ -299,7 +299,7 @@
             "alias": "",
             "position": "13",
             "rotated": false,
-            "notes": "!tag flash\n!tag etb\n!tag team-pump\n!tag small"
+            "notes": "!tag flash\n!tag etb\n!tag team-pump\n!tag small\n!tag triggered-ability\n!tag power-boost-to-all\n!tag toughness-boost-to-all"
         },
         {
             "card_name": "CW16 Muster Sergeant",
@@ -320,7 +320,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": "!tag soldier-matters\n!tag small"
+            "notes": "!tag soldier-matters\n!tag small\n!tag cost-reducer-creature\n!tag cost-reducer"
         },
         {
             "card_name": "CW17 Rousing Returner",
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": "!tag etb\n!tag reanimate"
+            "notes": "!tag etb\n!tag reanimate\n!tag triggered-ability\n!tag reanimate-creature\n!tag low-mana-value-matters\n!tag mana-value-matters"
         },
         {
             "card_name": "CW21 Return",
@@ -362,7 +362,7 @@
             "alias": "",
             "position": "16",
             "rotated": false,
-            "notes": "!tag reanimate"
+            "notes": "!tag reanimate\n!tag reanimate-creature"
         },
         {
             "card_name": "CW23 Pride Protector",
@@ -383,7 +383,7 @@
             "alias": "",
             "position": "17",
             "rotated": false,
-            "notes": "!tag flash\n!tag tapper-creature\n!tag cycling"
+            "notes": "!tag flash\n!tag tapper-creature\n!tag cycling\n!tag draw\n!tag activate-from-hand\n!tag repeatable-crime\n!tag activated-ability"
         },
         {
             "card_name": "CU01 Flash Leaper",
@@ -404,7 +404,7 @@
             "alias": "",
             "position": "18",
             "rotated": false,
-            "notes": "!tag flash\n!tag card-draw\n!tag small"
+            "notes": "!tag flash\n!tag card-draw\n!tag small\n!tag activated-ability\n!tag evasion\n!tag pure-draw\n!tag sacrifice-self\n!tag draw"
         },
         {
             "card_name": "CU02 Wise Leaper",
@@ -414,7 +414,7 @@
             "number": 31,
             "color_identity": "U",
             "cost": "{U}",
-            "rules_text": "{1}{U}, {T}: Target creature gains flying until end of turn. [i](That creature can\u2019t be blocked except by creatures with flying or reach.)[/i]",
+            "rules_text": "{U}, {T}: Target creature gains flying until end of turn. [i](That creature can\u2019t be blocked except by creatures with flying or reach.)[/i]",
             "flavor_text": "[i]\u201cThou shouldst not have been old till thou hadst been wise.\u201d\n\u2014King Lear, Act I, Scene 5[/i]",
             "pt": "1/1",
             "special_text": "",
@@ -425,7 +425,7 @@
             "alias": "",
             "position": "19",
             "rotated": false,
-            "notes": "!tag evasion-granter\n!tag small"
+            "notes": "!tag evasion-granter\n!tag small\n!tag activated-ability\n!tag evasion\n!tag gives-flying"
         },
         {
             "card_name": "CU03 Change of Spots",
@@ -435,7 +435,7 @@
             "number": 32,
             "color_identity": "U",
             "cost": "{U}",
-            "rules_text": "Target creature gets +1/+2 and gains hexproof until end of turn. [i](That creature can\u2019t be the target of spells or abilities your opponents control.)[/i]\nDraw a card.",
+            "rules_text": "Target creature gets +1/+2 and gains ward 2 until end of turn. [i](Whenever that creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]\nDraw a card.",
             "flavor_text": "[i]\u201cWe know what we are, but know not what we may be.\u201d\n\u2014Hamlet, Act IV, Scene 5[/i]",
             "pt": "",
             "special_text": "",
@@ -446,7 +446,7 @@
             "alias": "",
             "position": "20",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag protects-creature\n!tag combat-trick\n!tag card-draw"
+            "notes": "!tag cheap-spell\n!tag protects-creature\n!tag combat-trick\n!tag card-draw\n!tag cantrip\n!tag gives-ward\n!tag pure-draw\n!tag draw"
         },
         {
             "card_name": "CU04 Leap Looter",
@@ -467,7 +467,7 @@
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": "!tag etb\n!tag card-draw\n!tag discard-outlet\n!tag small"
+            "notes": "!tag etb\n!tag card-draw\n!tag discard-outlet\n!tag small\n!tag triggered-ability\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU05 Leap Opportunist",
@@ -488,7 +488,7 @@
             "alias": "",
             "position": "22",
             "rotated": false,
-            "notes": "!tag card-draw\n!tag discard-outlet"
+            "notes": "!tag card-draw\n!tag discard-outlet\n!tag activated-ability\n!tag evasion\n!tag repeatable-loot\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU06 Mischievous Leaper",
@@ -509,7 +509,7 @@
             "alias": "",
             "position": "23",
             "rotated": false,
-            "notes": "!tag second-spell\n!tag card-draw\n!tag discard-outlet\n!tag small"
+            "notes": "!tag second-spell\n!tag card-draw\n!tag discard-outlet\n!tag small\n!tag triggered-ability\n!tag cast-trigger-you\n!tag repeatable-loot\n!tag second-spell-matters\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU07 Run Away Together",
@@ -530,7 +530,7 @@
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag bounce\n!tag self-bounce"
+            "notes": "!tag cheap-spell\n!tag bounce\n!tag self-bounce\n!tag multiple-targets"
         },
         {
             "card_name": "CU10 The Twiddler",
@@ -551,7 +551,7 @@
             "alias": "",
             "position": "25",
             "rotated": false,
-            "notes": "!tag tapper-creature\n!tag untap\n!tag pounce-fodder\n!tag small"
+            "notes": "!tag tapper-creature\n!tag untap\n!tag pounce-fodder\n!tag small\n!tag activated-ability\n!tag repeatable-crime"
         },
         {
             "card_name": "CU12 Flying Dork",
@@ -572,7 +572,7 @@
             "alias": "",
             "position": "26",
             "rotated": false,
-            "notes": "!tag mana\n!tag spell-payoff\n!tag small"
+            "notes": "!tag mana\n!tag spell-payoff\n!tag small\n!tag activated-ability\n!tag evasion\n!tag mana-filter\n!tag mana-dork\n!tag mana-producer\n!tag ramp"
         },
         {
             "card_name": "CU13 Amazing Acrobatics",
@@ -593,7 +593,7 @@
             "alias": "",
             "position": "27",
             "rotated": false,
-            "notes": "!tag counterspell\n!tag tapper-spell"
+            "notes": "!tag counterspell\n!tag tapper-spell\n!tag modal\n!tag multiple-targets\n!tag tapper-creature"
         },
         {
             "card_name": "CU14 Confuscate and Bebother",
@@ -614,7 +614,7 @@
             "alias": "",
             "position": "28",
             "rotated": false,
-            "notes": "!tag counterspell\n!tag card-draw\n!tag discard-outlet"
+            "notes": "!tag counterspell\n!tag card-draw\n!tag discard-outlet\n!tag modal\n!tag counterspell-soft\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU15 Leap Mercenary",
@@ -635,7 +635,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": "!tag second-draw"
+            "notes": "!tag second-draw\n!tag triggered-ability\n!tag gains-flying\n!tag second-draw-matters\n!tag evasion"
         },
         {
             "card_name": "CU19 Apprentice Rememberer",
@@ -656,7 +656,7 @@
             "alias": "",
             "position": "30",
             "rotated": false,
-            "notes": "!tag etb\n!tag spell-payoff\n!tag small"
+            "notes": "!tag etb\n!tag spell-payoff\n!tag small\n!tag triggered-ability\n!tag regrowth-instant\n!tag regrowth-sorcery\n!tag regrowth"
         },
         {
             "card_name": "CU21 Flinger",
@@ -677,7 +677,7 @@
             "alias": "",
             "position": "31",
             "rotated": false,
-            "notes": "!tag bounce\n!tag self-bounce"
+            "notes": "!tag bounce\n!tag self-bounce\n!tag attack-trigger\n!tag attacking-matters-self\n!tag triggered-ability"
         },
         {
             "card_name": "CU22 Belated Reinforcement",
@@ -698,7 +698,7 @@
             "alias": "",
             "position": "32",
             "rotated": false,
-            "notes": "!tag flash\n!tag pounce-fodder\n!tag tapped-payoff\n!tag card-draw\n!tag discard-outlet"
+            "notes": "!tag flash\n!tag pounce-fodder\n!tag tapped-payoff\n!tag card-draw\n!tag discard-outlet\n!tag triggered-ability\n!tag repeatable-loot\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU23 Skyskipper",
@@ -719,7 +719,7 @@
             "alias": "",
             "position": "33",
             "rotated": false,
-            "notes": "!tag etb\n!tag flicker"
+            "notes": "!tag etb\n!tag flicker\n!tag triggered-ability\n!tag evasion\n!tag flicker-creature"
         },
         {
             "card_name": "CU18 Bouncy Boy",
@@ -740,7 +740,7 @@
             "alias": "",
             "position": "34",
             "rotated": false,
-            "notes": "!tag second-draw\n!tag flicker"
+            "notes": "!tag second-draw\n!tag flicker\n!tag triggered-ability\n!tag repeatable-crime\n!tag flicker-creature\n!tag second-draw-matters"
         },
         {
             "card_name": "CR01 Cheetah Charm",
@@ -761,7 +761,7 @@
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag spot-removal\n!tag ping"
+            "notes": "!tag cheap-spell\n!tag spot-removal\n!tag ping\n!tag burn-any\n!tag modal\n!tag gives-haste\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CR02 Coalition Fanatic",
@@ -782,7 +782,7 @@
             "alias": "",
             "position": "36",
             "rotated": false,
-            "notes": "!tag ping\n!tag small"
+            "notes": "!tag ping\n!tag small\n!tag activated-ability\n!tag burn-any\n!tag sacrifice-self\n!tag spot-removal\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CR04 Pride Deserter",
@@ -803,7 +803,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": "!tag two-attackers\n!tag ping\n!tag small"
+            "notes": "!tag two-attackers\n!tag ping\n!tag small\n!tag attack-trigger\n!tag attacking-matters\n!tag pinger\n!tag burn-player\n!tag group-slug\n!tag triggered-ability"
         },
         {
             "card_name": "CR05 Coalition Radical",
@@ -824,7 +824,7 @@
             "alias": "",
             "position": "38",
             "rotated": false,
-            "notes": "!tag spell-payoff\n!tag small"
+            "notes": "!tag spell-payoff\n!tag small\n!tag triggered-ability\n!tag cast-trigger-you\n!tag french-vanilla"
         },
         {
             "card_name": "CR06 Coalition Engineer",
@@ -845,7 +845,7 @@
             "alias": "",
             "position": "39",
             "rotated": false,
-            "notes": "!tag evasion-granter\n!tag small-payoff\n!tag small"
+            "notes": "!tag evasion-granter\n!tag small-payoff\n!tag small\n!tag activated-ability"
         },
         {
             "card_name": "CR07 Coalition Archer",
@@ -866,7 +866,7 @@
             "alias": "",
             "position": "40",
             "rotated": false,
-            "notes": "!tag ping\n!tag discard-payoff\n!tag small"
+            "notes": "!tag ping\n!tag discard-payoff\n!tag small\n!tag triggered-ability\n!tag activated-ability\n!tag pinger\n!tag self-discard-matters\n!tag burn-player\n!tag group-slug"
         },
         {
             "card_name": "CR09 Recruit the Serfs",
@@ -887,7 +887,7 @@
             "alias": "",
             "position": "41",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag combat-trick\n!tag team-pump\n!tag soldier-matters"
+            "notes": "!tag cheap-spell\n!tag combat-trick\n!tag team-pump\n!tag soldier-matters\n!tag multiple-targets"
         },
         {
             "card_name": "CR11 Coalition Vanguard",
@@ -908,7 +908,7 @@
             "alias": "",
             "position": "42",
             "rotated": false,
-            "notes": "!tag discard-outlet\n!tag card-draw\n!tag small"
+            "notes": "!tag discard-outlet\n!tag card-draw\n!tag small\n!tag activated-ability\n!tag sacrifice-self\n!tag rummage\n!tag draw"
         },
         {
             "card_name": "CR12 Seize the Hour",
@@ -929,7 +929,7 @@
             "alias": "",
             "position": "43",
             "rotated": false,
-            "notes": "!tag discard-outlet\n!tag card-draw\n!tag combat-trick"
+            "notes": "!tag discard-outlet\n!tag card-draw\n!tag combat-trick\n!tag pure-draw\n!tag modal\n!tag multiple-targets\n!tag gives-first-strike\n!tag draw"
         },
         {
             "card_name": "CR13 Kindlesparker",
@@ -950,7 +950,7 @@
             "alias": "",
             "position": "44",
             "rotated": false,
-            "notes": "!tag ping\n!tag spell-payoff\n!tag small"
+            "notes": "!tag ping\n!tag spell-payoff\n!tag small\n!tag triggered-ability\n!tag activated-ability\n!tag cast-trigger-you\n!tag pinger\n!tag burn-player\n!tag group-slug"
         },
         {
             "card_name": "CR14 Leap Deserter",
@@ -971,7 +971,7 @@
             "alias": "",
             "position": "45",
             "rotated": false,
-            "notes": "!tag tapped-payoff\n!tag discard-outlet\n!tag card-draw"
+            "notes": "!tag tapped-payoff\n!tag discard-outlet\n!tag card-draw\n!tag triggered-ability\n!tag draw"
         },
         {
             "card_name": "CR15 Coalition Cannonmaster",
@@ -992,7 +992,7 @@
             "alias": "",
             "position": "46",
             "rotated": false,
-            "notes": "!tag discard-payoff\n!tag ping\n!tag cycling"
+            "notes": "!tag discard-payoff\n!tag ping\n!tag cycling\n!tag triggered-ability\n!tag draw\n!tag activate-from-hand\n!tag self-discard-matters\n!tag burn-player\n!tag group-slug\n!tag activated-ability"
         },
         {
             "card_name": "CR17 Leopard Hunter",
@@ -1013,7 +1013,7 @@
             "alias": "",
             "position": "47",
             "rotated": false,
-            "notes": "!tag discard-outlet\n!tag card-draw"
+            "notes": "!tag discard-outlet\n!tag card-draw\n!tag activated-ability\n!tag rummage\n!tag draw"
         },
         {
             "card_name": "CR18 Swaggering Braggart",
@@ -1034,7 +1034,7 @@
             "alias": "",
             "position": "48",
             "rotated": false,
-            "notes": "!tag etb\n!tag evasion-granter"
+            "notes": "!tag etb\n!tag evasion-granter\n!tag triggered-ability\n!tag evasion"
         },
         {
             "card_name": "CR19 Thief in the Night",
@@ -1055,7 +1055,7 @@
             "alias": "",
             "position": "49",
             "rotated": false,
-            "notes": "!tag discard-payoff\n!tag mana"
+            "notes": "!tag discard-payoff\n!tag mana\n!tag triggered-ability\n!tag self-discard-matters\n!tag mana-producer\n!tag ramp"
         },
         {
             "card_name": "CR21 Handfixer",
@@ -1076,7 +1076,7 @@
             "alias": "",
             "position": "50",
             "rotated": false,
-            "notes": "!tag discard-outlet\n!tag card-draw"
+            "notes": "!tag discard-outlet\n!tag card-draw\n!tag activated-ability\n!tag rummage\n!tag draw"
         },
         {
             "card_name": "CR22 Really Big Cat",
@@ -1097,7 +1097,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": "!tag spot-removal\n!tag ping\n!tag cycling"
+            "notes": "!tag spot-removal\n!tag ping\n!tag cycling\n!tag triggered-ability\n!tag draw\n!tag activate-from-hand\n!tag burn-any\n!tag activated-ability\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CW11 Acrobatic Maneuver",
@@ -1118,7 +1118,7 @@
             "alias": "",
             "position": "52",
             "rotated": false,
-            "notes": "!tag flicker\n!tag protects-creature\n!tag card-draw"
+            "notes": "!tag flicker\n!tag protects-creature\n!tag card-draw\n!tag flicker-creature\n!tag cantrip\n!tag pure-draw\n!tag draw"
         },
         {
             "card_name": "CR08 Tormenting Voice",
@@ -1139,7 +1139,7 @@
             "alias": "",
             "position": "53",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag discard-outlet\n!tag card-draw"
+            "notes": "!tag cheap-spell\n!tag discard-outlet\n!tag card-draw\n!tag draw\n!tag additional-cost"
         },
         {
             "card_name": "CL03 Thornwood Kloof",
@@ -1160,7 +1160,7 @@
             "alias": "",
             "position": "54",
             "rotated": false,
-            "notes": "!tag spell-payoff"
+            "notes": "!tag spell-payoff\n!tag activated-ability\n!tag pure-draw\n!tag burn-any\n!tag sacrifice-self\n!tag spot-removal\n!tag draw\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CL02 Sentinel Kopje",
@@ -1181,7 +1181,7 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": "!tag self-bounce"
+            "notes": "!tag self-bounce\n!tag activated-ability\n!tag pure-draw\n!tag sacrifice-self\n!tag rescue-creature\n!tag draw"
         },
         {
             "card_name": "CL01 Amber Veldt",
@@ -1202,7 +1202,7 @@
             "alias": "",
             "position": "56",
             "rotated": false,
-            "notes": "!tag cycling"
+            "notes": "!tag cycling\n!tag activated-ability\n!tag pure-draw\n!tag sacrifice-self\n!tag draw"
         },
         {
             "card_name": "CU11 Treeborne Pouncer",
@@ -1213,7 +1213,7 @@
             "color_identity": "U",
             "cost": "{2}{U}",
             "rules_text": "Flash [i](You may cast this spell any time you could cast an instant.)[/i]\nWhen this creature enters, choose one \u2014\n\u2022 Tap target creature.\n\u2022 Untap target creature.\n\u2022 Draw a card, then discard a card.",
-            "flavor_text": "[i]flavor text fixes formatting somehow[/i]",
+            "flavor_text": "[i][/i]",
             "pt": "1/3",
             "special_text": "",
             "shape": "normal",
@@ -1223,7 +1223,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": "!tag flash\n!tag etb\n!tag tapper-creature\n!tag untap\n!tag card-draw\n!tag discard-outlet\n!tag small"
+            "notes": "!tag flash\n!tag etb\n!tag tapper-creature\n!tag untap\n!tag card-draw\n!tag discard-outlet\n!tag small\n!tag triggered-ability\n!tag modal\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CZ01 Bird Counsel",
@@ -1244,7 +1244,7 @@
             "alias": "",
             "position": "58",
             "rotated": false,
-            "notes": "!tag etb\n!tag tapper-creature\n!tag small"
+            "notes": "!tag etb\n!tag tapper-creature\n!tag small\n!tag triggered-ability\n!tag evasion"
         },
         {
             "card_name": "CR16 Headsman\u2019s Stroke",
@@ -1265,7 +1265,7 @@
             "alias": "",
             "position": "59",
             "rotated": false,
-            "notes": "!tag spot-removal\n!tag tap-hate"
+            "notes": "!tag spot-removal\n!tag tap-hate\n!tag burn-any\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CZ03 Elder Counsel",
@@ -1286,7 +1286,7 @@
             "alias": "",
             "position": "60",
             "rotated": false,
-            "notes": "!tag etb\n!tag card-draw\n!tag discard-outlet\n!tag small"
+            "notes": "!tag etb\n!tag card-draw\n!tag discard-outlet\n!tag small\n!tag triggered-ability\n!tag modal\n!tag loot\n!tag draw"
         },
         {
             "card_name": "CU20 Thief\u2019s Stroke",
@@ -1307,7 +1307,7 @@
             "alias": "",
             "position": "61",
             "rotated": false,
-            "notes": "!tag card-draw\n!tag discard-outlet"
+            "notes": "!tag card-draw\n!tag discard-outlet\n!tag pure-draw\n!tag draw"
         },
         {
             "card_name": "CL04 Pride Cathedral",
@@ -1328,7 +1328,7 @@
             "alias": "",
             "position": "62",
             "rotated": false,
-            "notes": "!tag card-draw"
+            "notes": "!tag card-draw\n!tag activated-ability\n!tag pure-draw\n!tag sacrifice-self\n!tag draw"
         },
         {
             "card_name": "CL05 Leap Library",
@@ -1349,7 +1349,7 @@
             "alias": "",
             "position": "63",
             "rotated": false,
-            "notes": "!tag card-draw"
+            "notes": "!tag card-draw\n!tag activated-ability\n!tag pure-draw\n!tag sacrifice-self\n!tag draw"
         },
         {
             "card_name": "CL06 Coalition Armory",
@@ -1370,7 +1370,7 @@
             "alias": "",
             "position": "64",
             "rotated": false,
-            "notes": "!tag card-draw"
+            "notes": "!tag card-draw\n!tag activated-ability\n!tag pure-draw\n!tag sacrifice-self\n!tag draw"
         },
         {
             "card_name": "CZ05 Violent Counsel",
@@ -1412,7 +1412,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": ""
+            "notes": "!tag evasion"
         },
         {
             "card_name": "CR03 Shock",
@@ -1433,7 +1433,7 @@
             "alias": "",
             "position": "67",
             "rotated": false,
-            "notes": "!tag spot-removal"
+            "notes": "!tag spot-removal\n!tag burn-any\n!tag burn-creature\n!tag burn-planeswalker\n!tag burn-player\n!tag removal-creature\n!tag removal-planeswalker"
         },
         {
             "card_name": "CU16 Words, Words, Words",
@@ -1454,7 +1454,7 @@
             "alias": "",
             "position": "68",
             "rotated": false,
-            "notes": "!tag card-draw\n!tag discard-outlet"
+            "notes": "!tag card-draw\n!tag discard-outlet\n!tag pure-draw\n!tag burst-draw\n!tag draw"
         },
         {
             "card_name": "CU08 Rude Interruption",
@@ -1475,7 +1475,7 @@
             "alias": "",
             "position": "69",
             "rotated": false,
-            "notes": "!tag cheap-spell\n!tag counterspell"
+            "notes": "!tag cheap-spell\n!tag counterspell\n!tag counterspell-soft"
         },
         {
             "card_name": "CU09 Leap Scoundrel",
@@ -1496,7 +1496,7 @@
             "alias": "",
             "position": "70",
             "rotated": false,
-            "notes": "!tag flash\n!tag etb\n!tag bounce\n!tag self-bounce\n!tag small"
+            "notes": "!tag flash\n!tag etb\n!tag bounce\n!tag self-bounce\n!tag small\n!tag triggered-ability"
         },
         {
             "card_name": "CW18 Coalition Mediator",
@@ -1517,7 +1517,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": "!tag needs-red\n!tag cycling"
+            "notes": "!tag needs-red\n!tag cycling\n!tag draw\n!tag activate-from-hand\n!tag gains-menace\n!tag activated-ability\n!tag evasion"
         },
         {
             "card_name": "CW09 Big Cat",
@@ -1559,7 +1559,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": "!tag small"
+            "notes": "!tag small\n!tag activated-ability\n!tag gives-haste"
         },
         {
             "card_name": "CU17 Leap Outrider",
@@ -1580,7 +1580,7 @@
             "alias": "",
             "position": "74",
             "rotated": false,
-            "notes": "!tag self-bounce\n!tag discard-outlet"
+            "notes": "!tag self-bounce\n!tag discard-outlet\n!tag activated-ability\n!tag evasion"
         },
         {
             "card_name": "CW19 Leap Mediator",
@@ -1601,7 +1601,7 @@
             "alias": "",
             "position": "75",
             "rotated": false,
-            "notes": "!tag needs-blue"
+            "notes": "!tag needs-blue\n!tag gains-flying\n!tag evasion"
         },
         {
             "card_name": "CR20 Rogue Rememberer",
@@ -1622,7 +1622,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": "!tag etb\n!tag spell-payoff"
+            "notes": "!tag etb\n!tag spell-payoff\n!tag triggered-ability\n!tag hate-graveyard"
         },
         {
             "card_name": "CW22 Swordsman\u2019s Stroke",
@@ -1643,7 +1643,7 @@
             "alias": "",
             "position": "77",
             "rotated": false,
-            "notes": "!tag spot-removal\n!tag flicker"
+            "notes": "!tag spot-removal\n!tag flicker\n!tag flicker-creature"
         },
         {
             "card_name": "CZ02 Coalition Smuggler",
@@ -1664,7 +1664,7 @@
             "alias": "",
             "position": "78",
             "rotated": false,
-            "notes": "!tag second-spell\n!tag mana\n!tag small"
+            "notes": "!tag second-spell\n!tag mana\n!tag small\n!tag triggered-ability\n!tag activated-ability\n!tag cast-trigger-you\n!tag mana-producer\n!tag second-spell-matters\n!tag mana-filter\n!tag ramp"
         },
         {
             "card_name": "CZ04 Leap Smuggler",
@@ -1685,7 +1685,7 @@
             "alias": "",
             "position": "79",
             "rotated": false,
-            "notes": "!tag second-draw\n!tag mana\n!tag small"
+            "notes": "!tag second-draw\n!tag mana\n!tag small\n!tag triggered-ability\n!tag activated-ability\n!tag second-draw-matters\n!tag mana-producer\n!tag mana-filter\n!tag ramp"
         }
     ]
 }
