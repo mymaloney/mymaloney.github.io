@@ -1,4 +1,24 @@
-﻿VERSION 18 CHANGELOG
+﻿VERSION 19 CHANGELOG
+====================
+
+
+
+CU02 Wise Leaper
+rules_text: {U}, {T}: Target creature gains flying until end of turn. [i](That creature can’t be blocked except by creatures with flying or reach.)[/i] => {U}, {T}: Another target creature gains flying until end of turn. Activate only as a sorcery. [i](That creature can’t be blocked except by creatures with flying or reach.)[/i]
+
+CU10 The Twiddler
+rules_text: {T}: Tap or untap target creature. => {T}: Tap or untap target creature. Activate only as a sorcery.
+
+CU20 Thief’s Stroke
+rules_text: Pounce {1}{R} [i](You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Draw three cards. Then if this spell was pounced, discard three cards. => Pounce {1}{R} [i](You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner’s hand.)[/i]
+If this spell was pounced, discard three cards. Draw three cards.
+
+CR10 Hastemaker
+rules_text: {T}: Target creature gains haste until end of turn. [i](That creature can attack and {T} as soon as it comes under your control.)[/i] => {T}: Another target creature gains haste until end of turn. Activate only as a sorcery. [i](That creature can attack and {T} as soon as it comes under your control.)[/i]
+
+
+VERSION 18 CHANGELOG
 ====================
 
 

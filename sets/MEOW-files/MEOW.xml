@@ -344,7 +344,7 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 		</card>
 		<card>
 			<name>CU02 Wise Leaper</name>
-			<text>{U}, {T}: Target creature gains flying until end of turn. (That creature can&apos;t be blocked except by creatures with flying or reach.)</text>
+			<text>{U}, {T}: Another target creature gains flying until end of turn. Activate only as a sorcery. (That creature can&apos;t be blocked except by creatures with flying or reach.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/19.png" num="31">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -447,7 +447,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		</card>
 		<card>
 			<name>CU10 The Twiddler</name>
-			<text>{T}: Tap or untap target creature.</text>
+			<text>{T}: Tap or untap target creature. Activate only as a sorcery.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/25.png" num="39">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -1089,7 +1089,7 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 		<card>
 			<name>CU20 Thief&apos;s Stroke</name>
 			<text>Pounce {1}{R} (You may cast this spell for {1}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
-Draw three cards. Then if this spell was pounced, discard three cards.</text>
+If this spell was pounced, discard three cards. Draw three cards.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/61.png" num="49">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -1293,7 +1293,7 @@ Cycling {R} ({R}, Discard this card: Draw a card.)</text>
 		</card>
 		<card>
 			<name>CR10 Hastemaker</name>
-			<text>{T}: Target creature gains haste until end of turn. (That creature can attack and {T} as soon as it comes under your control.)</text>
+			<text>{T}: Another target creature gains haste until end of turn. Activate only as a sorcery. (That creature can attack and {T} as soon as it comes under your control.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/73.png" num="16">MEOW</set>
 			<prop>
 				<layout>normal</layout>
