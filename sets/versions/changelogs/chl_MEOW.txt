@@ -1,4 +1,13 @@
-﻿VERSION 17 CHANGELOG
+﻿VERSION 18 CHANGELOG
+====================
+
+
+
+CU11 Treeborne Pouncer
+artist: Maloney => Kirsten Jacobus
+
+
+VERSION 17 CHANGELOG
 ====================
 
 
