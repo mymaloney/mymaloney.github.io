@@ -1219,7 +1219,7 @@
             "shape": "normal",
             "set": "MEOW",
             "loyalty": "",
-            "artist": "Maloney",
+            "artist": "Kirsten Jacobus",
             "alias": "",
             "position": "57",
             "rotated": false,
@@ -1688,5 +1688,5 @@
             "notes": "!tag second-draw\n!tag mana\n!tag small\n!tag triggered-ability\n!tag activated-ability\n!tag second-draw-matters\n!tag mana-producer\n!tag mana-filter\n!tag ramp"
         }
     ],
-    "version": 17
+    "version": 18
 }
