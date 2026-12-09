@@ -5,7 +5,7 @@
 			<name>MEOW</name>
 			<longname>MEOW</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-04</releasedate>
+			<releasedate>2026-12-09</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -166,7 +166,7 @@ When this creature enters, exile up to one other target creature you control, th
 		<card>
 			<name>CW10 Pride Outrider</name>
 			<text>Cycling {1}{W} ({1}{W}, Discard this card: Draw a card.)
-When you cycle this card, tap target creature. It doesn&apos;t untap during its controller&apos;s next untap step.</text>
+When you cycle this card, return target spell to its owner&apos;s hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/9.png" num="62">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -319,7 +319,7 @@ Cycling {1}{W} ({1}{W}, Discard this card: Draw a card.)</text>
 				<cmc>5</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/4</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -361,8 +361,7 @@ Flying (This creature can&apos;t be blocked except by creatures with flying or r
 		</card>
 		<card>
 			<name>CU03 Change of Spots</name>
-			<text>Target creature gets +1/+2 and gains ward 2 until end of turn. (Whenever that creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
-Draw a card.</text>
+			<text>Target creature gets +1/+1 and gains hexproof until end of turn. (That creature can&apos;t be the target of spells or abilities your opponents control.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/20.png" num="32">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -500,17 +499,15 @@ When this creature enters, draw a card, then discard a card.</text>
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CU14 Confuscate and Bebother</name>
-			<text>Choose one —
-• Counter target spell unless its controller pays {4}.
-• Draw two cards, then discard a card.</text>
+			<name>CU14 Befuddle</name>
+			<text>Tap target creature. It doesn&apos;t untap during its controller&apos;s next untap step.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/28.png" num="43">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>1UU</manacost>
+				<manacost>2U</manacost>
 				<cmc>3</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
@@ -554,7 +551,7 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU21 Flinger</name>
 			<text>Pounce {2}{U} (You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
-Whenever this creature attacks, return up to one target creature to its owner&apos;s hand.</text>
+When this creature enters, return up to one target creature to its owner&apos;s hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/31.png" num="50">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -589,14 +586,13 @@ Whenever this creature becomes tapped, draw a card, then discard a card.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU23 Skyskipper</name>
-			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-When this creature enters, exile up to one other target creature and return that card to the battlefield under its owner&apos;s control.</text>
+			<name>CU23 Leaplaw Enforcer</name>
+			<text>Whenever a creature an opponent controls becomes tapped, if it isn&apos;t being declared as an attacker, you may draw a card.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/33.png" num="52">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Shaman</type>
+				<type>Creature — Cat Advisor</type>
 				<maintype>Creature</maintype>
 				<manacost>4U</manacost>
 				<cmc>5</cmc>
@@ -607,21 +603,22 @@ When this creature enters, exile up to one other target creature and return that
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU18 Bouncy Boy</name>
-			<text>Whenever you draw your second card each turn, exile up to one target creature and return that card to the battlefield under its owner&apos;s control.</text>
+			<name>CU18 Pounce Bounce</name>
+			<text>Pounce {U}{U} (You may cast this spell for {U}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
+Return target creature to its owner&apos;s hand.
+Draw a card.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/34.png" num="47">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Rogue Shaman</type>
-				<maintype>Creature</maintype>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
 				<manacost>3U</manacost>
 				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>4/2</pt>
 			</prop>
-			<tablerow>2</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CR01 Cheetah Charm</name>
@@ -661,7 +658,7 @@ When this creature enters, exile up to one other target creature and return that
 		</card>
 		<card>
 			<name>CR04 Pride Deserter</name>
-			<text>Whenever you attack with two or more creatures, this creature deals 1 damage to each opponent.</text>
+			<text>Whenever you attack with two or more creatures, this creature deals 2 damage to each opponent.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/37.png" num="10">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -731,7 +728,7 @@ Whenever you discard a card, untap this creature.</text>
 		</card>
 		<card>
 			<name>CR09 Recruit the Serfs</name>
-			<text>Up to two target creatures each get +2/+0 until end of turn.</text>
+			<text>Up to two target creatures each get +2/+0 and gain reach until end of turn. (Those creatures can block creatures with flying.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/41.png" num="15">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -837,9 +834,8 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR17 Leopard Hunter</name>
-			<text>Reach (This creature can block creatures with flying.)
-{2}{R}, Discard a card: Draw a card.</text>
+			<name>CR17 Coalition Mercenary</name>
+			<text>Whenever you draw your second card each turn, this creature gets +2/+0 and menace until end of turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/47.png" num="23">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -850,14 +846,13 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 				<cmc>4</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>4/3</pt>
+				<pt>3/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR18 Swaggering Braggart</name>
-			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
-When this creature enters, target creature can&apos;t block this turn.</text>
+			<name>CR18 Greedy Slinger</name>
+			<text>Whenever you cast your second spell each turn, this creature deals 2 damage to each opponent.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/48.png" num="24">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -873,21 +868,20 @@ When this creature enters, target creature can&apos;t block this turn.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR19 Thief in the Night</name>
-			<text>Whenever you discard a card, add {R}.</text>
+			<name>CR19 Inner Fire</name>
+			<text>Add {R} for each card in your hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/49.png" num="25">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Rogue</type>
-				<maintype>Creature</maintype>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
 				<manacost>3R</manacost>
 				<cmc>4</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>4/3</pt>
 			</prop>
-			<tablerow>2</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CR21 Handfixer</name>
@@ -927,21 +921,21 @@ When you cycle this card, it deals 2 damage to any target.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CW11 Acrobatic Maneuver</name>
-			<text>Exile target creature you control, then return that card to the battlefield under its owner&apos;s control.
-Draw a card.</text>
+			<name>CW11 Plowshare Keeper</name>
+			<text>Whenever you discard a card, return up to one permanent card with mana value 2 or less from your graveyard to your hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/52.png" num="63">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Instant</type>
-				<maintype>Instant</maintype>
+				<type>Creature — Cat Rogue Shaman</type>
+				<maintype>Creature</maintype>
 				<manacost>2W</manacost>
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
 			</prop>
-			<tablerow>3</tablerow>
+			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>CR08 Tormenting Voice</name>
@@ -1033,22 +1027,21 @@ When this creature enters, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CZ01 Bird Counsel</name>
-			<text>Flying (This creature can&apos;t be blocked except by creatures with flying or reach.)
-When this creature enters, tap target creature.</text>
+			<name>CZ01 Twiddle 2</name>
+			<text>Tap or untap target creature.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/58.png" num="76">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Bird Advisor</type>
-				<maintype>Creature</maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>W/U</manacost>
 				<cmc>1</cmc>
 				<colors>WU</colors>
 				<coloridentity>WU</coloridentity>
 				<pt>1/1</pt>
 			</prop>
-			<tablerow>2</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CR16 Headsman&apos;s Stroke</name>
@@ -1068,23 +1061,22 @@ This spell deals 4 damage to any target. If this spell was pounced, it can targe
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>CZ03 Elder Counsel</name>
-			<text>When this creature enters, choose one —
-• Target creature gets +1/+1 until end of turn.
-• Draw a card, then discard a card.</text>
+			<name>CZ03 Mana Infuse</name>
+			<text>Target creature gets +1/+1 until end of turn.
+Draw a card.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/60.png" num="78">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Rogue</type>
-				<maintype>Creature</maintype>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
 				<manacost>U/R</manacost>
 				<cmc>1</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
 				<pt>1/1</pt>
 			</prop>
-			<tablerow>2</tablerow>
+			<tablerow>3</tablerow>
 		</card>
 		<card>
 			<name>CU20 Thief&apos;s Stroke</name>
@@ -1173,19 +1165,20 @@ If this spell was pounced, discard three cards. Draw three cards.</text>
 		</card>
 		<card>
 			<name>CR23 The Violent Majority</name>
-			<text>Pounce {2}{R} (You may cast this spell for {2}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
-Menace, trample (This creature can&apos;t be blocked except by two or more creatures. This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)</text>
+			<text>Pounce {R}{R}{R} (You may cast this spell for {R}{R}{R} if you also return a tapped creature you control to its owner&apos;s hand.)
+Trample (This creature can deal excess combat damage to the player or planeswalker it&apos;s attacking.)
+Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/66.png" num="29">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Scout</type>
+				<type>Creature — Cat Wizard</type>
 				<maintype>Creature</maintype>
 				<manacost>4R</manacost>
 				<cmc>5</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
-				<pt>4/4</pt>
+				<pt>5/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1241,18 +1234,18 @@ Draw three cards. If this spell wasn&apos;t pounced, discard a card.</text>
 		<card>
 			<name>CU09 Leap Scoundrel</name>
 			<text>Flash (You may cast this spell any time you could cast an instant.)
-When this creature enters, return up to one target creature to its owner&apos;s hand.</text>
+When this creature enters, return up to one target creature you control to its owner&apos;s hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/70.png" num="38">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Cat Shaman Advisor</type>
+				<type>Creature — Cat Shaman</type>
 				<maintype>Creature</maintype>
 				<manacost>1U</manacost>
 				<cmc>2</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>2/2</pt>
+				<pt>1/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1381,7 +1374,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 		</card>
 		<card>
 			<name>CZ02 Coalition Smuggler</name>
-			<text>Whenever you cast your second spell each turn, add {R}.
+			<text>Menace (This creature can only be blocked by two or more creatures.)
 {1}: Add {U} or {W}. Activate only once each turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/78.png" num="77">MEOW</set>
 			<prop>
@@ -1399,7 +1392,7 @@ Exile target creature. If this spell was pounced, return it to the battlefield u
 		</card>
 		<card>
 			<name>CZ04 Leap Smuggler</name>
-			<text>Whenever you draw your second card each turn, add {U}.
+			<text>Flying (This creature can only be blocked by creatures with flying or reach.)
 {1}: Add {R} or {W}. Activate only once each turn.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/79.png" num="79">MEOW</set>
 			<prop>

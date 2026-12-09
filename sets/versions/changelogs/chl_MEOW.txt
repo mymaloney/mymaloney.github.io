@@ -1,4 +1,79 @@
-﻿VERSION 19 CHANGELOG
+﻿VERSION 20 CHANGELOG
+====================
+
+CU14 Befuddle added.
+CU23 Leaplaw Enforcer added.
+CU18 Pounce Bounce added.
+CR17 Coalition Mercenary added.
+CR18 Greedy Slinger added.
+CR19 Inner Fire added.
+CW11 Plowshare Keeper added.
+CZ01 Twiddle 2 added.
+CZ03 Mana Infuse added.
+
+CU14 Confuscate and Bebother removed.
+CU23 Skyskipper removed.
+CU18 Bouncy Boy removed.
+CR17 Leopard Hunter removed.
+CR18 Swaggering Braggart removed.
+CR19 Thief in the Night removed.
+CW11 Acrobatic Maneuver removed.
+CZ01 Bird Counsel removed.
+CZ03 Elder Counsel removed.
+
+CW10 Pride Outrider
+rules_text: Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+When you cycle this card, tap target creature. It doesn’t untap during its controller’s next untap step. => Cycling {1}{W} [i]({1}{W}, Discard this card: Draw a card.)[/i]
+When you cycle this card, return target spell to its owner's hand.
+
+CW23 Pride Protector
+pt: 2/4 => 4/4
+
+CU03 Change of Spots
+rules_text: Target creature gets +1/+2 and gains ward 2 until end of turn. [i](Whenever that creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+Draw a card. => Target creature gets +1/+1 and gains hexproof until end of turn. [i](That creature can't be the target of spells or abilities your opponents control.)[/i]
+
+CU21 Flinger
+rules_text: Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Whenever this creature attacks, return up to one target creature to its owner’s hand. => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+When this creature enters, return up to one target creature to its owner’s hand.
+
+CR04 Pride Deserter
+rules_text: Whenever you attack with two or more creatures, this creature deals 1 damage to each opponent. => Whenever you attack with two or more creatures, this creature deals 2 damage to each opponent.
+
+CR09 Recruit the Serfs
+rules_text: Up to two target creatures each get +2/+0 until end of turn. => Up to two target creatures each get +2/+0 and gain reach until end of turn. [i](Those creatures can block creatures with flying.)[/i]
+
+CR23 The Violent Majority
+type: Creature — Cat Scout => Creature — Cat Wizard
+rules_text: Pounce {2}{R} [i](You may cast this spell for {2}{R} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Menace, trample [i](This creature can’t be blocked except by two or more creatures. This creature can deal excess combat damage to the player or planeswalker it’s attacking.)[/i] => Pounce {R}{R}{R} [i](You may cast this spell for {R}{R}{R} if you also return a tapped creature you control to its owner’s hand.)[/i]
+Trample [i](This creature can deal excess combat damage to the player or planeswalker it’s attacking.)[/i]
+Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+flavor_text: [i]“Rebellious subjects, enemies to peace,
+Profaners of this neighbour-stained steel—“
+—Romeo and Juliet, Act I, Scene 1[/i] => [i][/i]
+pt: 4/4 => 5/5
+
+CU09 Leap Scoundrel
+type: Creature — Cat Shaman Advisor => Creature — Cat Shaman
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return up to one target creature to its owner’s hand. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, return up to one target creature you control to its owner’s hand.
+pt: 2/2 => 1/1
+
+CZ02 Coalition Smuggler
+rules_text: Whenever you cast your second spell each turn, add {R}.
+{1}: Add {U} or {W}. Activate only once each turn. => Menace [i](This creature can only be blocked by two or more creatures.)[/i]
+{1}: Add {U} or {W}. Activate only once each turn.
+
+CZ04 Leap Smuggler
+rules_text: Whenever you draw your second card each turn, add {U}.
+{1}: Add {R} or {W}. Activate only once each turn. => Flying [i](This creature can only be blocked by creatures with flying or reach.)[/i]
+{1}: Add {R} or {W}. Activate only once each turn.
+
+
+VERSION 19 CHANGELOG
 ====================
 
 

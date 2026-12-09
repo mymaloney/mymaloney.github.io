@@ -281,9 +281,9 @@
 			}
 		},
 		{
-			"name": "CU14 Confuscate and Bebother",
+			"name": "CU14 Befuddle",
 			"rarity": "common",
-			"mana_cost": "{1}{U}{U}",
+			"mana_cost": "{2}{U}",
 			"type": "Instant",
 			"collector_number": "43",
 			"image_uris": {
@@ -331,20 +331,20 @@
 			}
 		},
 		{
-			"name": "CU23 Skyskipper",
+			"name": "CU23 Leaplaw Enforcer",
 			"rarity": "common",
 			"mana_cost": "{4}{U}",
-			"type": "Creature — Cat Shaman",
+			"type": "Creature — Cat Advisor",
 			"collector_number": "52",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/33.png"
 			}
 		},
 		{
-			"name": "CU18 Bouncy Boy",
+			"name": "CU18 Pounce Bounce",
 			"rarity": "common",
 			"mana_cost": "{3}{U}",
-			"type": "Creature — Cat Rogue Shaman",
+			"type": "Sorcery",
 			"collector_number": "47",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/34.png"
@@ -471,7 +471,7 @@
 			}
 		},
 		{
-			"name": "CR17 Leopard Hunter",
+			"name": "CR17 Coalition Mercenary",
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Cat Rogue",
@@ -481,7 +481,7 @@
 			}
 		},
 		{
-			"name": "CR18 Swaggering Braggart",
+			"name": "CR18 Greedy Slinger",
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Cat Rogue",
@@ -491,10 +491,10 @@
 			}
 		},
 		{
-			"name": "CR19 Thief in the Night",
+			"name": "CR19 Inner Fire",
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
-			"type": "Creature — Cat Rogue",
+			"type": "Sorcery",
 			"collector_number": "25",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/49.png"
@@ -521,10 +521,10 @@
 			}
 		},
 		{
-			"name": "CW11 Acrobatic Maneuver",
+			"name": "CW11 Plowshare Keeper",
 			"rarity": "common",
 			"mana_cost": "{2}{W}",
-			"type": "Instant",
+			"type": "Creature — Cat Rogue Shaman",
 			"collector_number": "63",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/52.png"
@@ -581,10 +581,10 @@
 			}
 		},
 		{
-			"name": "CZ01 Bird Counsel",
+			"name": "CZ01 Twiddle 2",
 			"rarity": "common",
 			"mana_cost": "{W/U}",
-			"type": "Creature — Bird Advisor",
+			"type": "Instant",
 			"collector_number": "76",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/58.png"
@@ -601,10 +601,10 @@
 			}
 		},
 		{
-			"name": "CZ03 Elder Counsel",
+			"name": "CZ03 Mana Infuse",
 			"rarity": "common",
 			"mana_cost": "{U/R}",
-			"type": "Creature — Cat Rogue",
+			"type": "Instant",
 			"collector_number": "78",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/60.png"
@@ -664,7 +664,7 @@
 			"name": "CR23 The Violent Majority",
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
-			"type": "Creature — Cat Scout",
+			"type": "Creature — Cat Wizard",
 			"collector_number": "29",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/66.png"
@@ -704,7 +704,7 @@
 			"name": "CU09 Leap Scoundrel",
 			"rarity": "common",
 			"mana_cost": "{1}{U}",
-			"type": "Creature — Cat Shaman Advisor",
+			"type": "Creature — Cat Shaman",
 			"collector_number": "38",
 			"image_uris": {
 				"en": "https://mymaloney.github.io/sets/MEOW-files/img/70.png"
@@ -833,13 +833,13 @@
 	8 CU10 The Twiddler
 	8 CU12 Flying Dork
 	8 CU13 Amazing Acrobatics
-	8 CU14 Confuscate and Bebother
+	8 CU14 Befuddle
 	8 CU15 Leap Mercenary
 	8 CU19 Apprentice Rememberer
 	8 CU21 Flinger
 	8 CU22 Belated Reinforcement
-	8 CU23 Skyskipper
-	8 CU18 Bouncy Boy
+	8 CU23 Leaplaw Enforcer
+	8 CU18 Pounce Bounce
 	8 CR01 Cheetah Charm
 	8 CR02 Coalition Fanatic
 	8 CR04 Pride Deserter
@@ -852,20 +852,20 @@
 	8 CR13 Kindlesparker
 	8 CR14 Leap Deserter
 	8 CR15 Coalition Cannonmaster
-	8 CR17 Leopard Hunter
-	8 CR18 Swaggering Braggart
-	8 CR19 Thief in the Night
+	8 CR17 Coalition Mercenary
+	8 CR18 Greedy Slinger
+	8 CR19 Inner Fire
 	8 CR21 Handfixer
 	8 CR22 Really Big Cat
-	8 CW11 Acrobatic Maneuver
+	8 CW11 Plowshare Keeper
 	8 CR08 Tormenting Voice
 	8 CL03 Thornwood Kloof
 	8 CL02 Sentinel Kopje
 	8 CL01 Amber Veldt
 	8 CU11 Treeborne Pouncer
-	8 CZ01 Bird Counsel
+	8 CZ01 Twiddle 2
 	8 CR16 Headsman’s Stroke
-	8 CZ03 Elder Counsel
+	8 CZ03 Mana Infuse
 	8 CU20 Thief’s Stroke
 	8 CL04 Pride Cathedral
 	8 CL05 Leap Library
@@ -914,13 +914,13 @@
 	8 CU10 The Twiddler
 	8 CU12 Flying Dork
 	8 CU13 Amazing Acrobatics
-	8 CU14 Confuscate and Bebother
+	8 CU14 Befuddle
 	8 CU15 Leap Mercenary
 	8 CU19 Apprentice Rememberer
 	8 CU21 Flinger
 	8 CU22 Belated Reinforcement
-	8 CU23 Skyskipper
-	8 CU18 Bouncy Boy
+	8 CU23 Leaplaw Enforcer
+	8 CU18 Pounce Bounce
 	8 CR01 Cheetah Charm
 	8 CR02 Coalition Fanatic
 	8 CR04 Pride Deserter
@@ -933,20 +933,20 @@
 	8 CR13 Kindlesparker
 	8 CR14 Leap Deserter
 	8 CR15 Coalition Cannonmaster
-	8 CR17 Leopard Hunter
-	8 CR18 Swaggering Braggart
-	8 CR19 Thief in the Night
+	8 CR17 Coalition Mercenary
+	8 CR18 Greedy Slinger
+	8 CR19 Inner Fire
 	8 CR21 Handfixer
 	8 CR22 Really Big Cat
-	8 CW11 Acrobatic Maneuver
+	8 CW11 Plowshare Keeper
 	8 CR08 Tormenting Voice
 	8 CL03 Thornwood Kloof
 	8 CL02 Sentinel Kopje
 	8 CL01 Amber Veldt
 	8 CU11 Treeborne Pouncer
-	8 CZ01 Bird Counsel
+	8 CZ01 Twiddle 2
 	8 CR16 Headsman’s Stroke
-	8 CZ03 Elder Counsel
+	8 CZ03 Mana Infuse
 	8 CU20 Thief’s Stroke
 	8 CL04 Pride Cathedral
 	8 CL05 Leap Library
@@ -995,13 +995,13 @@
 	12 CU10 The Twiddler
 	12 CU12 Flying Dork
 	12 CU13 Amazing Acrobatics
-	12 CU14 Confuscate and Bebother
+	12 CU14 Befuddle
 	12 CU15 Leap Mercenary
 	12 CU19 Apprentice Rememberer
 	12 CU21 Flinger
 	12 CU22 Belated Reinforcement
-	12 CU23 Skyskipper
-	12 CU18 Bouncy Boy
+	12 CU23 Leaplaw Enforcer
+	12 CU18 Pounce Bounce
 	12 CR01 Cheetah Charm
 	12 CR02 Coalition Fanatic
 	12 CR04 Pride Deserter
@@ -1014,20 +1014,20 @@
 	12 CR13 Kindlesparker
 	12 CR14 Leap Deserter
 	12 CR15 Coalition Cannonmaster
-	12 CR17 Leopard Hunter
-	12 CR18 Swaggering Braggart
-	12 CR19 Thief in the Night
+	12 CR17 Coalition Mercenary
+	12 CR18 Greedy Slinger
+	12 CR19 Inner Fire
 	12 CR21 Handfixer
 	12 CR22 Really Big Cat
-	12 CW11 Acrobatic Maneuver
+	12 CW11 Plowshare Keeper
 	12 CR08 Tormenting Voice
 	12 CL03 Thornwood Kloof
 	12 CL02 Sentinel Kopje
 	12 CL01 Amber Veldt
 	12 CU11 Treeborne Pouncer
-	12 CZ01 Bird Counsel
+	12 CZ01 Twiddle 2
 	12 CR16 Headsman’s Stroke
-	12 CZ03 Elder Counsel
+	12 CZ03 Mana Infuse
 	12 CU20 Thief’s Stroke
 	12 CL04 Pride Cathedral
 	12 CL05 Leap Library
@@ -1076,13 +1076,13 @@
 	6 CU10 The Twiddler
 	6 CU12 Flying Dork
 	6 CU13 Amazing Acrobatics
-	6 CU14 Confuscate and Bebother
+	6 CU14 Befuddle
 	6 CU15 Leap Mercenary
 	6 CU19 Apprentice Rememberer
 	6 CU21 Flinger
 	6 CU22 Belated Reinforcement
-	6 CU23 Skyskipper
-	6 CU18 Bouncy Boy
+	6 CU23 Leaplaw Enforcer
+	6 CU18 Pounce Bounce
 	6 CR01 Cheetah Charm
 	6 CR02 Coalition Fanatic
 	6 CR04 Pride Deserter
@@ -1095,20 +1095,20 @@
 	6 CR13 Kindlesparker
 	6 CR14 Leap Deserter
 	6 CR15 Coalition Cannonmaster
-	6 CR17 Leopard Hunter
-	6 CR18 Swaggering Braggart
-	6 CR19 Thief in the Night
+	6 CR17 Coalition Mercenary
+	6 CR18 Greedy Slinger
+	6 CR19 Inner Fire
 	6 CR21 Handfixer
 	6 CR22 Really Big Cat
-	6 CW11 Acrobatic Maneuver
+	6 CW11 Plowshare Keeper
 	6 CR08 Tormenting Voice
 	6 CL03 Thornwood Kloof
 	6 CL02 Sentinel Kopje
 	6 CL01 Amber Veldt
 	6 CU11 Treeborne Pouncer
-	6 CZ01 Bird Counsel
+	6 CZ01 Twiddle 2
 	6 CR16 Headsman’s Stroke
-	6 CZ03 Elder Counsel
+	6 CZ03 Mana Infuse
 	6 CU20 Thief’s Stroke
 	6 CL04 Pride Cathedral
 	6 CL05 Leap Library

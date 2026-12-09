@@ -300,7 +300,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CW11 Acrobatic Maneuver",
+        "card_name": "CW11 Plowshare Keeper",
         "number": 63,
         "shape": "normal",
         "set": "MEOW",
@@ -398,7 +398,7 @@
         "position": "10"
     },
     {
-        "card_name": "CU14 Confuscate and Bebother",
+        "card_name": "CU14 Befuddle",
         "number": 43,
         "shape": "normal",
         "set": "MEOW",
@@ -499,7 +499,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CR17 Leopard Hunter",
+        "card_name": "CR17 Coalition Mercenary",
         "number": 23,
         "shape": "normal",
         "set": "MEOW",
@@ -518,7 +518,7 @@
         "position": "71"
     },
     {
-        "card_name": "CU18 Bouncy Boy",
+        "card_name": "CU18 Pounce Bounce",
         "number": 47,
         "shape": "normal",
         "set": "MEOW",
@@ -529,7 +529,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CR18 Swaggering Braggart",
+        "card_name": "CR18 Greedy Slinger",
         "number": 24,
         "shape": "normal",
         "set": "MEOW",
@@ -559,7 +559,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CR19 Thief in the Night",
+        "card_name": "CR19 Inner Fire",
         "number": 25,
         "shape": "normal",
         "set": "MEOW",
@@ -668,7 +668,7 @@
         "position": "17"
     },
     {
-        "card_name": "CU23 Skyskipper",
+        "card_name": "CU23 Leaplaw Enforcer",
         "number": 52,
         "shape": "normal",
         "set": "MEOW",
@@ -703,7 +703,7 @@
     },
     "a->gold",
     {
-        "card_name": "CZ01 Bird Counsel",
+        "card_name": "CZ01 Twiddle 2",
         "number": 76,
         "shape": "normal",
         "set": "MEOW",
@@ -741,7 +741,7 @@
         "card_name": "e"
     },
     {
-        "card_name": "CZ03 Elder Counsel",
+        "card_name": "CZ03 Mana Infuse",
         "number": 78,
         "shape": "normal",
         "set": "MEOW",
