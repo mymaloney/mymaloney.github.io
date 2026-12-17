@@ -1,4 +1,44 @@
-﻿VERSION 20 CHANGELOG
+﻿VERSION 21 CHANGELOG
+====================
+
+CR19 Better Inner Fire added.
+
+CR19 Inner Fire removed.
+
+CW15 Lurking Captor
+cost: {2}{W} => {1}{W}{W}
+rules_text: When this creature enters, exile target nonland permanent until this creature leaves the battlefield. => When this creature enters, exile target nonland permanent with mana value less than or equal to your devotion to white until this creature leaves the battlefield. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]
+
+CW20 Morale Officer
+cost: {3}{W} => {2}{W}{W}
+rules_text: Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, creatures you control get +1/+1 until end of turn. => Flash [i](You may cast this spell any time you could cast an instant.)[/i]
+When this creature enters, creatures you control get +X/+X until end of turn, where X is your devotion to white. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]
+flavor_text: [i]“All things are ready, if our minds be so.”
+—Henry V, Act IV, Scene 3[/i] => [i][/i]
+
+CW17 Rousing Returner
+cost: {3}{W} => {2}{W}{W}
+rules_text: When this creature enters, return target creature with mana value 2 or less from your graveyard to the battlefield. => When this creature enters, return target creature with mana value less than or equal to your devotion to white from your graveyard to the battlefield. [i](Each {W} in the mana costs of permanents you control counts toward your devotion to white.)[/i]
+
+CU21 Flinger
+cost: {4}{U} => {3}{U}{U}
+rules_text: Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+When this creature enters, return up to one target creature to its owner’s hand. => Pounce {2}{U} [i](You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner’s hand.)[/i]
+When this creature enters, return up to one target creature with mana value less than or equal to your devotion to blue to its owner’s hand. [i](Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)[/i]
+
+CR02 Coalition Fanatic
+rules_text: Haste [i](This creature can attack and {T} as soon as it comes under your control.)[/i]
+{T}, Sacrifice this creature: This creature deals 1 damage to any target. => Haste [i](This creature can attack and {T} as soon as it comes under your control.)[/i]
+{T}, Sacrifice this creature: This creature deals X damage to any target, where X is your devotion to red. [i](Each {R} in the mana costs of permanents you control counts toward your devotion to red.)[/i]
+flavor_text: [i]“Tempt not a desperate man.”
+—Romeo and Juliet, Act V, Scene 3[/i] => [i][/i]
+
+CR21 Handfixer
+cost: {4}{R} => {3}{R}{R}
+
+
+VERSION 20 CHANGELOG
 ====================
 
 CU14 Befuddle added.

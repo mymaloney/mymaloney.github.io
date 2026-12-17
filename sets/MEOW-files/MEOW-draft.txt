@@ -123,7 +123,7 @@
 		{
 			"name": "CW15 Lurking Captor",
 			"rarity": "common",
-			"mana_cost": "{2}{W}",
+			"mana_cost": "{1}{W}{W}",
 			"type": "Creature — Cat Shaman",
 			"collector_number": "67",
 			"image_uris": {
@@ -133,7 +133,7 @@
 		{
 			"name": "CW20 Morale Officer",
 			"rarity": "common",
-			"mana_cost": "{3}{W}",
+			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Cat Soldier",
 			"collector_number": "72",
 			"image_uris": {
@@ -153,7 +153,7 @@
 		{
 			"name": "CW17 Rousing Returner",
 			"rarity": "common",
-			"mana_cost": "{3}{W}",
+			"mana_cost": "{2}{W}{W}",
 			"type": "Creature — Cat Shaman",
 			"collector_number": "69",
 			"image_uris": {
@@ -313,7 +313,7 @@
 		{
 			"name": "CU21 Flinger",
 			"rarity": "common",
-			"mana_cost": "{4}{U}",
+			"mana_cost": "{3}{U}{U}",
 			"type": "Creature — Cat Advisor",
 			"collector_number": "50",
 			"image_uris": {
@@ -491,9 +491,9 @@
 			}
 		},
 		{
-			"name": "CR19 Inner Fire",
+			"name": "CR19 Better Inner Fire",
 			"rarity": "common",
-			"mana_cost": "{3}{R}",
+			"mana_cost": "{R}{R}{R}",
 			"type": "Sorcery",
 			"collector_number": "25",
 			"image_uris": {
@@ -503,7 +503,7 @@
 		{
 			"name": "CR21 Handfixer",
 			"rarity": "common",
-			"mana_cost": "{4}{R}",
+			"mana_cost": "{3}{R}{R}",
 			"type": "Creature — Cat Rogue",
 			"collector_number": "27",
 			"image_uris": {
@@ -854,7 +854,7 @@
 	8 CR15 Coalition Cannonmaster
 	8 CR17 Coalition Mercenary
 	8 CR18 Greedy Slinger
-	8 CR19 Inner Fire
+	8 CR19 Better Inner Fire
 	8 CR21 Handfixer
 	8 CR22 Really Big Cat
 	8 CW11 Plowshare Keeper
@@ -935,7 +935,7 @@
 	8 CR15 Coalition Cannonmaster
 	8 CR17 Coalition Mercenary
 	8 CR18 Greedy Slinger
-	8 CR19 Inner Fire
+	8 CR19 Better Inner Fire
 	8 CR21 Handfixer
 	8 CR22 Really Big Cat
 	8 CW11 Plowshare Keeper
@@ -1016,7 +1016,7 @@
 	12 CR15 Coalition Cannonmaster
 	12 CR17 Coalition Mercenary
 	12 CR18 Greedy Slinger
-	12 CR19 Inner Fire
+	12 CR19 Better Inner Fire
 	12 CR21 Handfixer
 	12 CR22 Really Big Cat
 	12 CW11 Plowshare Keeper
@@ -1097,7 +1097,7 @@
 	6 CR15 Coalition Cannonmaster
 	6 CR17 Coalition Mercenary
 	6 CR18 Greedy Slinger
-	6 CR19 Inner Fire
+	6 CR19 Better Inner Fire
 	6 CR21 Handfixer
 	6 CR22 Really Big Cat
 	6 CW11 Plowshare Keeper

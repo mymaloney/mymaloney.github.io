@@ -5,7 +5,7 @@
 			<name>MEOW</name>
 			<longname>MEOW</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-09</releasedate>
+			<releasedate>2026-12-17</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -219,14 +219,14 @@ Whenever you attack with two or more creatures, this creature gets +2/+0 until e
 		</card>
 		<card>
 			<name>CW15 Lurking Captor</name>
-			<text>When this creature enters, exile target nonland permanent until this creature leaves the battlefield.</text>
+			<text>When this creature enters, exile target nonland permanent with mana value less than or equal to your devotion to white until this creature leaves the battlefield. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/12.png" num="67">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Cat Shaman</type>
 				<maintype>Creature</maintype>
-				<manacost>2W</manacost>
+				<manacost>1WW</manacost>
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
@@ -237,14 +237,14 @@ Whenever you attack with two or more creatures, this creature gets +2/+0 until e
 		<card>
 			<name>CW20 Morale Officer</name>
 			<text>Flash (You may cast this spell any time you could cast an instant.)
-When this creature enters, creatures you control get +1/+1 until end of turn.</text>
+When this creature enters, creatures you control get +X/+X until end of turn, where X is your devotion to white. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/13.png" num="72">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Cat Soldier</type>
 				<maintype>Creature</maintype>
-				<manacost>3W</manacost>
+				<manacost>2WW</manacost>
 				<cmc>4</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
@@ -272,14 +272,14 @@ Soldier spells you cast cost {1} less to cast.</text>
 		</card>
 		<card>
 			<name>CW17 Rousing Returner</name>
-			<text>When this creature enters, return target creature with mana value 2 or less from your graveyard to the battlefield.</text>
+			<text>When this creature enters, return target creature with mana value less than or equal to your devotion to white from your graveyard to the battlefield. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/15.png" num="69">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Cat Shaman</type>
 				<maintype>Creature</maintype>
-				<manacost>3W</manacost>
+				<manacost>2WW</manacost>
 				<cmc>4</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
@@ -551,14 +551,14 @@ When this creature enters, draw a card, then discard a card.</text>
 		<card>
 			<name>CU21 Flinger</name>
 			<text>Pounce {2}{U} (You may cast this spell for {2}{U} if you also return a tapped creature you control to its owner&apos;s hand.)
-When this creature enters, return up to one target creature to its owner&apos;s hand.</text>
+When this creature enters, return up to one target creature with mana value less than or equal to your devotion to blue to its owner&apos;s hand. (Each {U} in the mana costs of permanents you control counts toward your devotion to blue.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/31.png" num="50">MEOW</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Cat Advisor</type>
 				<maintype>Creature</maintype>
-				<manacost>4U</manacost>
+				<manacost>3UU</manacost>
 				<cmc>5</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
@@ -641,7 +641,7 @@ Draw a card.</text>
 		<card>
 			<name>CR02 Coalition Fanatic</name>
 			<text>Haste (This creature can attack and {T} as soon as it comes under your control.)
-{T}, Sacrifice this creature: This creature deals 1 damage to any target.</text>
+{T}, Sacrifice this creature: This creature deals X damage to any target, where X is your devotion to red. (Each {R} in the mana costs of permanents you control counts toward your devotion to red.)</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/36.png" num="8">MEOW</set>
 			<prop>
 				<layout>normal</layout>
@@ -868,7 +868,7 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CR19 Inner Fire</name>
+			<name>CR19 Better Inner Fire</name>
 			<text>Add {R} for each card in your hand.</text>
 			<set rarity="common" picurl="https://mymaloney.github.io/sets/MEOW-files/img/49.png" num="25">MEOW</set>
 			<prop>
@@ -876,8 +876,8 @@ When you cycle this card, it deals 1 damage to each opponent.</text>
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>3R</manacost>
-				<cmc>4</cmc>
+				<manacost>RRR</manacost>
+				<cmc>3</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 			</prop>
@@ -893,7 +893,7 @@ Discard a card: Draw a card. Activate only once each turn and only as a sorcery.
 				<side>front</side>
 				<type>Creature — Cat Rogue</type>
 				<maintype>Creature</maintype>
-				<manacost>4R</manacost>
+				<manacost>3RR</manacost>
 				<cmc>5</cmc>
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
