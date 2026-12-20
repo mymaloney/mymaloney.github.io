@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "HYM",
+            "set_name": "Hybrid Harmony - Near Twins",
+            "formats": ""
+        },
+        {
             "set_code": "MEOW",
             "set_name": "MEOW",
             "formats": ""

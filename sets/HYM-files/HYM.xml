@@ -1,0 +1,3947 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>HYM</name>
+			<longname>Hybrid Harmony - Near Twins</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-20</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Savannah Lions</name>
+			<text></text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/0.png" num="1">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>R/W</manacost>
+				<cmc>1</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Raise the Alarm</name>
+			<text>Create two 1/1 red and white Soldier creature tokens.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/1.png" num="69">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Trumpet Blast</name>
+			<text>Attacking creatures you control get +2/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/2.png" num="95">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Child of Night</name>
+			<text>Lifelink</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/3.png" num="14">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pacifism</name>
+			<text>Enchant creature
+Enchanted creature can&apos;t attack or block.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/4.png" num="70">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Cloudshift</name>
+			<text>Exile target creature you control, then return it to the battlefield under its owner&apos;s control.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/5.png" num="59">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Goldmeadow Harrier</name>
+			<text>{WU}, {T}: Tap target creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/6.png" num="2">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Divination</name>
+			<text>Draw two cards.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/7.png" num="96">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wind Drake</name>
+			<text>Flying</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/8.png" num="34">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bat Drake</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Careful Study</name>
+			<text>Draw two cards, then discard two cards.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/9.png" num="60">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>U/R</manacost>
+				<cmc>1</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wheel of Fortune</name>
+			<text>Each player discards their hand, then draws seven cards.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/10.png" num="154">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Impulse</name>
+			<text>Look at the top four cards of your library. Put one of them into your hand and the rest on the bottom of your library in any order.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/11.png" num="71">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Elvish Visionary</name>
+			<text>When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/12.png" num="15">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Elf Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dive Down</name>
+			<text>Target creature you control gets +0/+3 and gains hexproof until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/13.png" num="61">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G/U</manacost>
+				<cmc>1</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pyroclasm</name>
+			<text>All creatures get -2/-2 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/14.png" num="211">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Ritual</name>
+			<text>Add three mana in any combination of {B} and/or {R}.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/15.png" num="202">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fireball</name>
+			<text>Searing Drain deals X damage to any target.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/16.png" num="203">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>XB/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Carnophage</name>
+			<text>At the beginning of your upkeep, tap this creature unless you pay 1 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/17.png" num="3">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Hound</type>
+				<maintype>Creature</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Llanowar Elves</name>
+			<text>{T}: Add {B} or {G}.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/18.png" num="4">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>B/G</manacost>
+				<cmc>1</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Raise Dead</name>
+			<text>Return target creature card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/19.png" num="62">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B/G</manacost>
+				<cmc>1</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Typhoid Rats</name>
+			<text>Deathtouch</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/20.png" num="5">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Rat</type>
+				<maintype>Creature</maintype>
+				<manacost>B/G</manacost>
+				<cmc>1</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shatter</name>
+			<text>Destroy target artifact.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/21.png" num="72">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Centaur Courser</name>
+			<text></text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/22.png" num="35">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Centaur Giant</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kor Skyfisher</name>
+			<text>Flying
+When this creature enters, return a permanent you control to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/23.png" num="16">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Kor Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Containment Priest</name>
+			<text>Flash
+If a nontoken creature would enter and it wasn&apos;t cast, exile it instead.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/24.png" num="110">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frost Trickster</name>
+			<text>Flying
+When this creature enters, tap target creature an opponent controls. That creature doesn&apos;t untap during its controller&apos;s next untap step.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/25.png" num="36">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Pegasus Courser</name>
+			<text>Flying
+Whenever this creature attacks, another target attacking creature gains flying until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/26.png" num="37">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pegasus</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cloudkin Seer</name>
+			<text>Flying
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/27.png" num="38">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Segovian Angel</name>
+			<text>Flying, vigilance</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/28.png" num="6">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Iguana Parrot</name>
+			<text>Flying, vigilance
+Prowess</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/29.png" num="39">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Lizard Bird Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nightveil Sprite</name>
+			<text>Flying
+Whenever this creature attacks, surveil 1.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/30.png" num="169">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Faerie Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wingcrafter</name>
+			<text>Soulbond
+As long as this creature is paired with another creature, both creatures have flying.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/31.png" num="7">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Quickling</name>
+			<text>Flash
+Flying
+When this creature enters, sacrifice it unless you return another creature you control to its owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/32.png" num="170">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Faerie Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fiend Hunter</name>
+			<text>When this creature enters, you may exile another target creature.
+When this creature leaves the battlefield, return the exiled card to the battlefield under its owner&apos;s control.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/33.png" num="185">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/BW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Healer&apos;s Hawk</name>
+			<text>Flying
+Lifelink</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/34.png" num="8">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>W/B</manacost>
+				<cmc>1</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ajani&apos;s Pridemate</name>
+			<text>Whenever you gain life, put a +1/+1 counter on this creature.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/35.png" num="171">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Helping Hand</name>
+			<text>Return target creature card with mana value 3 or less from your graveyard to the battlefield tapped.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/36.png" num="204">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>W/B</manacost>
+				<cmc>1</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Suture Priest</name>
+			<text>Whenever another creature you control enters, you may gain 1 life.
+Whenever a creature an opponent controls enters, you may have that player lose 1 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/37.png" num="17">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Phyrexian Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Healer&apos;s Flock</name>
+			<text>Flying, lifelink</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/38.png" num="186">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>W/BW/BW/B</manacost>
+				<cmc>3</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Take Up the Shield</name>
+			<text>Put a +1/+1 counter on target creature. It gains lifelink and indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/39.png" num="73">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gavony Unhallowed</name>
+			<text>Whenever another creature you control dies, put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/40.png" num="50">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Red Room Recruit</name>
+			<text>When this creature enters, it connives.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/41.png" num="18">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Spy Villain</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Abzan Battle Priest</name>
+			<text>Outlast {WB}
+Each creature you control with a +1/+1 counter on it has lifelink.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/42.png" num="194">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Minion&apos;s Return</name>
+			<text>Flash
+Enchant creature
+When enchanted creature dies, return that card to the battlefield under your control.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/43.png" num="220">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Phantasmal Dragon</name>
+			<text>Flying
+When this creature becomes the target of a spell or ability, sacrifice it.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/44.png" num="195">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Illusion</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/BU/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Il Mheg Pixie</name>
+			<text>Flying
+Whenever this creature attacks, surveil 1.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/45.png" num="172">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Faerie</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Advanced Stitchwing</name>
+			<text>Flying
+{2}{UB}, Discard two cards: Return this card from your graveyard to the battlefield tapped.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/46.png" num="54">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/BU/B</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scattered Thoughts</name>
+			<text>Look at the top four cards of your library. Put two of those cards into your hand and the rest into your graveyard.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/47.png" num="100">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Impostor</name>
+			<text>{4}{UB}{UB}: Exile target creature and put a +1/+1 counter on this creature.
+This creature has all activated abilities of all creature cards exiled with it.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/48.png" num="121">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nagging Thoughts</name>
+			<text>Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.
+Madness {1}{UB}</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/49.png" num="74">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Serendib Efreet</name>
+			<text>Flying
+At the beginning of your upkeep, this creature deals 1 damage to you.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/50.png" num="122">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Efreet</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rapacious Dragon</name>
+			<text>Flying
+When this creature enters, create two Treasure tokens.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/51.png" num="196">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/R</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ardent Elementalist</name>
+			<text>When this creature enters, return target instant or sorcery card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/52.png" num="51">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Naru Meha, Master Wizard</name>
+			<text>Flash
+When Naru Meha enters, copy target instant or sorcery spell you control. You may choose new targets for the copy.
+Other Wizards you control get +1/+1.</text>
+			<set rarity="mythic" picurl="https://mymaloney.github.io/sets/HYM-files/img/53.png" num="106">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/RU/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shunt</name>
+			<text>Change the target of target spell with a single target.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/54.png" num="155">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U/RU/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Narset&apos;s Reversal</name>
+			<text>Copy target instant or sorcery spell, then return it to its owner&apos;s hand. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/55.png" num="149">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U/RU/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rummaging Goblin</name>
+			<text>{T}, Discard a card: Draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/56.png" num="40">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sphinx of Forgotten Lore</name>
+			<text>Flash
+Flying
+Whenever this creature attacks, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to that card&apos;s mana cost.</text>
+			<set rarity="mythic" picurl="https://mymaloney.github.io/sets/HYM-files/img/57.png" num="107">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Sphinx</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/RU/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Daring Waverider</name>
+			<text>When this creature enters, you may cast target instant or sorcery card with mana value 4 or less from your graveyard without paying its mana cost. If that spell would be put into your graveyard, exile it instead.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/58.png" num="200">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Otter Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/RU/R</manacost>
+				<cmc>6</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Burning Prophet</name>
+			<text>Whenever you cast a noncreature spell, this creature gets +1/+0 until end of turn, then scry 1.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/59.png" num="19">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sailor of Means</name>
+			<text>When this creature enters, create a Treasure token.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/60.png" num="41">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reiterate</name>
+			<text>Buyback {3}
+Copy target instant or sorcery spell. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/61.png" num="156">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U/RU/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Wild Ricochet</name>
+			<text>You may choose new targets for target instant or sorcery spell. Then copy that spell. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/62.png" num="158">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2U/RU/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nimble Thopterist</name>
+			<text>When this creature enters, create a 1/1 colorless Thopter artifact creature token with flying.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/63.png" num="52">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vedalken Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shreds of Sanity</name>
+			<text>Return up to one target instant card and up to one target sorcery card from your graveyard to your hand, then discard a card. Exile Shreds of Sanity.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/64.png" num="221">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Snapcaster Mage</name>
+			<text>Flash
+When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.</text>
+			<set rarity="mythic" picurl="https://mymaloney.github.io/sets/HYM-files/img/65.png" num="105">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Thundertrap Trainer</name>
+			<text>Offspring {4}
+When this creature enters, look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/66.png" num="111">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Otter Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marauding Mako</name>
+			<text>Whenever you discard one or more cards, put that many +1/+1 counters on this creature.
+Cycling {2}</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/67.png" num="168">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Shark Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>U/R</manacost>
+				<cmc>1</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bedlam Reveler</name>
+			<text>This spell costs {1} less to cast for each instant and sorcery card in your graveyard.
+Prowess
+When this creature enters, discard your hand, then draw three cards.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/68.png" num="147">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Devil Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>6U/RU/R</manacost>
+				<cmc>8</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mnemonic Wall</name>
+			<text>Defender
+When this creature enters, you may return target instant or sorcery card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/69.png" num="55">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wall</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/R</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Slickshot Lockpicker</name>
+			<text>When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost.
+Plot {2}{UR}</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/70.png" num="187">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/R</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eidolon of Blossoms</name>
+			<text>Constellation — Whenever this creature or another enchantment you control enters, draw a card.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/71.png" num="131">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/UG/U</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Purple-Crystal Crab</name>
+			<text>When this creature dies, draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/72.png" num="20">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Crab</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Ashcoat Bear</name>
+			<text>Flash</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/73.png" num="21">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Carven Caryatid</name>
+			<text>Defender
+When this creature enters, draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/74.png" num="188">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/UG/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>2/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Octoprophet</name>
+			<text>When this creature enters, scry 2.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/75.png" num="53">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Octopus</type>
+				<maintype>Creature</maintype>
+				<manacost>3G/U</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Portent</name>
+			<text>Look at the top three cards of target player&apos;s library, then put them back in any order. You may have that player shuffle.
+Draw a card at the beginning of the next turn&apos;s upkeep.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/76.png" num="63">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>G/U</manacost>
+				<cmc>1</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Aquitect&apos;s Defenses</name>
+			<text>Flash
+Enchant creature you control
+When this Aura enters, enchanted creature gains hexproof until end of turn.
+Enchanted creature gets +1/+2.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/77.png" num="75">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mist-Syndicate Naga</name>
+			<text>Ninjutsu {2}{GU}
+Whenever this creature deals combat damage to a player, create a token that&apos;s a copy of this creature.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/78.png" num="123">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snake Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reckless Barbarian</name>
+			<text>Sacrifice this creature: Add two mana in any combination of {B} and/or {R}.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/79.png" num="22">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Barbarian</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Patron of the Arts</name>
+			<text>When this creature enters or dies, create a Treasure token.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/80.png" num="42">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/R</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frenzied Rage</name>
+			<text>Enchant creature
+Enchanted creature gets +2/+1 and has menace.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/81.png" num="76">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fists of the Anvil</name>
+			<text>Target creature gets +4/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/82.png" num="77">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Nightshade Stinger</name>
+			<text>Flying
+This creature can&apos;t block.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/83.png" num="9">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Faerie Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Twins of Maurer Estate</name>
+			<text>Madness {2}{BR}</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/84.png" num="56">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire</type>
+				<maintype>Creature</maintype>
+				<manacost>4B/R</manacost>
+				<cmc>5</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sickening Dreams</name>
+			<text>As an additional cost to cast this spell, discard X cards.
+Sickening Dreams deals X damage to each creature and each player.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/85.png" num="212">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Harvest Pyre</name>
+			<text>As an additional cost to cast this spell, exile X cards from your graveyard.
+Harvest Pyre deals X damage to target creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/86.png" num="78">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Evincar&apos;s Justice</name>
+			<text>Buyback {3}
+Evincar&apos;s Justice deals 2 damage to each creature and each player.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/87.png" num="101">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B/RB/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Final Strike</name>
+			<text>As an additional cost to cast this spell, sacrifice a creature.
+Final Strike deals damage to target opponent or planeswalker equal to the sacrificed creature&apos;s power.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/88.png" num="159">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2B/RB/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Corpse Churn</name>
+			<text>Mill three cards, then you may return a creature card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/89.png" num="79">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Pestilent Wolf</name>
+			<text>{2}{BG}: This creature gains deathtouch until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/90.png" num="23">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wolf</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flesh Burrower</name>
+			<text>Deathtouch
+Whenever this creature attacks, another target creature you control gains deathtouch until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/91.png" num="24">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jewel-Eyed Cobra</name>
+			<text>Deathtouch
+When this creature dies, create a Treasure token.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/92.png" num="43">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snake</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/G</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grim Discovery</name>
+			<text>Choose one or both —
+• Return target creature card from your graveyard to your hand.
+• Return target land card from your graveyard to your hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/93.png" num="80">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Meltstrider Eulogist</name>
+			<text>Whenever a creature you control with a +1/+1 counter on it dies, draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/94.png" num="189">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/G</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Predator Ooze</name>
+			<text>Indestructible
+Whenever this creature attacks, put a +1/+1 counter on it.
+Whenever a creature dealt damage by this creature this turn dies, put a +1/+1 counter on this creature.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/95.png" num="124">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>B/GB/GB/G</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Aspect of Gorgon</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+3 and has deathtouch.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/96.png" num="97">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2B/G</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Juzám Djinn</name>
+			<text>At the beginning of your upkeep, this creature deals 1 damage to you.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/97.png" num="132">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Djinn</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/GB/G</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rabid Bite</name>
+			<text>Target creature you control deals damage equal to its power to target creature you don&apos;t control.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/98.png" num="81">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rancor</name>
+			<text>Enchant creature
+Enchanted creature gets +2/+0 and has trample.
+When this Aura is put into a graveyard from the battlefield, return it to its owner&apos;s hand.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/99.png" num="205">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>R/G</manacost>
+				<cmc>1</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fear of Being Hunted</name>
+			<text>Haste
+This creature must be blocked if able.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/100.png" num="190">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Nightmare</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/GR/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Impolite Entrance</name>
+			<text>Target creature gains trample and haste until end of turn.
+Draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/101.png" num="206">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>R/G</manacost>
+				<cmc>1</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Giantfall</name>
+			<text>Choose one —
+• Target creature you control deals damage equal to its power to target creature an opponent controls.
+• Destroy target artifact.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/102.png" num="213">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Quaketusk Boar</name>
+			<text>Reach, trample, haste</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/103.png" num="197">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Boar</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/GR/G</manacost>
+				<cmc>5</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jewel Thief</name>
+			<text>Vigilance, trample
+When this creature enters, create a Treasure token.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/104.png" num="44">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rabid Gnaw</name>
+			<text>Target creature you control gets +1/+0 until end of turn. Then it deals damage equal to its power to target creature you don&apos;t control.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/105.png" num="214">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Gilt-Leaf&apos;s Embrace</name>
+			<text>Flash
+Enchant creature
+When this Aura enters, enchanted creature gains trample and indestructible until end of turn.
+Enchanted creature gets +2/+0.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/106.png" num="98">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Topiary Panther</name>
+			<text>Trample
+Basic landcycling {1}{RG}</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/107.png" num="58">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant Cat</type>
+				<maintype>Creature</maintype>
+				<manacost>4R/GR/G</manacost>
+				<cmc>6</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Leaf Gilder</name>
+			<text>{T}: Add {R} or {G}.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/108.png" num="25">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wily Goblin</name>
+			<text>When this creature enters, create a Treasure token.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/109.png" num="173">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>R/GR/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Heroic Intervention</name>
+			<text>Permanents you control gain hexproof and indestructible until end of turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/110.png" num="150">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Blossoming Defense</name>
+			<text>Target creature you control gets +2/+2 and gains hexproof until end of turn.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/111.png" num="207">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Thrashing Brontodon</name>
+			<text>{1}, Sacrifice this creature: Destroy target artifact or enchantment.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/112.png" num="191">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/WG/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Impassioned Orator</name>
+			<text>Whenever another creature you control enters, you gain 1 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/113.png" num="26">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Adamant Will</name>
+			<text>Target creature gets +2/+2 and gains indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/114.png" num="82">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hyrax Tower Scout</name>
+			<text>When this creature enters, untap target creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/115.png" num="45">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bellowing Aegisaur</name>
+			<text>Enrage — Whenever this creature is dealt damage, put a +1/+1 counter on each other creature you control.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/116.png" num="201">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5G/W</manacost>
+				<cmc>6</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunshower Druid</name>
+			<text>When this creature enters, put a +1/+1 counter on target creature and you gain 1 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/117.png" num="10">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Frog Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>0/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stickytongue Sentinel</name>
+			<text>Reach
+When this creature enters, return up to one other target permanent you control to its owner&apos;s hand.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/118.png" num="46">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Frog Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Eumidian Terrabotanist</name>
+			<text>Landfall — Whenever a land you control enters, you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/119.png" num="174">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Insect Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Supply Runners</name>
+			<text>When this creature enters, put a +1/+1 counter on each other creature you control.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/120.png" num="57">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/W</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Prosperous Innkeeper</name>
+			<text>When this creature enters, create a Treasure token.
+Whenever another creature you control enters, you gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/121.png" num="175">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Halfling Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fencing Ace</name>
+			<text>Double strike</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/122.png" num="176">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Uncaged Fury</name>
+			<text>Target creature gets +1/+1 and gains double strike until end of turn.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/123.png" num="222">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Silverblade Paladin</name>
+			<text>Soulbond
+As long as this creature is paired with another creature, both creatures have double strike.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/124.png" num="125">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/WR/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fire-Rim Form</name>
+			<text>Flash
+Enchant creature
+When this Aura enters, enchanted creature gains first strike until end of turn.
+Enchanted creature gets +2/+0.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/125.png" num="83">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Accorder Paladin</name>
+			<text>Battle cry</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/126.png" num="177">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Markov Blademaster</name>
+			<text>Double strike
+Whenever this creature deals combat damage to a player, put a +1/+1 counter on it.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/127.png" num="126">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/WR/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Whiskerquill Scribe</name>
+			<text>Valiant — Whenever this creature becomes the target of a spell or ability you control for the first time each turn, you may discard a card. If you do, draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/128.png" num="27">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Mouse Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Elspeth&apos;s Smite</name>
+			<text>Elspeth&apos;s Smite deals 3 damage to target attacking or blocking creature. If that creature would die this turn, exile it instead.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/129.png" num="208">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R/W</manacost>
+				<cmc>1</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Coming In Hot</name>
+			<text>Target creature gets +1/+0 and gains first strike until end of turn. Scry 1.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/130.png" num="64">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>R/W</manacost>
+				<cmc>1</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Inner Struggle</name>
+			<text>Target creature deals damage to itself equal to its power.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/131.png" num="227">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3R/W</manacost>
+				<cmc>4</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Humble</name>
+			<text>Until end of turn, target creature loses all abilities and has base power and toughness 0/1.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/132.png" num="215">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Serra Angel</name>
+			<text>Flying, vigilance</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/133.png" num="198">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Angel Sphinx</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/UW/U</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wrath of God</name>
+			<text>Destroy all creatures. They can&apos;t be regenerated.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/134.png" num="160">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2W/BW/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Drudge Skeletons</name>
+			<text>{WB}: Regenerate this creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/135.png" num="28">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Skeleton</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Spirit Link</name>
+			<text>Enchant creature
+Whenever enchanted creature deals damage, you gain that much life.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/136.png" num="209">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>W/B</manacost>
+				<cmc>1</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Sorceress Queen</name>
+			<text>{T}: Another target creature has base power and toughness 0/2 until end of turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/137.png" num="127">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/BU/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Twincast</name>
+			<text>Copy target instant or sorcery spell. You may choose new targets for the copy.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/138.png" num="151">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U/RU/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Curiosity</name>
+			<text>Enchant creature
+Whenever enchanted creature deals damage to an opponent, you may draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/139.png" num="210">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>G/U</manacost>
+				<cmc>1</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Pestilence</name>
+			<text>At the beginning of the end step, if no creatures are on the battlefield, sacrifice this enchantment.
+{BR}: This enchantment deals 1 damage to each creature and each player.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/140.png" num="161">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2B/RB/R</manacost>
+				<cmc>4</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Black Knight</name>
+			<text>First strike, protection from white</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/141.png" num="178">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>B/RB/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Grizzly Bears</name>
+			<text></text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/142.png" num="29">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Recycle</name>
+			<text>Skip your draw step.
+Whenever you play a card, draw a card.
+Your maximum hand size is two.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/143.png" num="167">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>4B/GB/G</manacost>
+				<cmc>6</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Arrogant Wurm</name>
+			<text>Trample
+Madness {2}{RG}</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/144.png" num="199">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wurm</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/GR/G</manacost>
+				<cmc>5</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Disenchant</name>
+			<text>Destroy target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/145.png" num="84">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Fog</name>
+			<text>Prevent all combat damage that would be dealt this turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/146.png" num="65">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tranquility</name>
+			<text>Destroy all enchantments.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/147.png" num="99">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Glorious Anthem</name>
+			<text>Creatures you control get +1/+1.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/148.png" num="157">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G/WG/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Seal of Cleansing</name>
+			<text>Sacrifice this enchantment: Destroy target artifact or enchantment.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/149.png" num="85">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Veduran Enchantress</name>
+			<text>Whenever you cast an enchantment spell, you may draw a card.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/150.png" num="128">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/WG/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>0/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Soul Warden</name>
+			<text>Whenever another creature enters, you gain 1 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/151.png" num="11">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Healing Salve</name>
+			<text>Choose one —
+• Target player gains 3 life.
+• Prevent the next 3 damage that would be dealt to any target this turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/152.png" num="66">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mycologist</name>
+			<text>At the beginning of your upkeep, put a spore counter on this creature.
+Remove three spore counters from this creature: Create a 1/1 green Saproling creature token.
+Sacrifice a Saproling: You gain 2 life.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/153.png" num="112">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>0/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Propaganda</name>
+			<text>Creatures can&apos;t attack you unless their controller pays {2} for each creature they control that&apos;s attacking you.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/154.png" num="223">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Give In to Violence</name>
+			<text>Target creature gets +2/+2 and gains lifelink until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/155.png" num="86">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Swift Response</name>
+			<text>Destroy target tapped creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/156.png" num="87">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Strategic Planning</name>
+			<text>Look at the top three cards of your library. Put one of them into your hand and the rest into your graveyard.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/157.png" num="88">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Lightning Visionary</name>
+			<text>Prowess</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/158.png" num="30">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Minotaur Shaman</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Plated Slagwurm</name>
+			<text>Hexproof</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/159.png" num="143">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Wurm</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/UG/UG/U</manacost>
+				<cmc>7</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>8/8</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Boggart Brute</name>
+			<text>Menace</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/160.png" num="47">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>2B/R</manacost>
+				<cmc>3</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Flowstone Infusion</name>
+			<text>Target creature gets +2/-2 until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/161.png" num="67">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rain of Embers</name>
+			<text>Rain of Embers deals 1 damage to each creature and each player.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/162.png" num="89">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1B/R</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Bladebrand</name>
+			<text>Target creature gains deathtouch until end of turn.
+Draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/163.png" num="90">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Offer Immortality</name>
+			<text>Target creature gains deathtouch and indestructible until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/164.png" num="91">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Uktabi Orangutan</name>
+			<text>When this creature enters, destroy target artifact.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/165.png" num="192">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ape</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/G</manacost>
+				<cmc>3</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Alpine Watchdog</name>
+			<text>Vigilance</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/166.png" num="31">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dog</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Wall of Blossoms</name>
+			<text>Defender
+When this creature enters, draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/167.png" num="179">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Plant Wall</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>0/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crusader of Odric</name>
+			<text>Crusader of Odric&apos;s power and toughness are each equal to the number of creatures you control.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/168.png" num="48">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>*/*</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Inspiring Roar</name>
+			<text>Put a +1/+1 counter on each creature you control.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/169.png" num="102">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3G/W</manacost>
+				<cmc>4</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rot Shambler</name>
+			<text>Whenever another creature you control dies, put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/170.png" num="32">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fungus</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sanguinary Mage</name>
+			<text>Prowess</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/171.png" num="33">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Thunder Strike</name>
+			<text>Target creature gets +2/+0 and gains first strike until end of turn.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/172.png" num="92">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Aven Interrupter</name>
+			<text>Flash
+Flying
+When this creature enters, exile target spell. It becomes plotted.
+Spells your opponents cast from graveyards or from exile cost {2} more to cast.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/173.png" num="129">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/UW/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dour Port-Mage</name>
+			<text>Whenever one or more other creatures you control leave the battlefield without dying, draw a card.
+{1}{WU}, {T}: Return another target creature you control to its owner&apos;s hand.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/174.png" num="113">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Frog Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Reality Shift</name>
+			<text>Exile target creature. Its controller manifests the top card of their library.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/175.png" num="216">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hithlain Knots</name>
+			<text>Tap target creature. Scry 1.
+Draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/176.png" num="93">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/U</manacost>
+				<cmc>2</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Starnheim Courser</name>
+			<text>Flying
+Artifact and enchantment spells you cast cost {1} less to cast.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/177.png" num="49">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Pegasus</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Galadriel&apos;s Dismissal</name>
+			<text>Kicker {2}{WU}
+Target creature phases out. If this spell was kicked, each creature target player controls phases out instead.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/178.png" num="148">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W/U</manacost>
+				<cmc>1</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Restoration Angel</name>
+			<text>Flash
+Flying
+When this creature enters, you may exile target non-Angel creature you control, then return that card to the battlefield under your control.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/179.png" num="133">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/U</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Get Lost</name>
+			<text>Destroy target creature, enchantment, or planeswalker. Its controller creates two Map tokens.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/180.png" num="152">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Deep-Cavern Bat</name>
+			<text>Flying, lifelink
+When this creature enters, look at target opponent&apos;s hand. You may exile a nonland card from it until this creature leaves the battlefield.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/181.png" num="180">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bat</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Damning Verdict</name>
+			<text>Destroy all creatures with no counters on them.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/182.png" num="164">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3W/BW/B</manacost>
+				<cmc>5</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Remorseful Cleric</name>
+			<text>Flying
+Sacrifice this creature: Exile target player&apos;s graveyard.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/183.png" num="114">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kitesail Freebooter</name>
+			<text>Flying
+When this creature enters, target opponent reveals their hand. You choose a noncreature, nonland card from it. Exile that card until this creature leaves the battlefield.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/184.png" num="181">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1W/B</manacost>
+				<cmc>2</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Deep Analysis</name>
+			<text>Target player draws two cards.
+Flashback—{1}{UB}, Pay 3 life.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/185.png" num="103">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Tormented Soul</name>
+			<text>This creature can&apos;t block and can&apos;t be blocked.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/186.png" num="12">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>U/B</manacost>
+				<cmc>1</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marang River Prowler</name>
+			<text>This creature can&apos;t block and can&apos;t be blocked.
+You may cast this card from your graveyard as long as you control a black or green permanent.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/187.png" num="193">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Rogue</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nasty End</name>
+			<text>As an additional cost to cast this spell, sacrifice a creature.
+Draw two cards. If the sacrificed creature was legendary, draw three cards instead.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/188.png" num="94">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U/B</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Twilight Diviner</name>
+			<text>When this creature enters, surveil 2.
+Whenever one or more other creatures you control enter, if they entered or were cast from a graveyard, create a token that&apos;s a copy of one of them. This ability triggers only once each turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/189.png" num="130">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Stolen Goods</name>
+			<text>Target opponent exiles cards from the top of their library until they exile a nonland card. Until end of turn, you may cast that card without paying its mana cost.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/190.png" num="162">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dark Bargain</name>
+			<text>Look at the top three cards of your library. Put two of them into your hand and the other into your graveyard. Dark Bargain deals 2 damage to you.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/191.png" num="104">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U/B</manacost>
+				<cmc>4</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Marshland Bloodcaster</name>
+			<text>Flying
+{1}{UB}, {T}: Rather than pay the mana cost of the next spell you cast this turn, you may pay life equal to that spell&apos;s mana value.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/192.png" num="136">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>4U/B</manacost>
+				<cmc>5</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Harmonic Prodigy</name>
+			<text>Prowess
+If a triggered ability of a Shaman or another Wizard you control triggers, that ability triggers an additional time.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/193.png" num="115">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Forgotten Creation</name>
+			<text>Skulk
+At the beginning of your upkeep, you may discard all the cards in your hand. If you do, draw that many cards.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/194.png" num="134">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Horror</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Crackling Spellslinger</name>
+			<text>Flash
+When this creature enters, if you cast it, the next instant or sorcery spell you cast this turn has storm.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/195.png" num="137">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3U/RU/R</manacost>
+				<cmc>5</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Willbender</name>
+			<text>Morph {1}{UR}
+When this creature is turned face up, change the target of target spell or ability with a single target.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/196.png" num="182">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1U/R</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sorceress&apos;s Schemes</name>
+			<text>Return target instant or sorcery card from your graveyard or exiled card with flashback you own to your hand. Add {U} or {R}.
+Flashback {4}{UR}</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/197.png" num="228">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>3U/R</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Coastal Piracy</name>
+			<text>Whenever a creature you control deals combat damage to an opponent, you may draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/198.png" num="229">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G/UG/U</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Snake Umbra</name>
+			<text>Enchant creature
+Enchanted creature gets +1/+1 and has &quot;Whenever this creature deals damage to an opponent, you may draw a card.&quot;
+Umbra armor</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/199.png" num="224">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2G/U</manacost>
+				<cmc>3</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Bramble Sovereign</name>
+			<text>Whenever another nontoken creature enters, you may pay {1}{GU}. If you do, that creature&apos;s controller creates a token that&apos;s a copy of that creature.</text>
+			<set rarity="mythic" picurl="https://mymaloney.github.io/sets/HYM-files/img/200.png" num="108">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dryad</type>
+				<maintype>Creature</maintype>
+				<manacost>2G/UG/U</manacost>
+				<cmc>4</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Deepglow Skate</name>
+			<text>When this creature enters, double the number of each kind of counter on any number of target permanents.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/201.png" num="138">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/U</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Soul&apos;s Majesty</name>
+			<text>Draw cards equal to the power of target creature you control.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/202.png" num="165">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4G/U</manacost>
+				<cmc>5</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Benefactor&apos;s Draught</name>
+			<text>Untap all creatures. Until end of turn, whenever a creature an opponent controls blocks, draw a card.
+Draw a card.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/203.png" num="153">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Up the Beanstalk</name>
+			<text>When this enchantment enters and whenever you cast a spell with mana value 5 or greater, draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/204.png" num="217">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Demanding Dragon</name>
+			<text>Flying
+When this creature enters, it deals 5 damage to target opponent unless that player sacrifices a creature of their choice.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/205.png" num="139">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/RB/R</manacost>
+				<cmc>5</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Impulsive Pilferer</name>
+			<text>When this creature dies, create a Treasure token.
+Encore {3}{BR}</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/206.png" num="13">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Neheb, the Eternal</name>
+			<text>Afflict 3
+At the beginning of each of your postcombat main phases, add {B} or {R} for each 1 life your opponents have lost this turn.</text>
+			<set rarity="mythic" picurl="https://mymaloney.github.io/sets/HYM-files/img/207.png" num="109">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Zombie Minotaur Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>3B/RB/R</manacost>
+				<cmc>5</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sticky Fingers</name>
+			<text>Enchant creature
+Enchanted creature has menace and &quot;Whenever this creature deals combat damage to a player, create a Treasure token.&quot;
+When enchanted creature dies, draw a card.</text>
+			<set rarity="common" picurl="https://mymaloney.github.io/sets/HYM-files/img/208.png" num="68">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>B/R</manacost>
+				<cmc>1</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Fynn, the Fangbearer</name>
+			<text>Deathtouch
+Whenever a creature you control with deathtouch deals combat damage to a player, that player gets two poison counters.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/209.png" num="183">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Golgari Grave-Troll</name>
+			<text>This creature enters with a +1/+1 counter on it for each creature card in your graveyard.
+{1}, Remove a +1/+1 counter from this creature: Regenerate this creature.
+Dredge 6</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/210.png" num="140">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Troll Skeleton</type>
+				<maintype>Creature</maintype>
+				<manacost>4B/G</manacost>
+				<cmc>5</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>0/0</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Scavenging Ooze</name>
+			<text>{BG}: Exile target card from a graveyard. If it was a creature card, put a +1/+1 counter on this creature and you gain 1 life.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/211.png" num="116">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Ooze</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Momentous Fall</name>
+			<text>As an additional cost to cast this spell, sacrifice a creature.
+You draw cards equal to the sacrificed creature&apos;s power, then you gain life equal to its toughness.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/212.png" num="163">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2B/GB/G</manacost>
+				<cmc>4</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Frenzied Baloth</name>
+			<text>This spell can&apos;t be countered.
+Trample, haste
+Creature spells you control can&apos;t be countered.
+Combat damage can&apos;t be prevented.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/213.png" num="117">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>R/GR/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sunset Strikemaster</name>
+			<text>{T}: Add {R} or {G}.
+{2}{RG}, {T}, Sacrifice this creature: It deals 6 damage to target creature with flying.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/214.png" num="184">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Monk</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Surly Badgersaur</name>
+			<text>Whenever you discard a creature card, put a +1/+1 counter on this creature.
+Whenever you discard a land card, create a Treasure token.
+Whenever you discard a noncreature, nonland card, this creature fights up to one target creature you don&apos;t control.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/215.png" num="135">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Badger Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>3R/G</manacost>
+				<cmc>4</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Beastcaller Savant</name>
+			<text>Haste
+{T}: Add one mana of any color. Spend this mana only to cast a creature spell.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/216.png" num="118">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elf Shaman Ally</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/G</manacost>
+				<cmc>2</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Surrak and Goreclaw</name>
+			<text>Trample
+Other creatures you control have trample.
+Whenever another nontoken creature you control enters, put a +1/+1 counter on it. It gains haste until end of turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/217.png" num="141">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Bear</type>
+				<maintype>Creature</maintype>
+				<manacost>4R/GR/G</manacost>
+				<cmc>6</cmc>
+				<colors>RG</colors>
+				<coloridentity>RG</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cathars&apos; Crusade</name>
+			<text>Whenever a creature you control enters, put a +1/+1 counter on each creature you control.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/218.png" num="166">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>3G/WG/W</manacost>
+				<cmc>5</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Generous Gift</name>
+			<text>Destroy target permanent. Its controller creates a 3/3 green Elephant creature token.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/219.png" num="225">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G/W</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Dusk Legion Duelist</name>
+			<text>Vigilance
+Whenever one or more +1/+1 counters are put on this creature, draw a card. This ability triggers only once each turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/220.png" num="119">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Vampire Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Nykthos Paragon</name>
+			<text>Whenever you gain life, you may put that many +1/+1 counters on each creature you control. Do this only once each turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/221.png" num="142">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/WG/W</manacost>
+				<cmc>6</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>4/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Verdant Sun&apos;s Avatar</name>
+			<text>Whenever this creature or another creature you control enters, you gain life equal to that creature&apos;s toughness.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/222.png" num="144">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur Avatar</type>
+				<maintype>Creature</maintype>
+				<manacost>5G/WG/W</manacost>
+				<cmc>7</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Well Rested</name>
+			<text>Enchant creature
+Enchanted creature has &quot;Whenever this creature becomes untapped, put two +1/+1 counters on it, then you gain 2 life and draw a card. This ability triggers only once each turn.&quot;</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/223.png" num="218">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1G/W</manacost>
+				<cmc>2</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Adorned Pouncer</name>
+			<text>Double strike
+Eternalize {3}{RW}{RW}</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/224.png" num="120">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Cat</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Battle Mastery</name>
+			<text>Enchant creature
+Enchanted creature has double strike.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/225.png" num="226">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Goring Ceratops</name>
+			<text>Double strike
+Whenever this creature attacks, other creatures you control gain double strike until end of turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/226.png" num="145">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>5R/WR/W</manacost>
+				<cmc>7</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Terror of Mount Velus</name>
+			<text>Flying
+Double strike
+When this creature enters, creatures you control gain double strike until end of turn.</text>
+			<set rarity="rare" picurl="https://mymaloney.github.io/sets/HYM-files/img/227.png" num="146">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>5R/WR/W</manacost>
+				<cmc>7</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Dual-Sun Technique</name>
+			<text>Target creature you control gains double strike until end of turn. If it has a +1/+1 counter on it, draw a card.</text>
+			<set rarity="uncommon" picurl="https://mymaloney.github.io/sets/HYM-files/img/228.png" num="219">HYM</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

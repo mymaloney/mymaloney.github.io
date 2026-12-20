@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="icon" type="image/png" href="../sets/HYM-files/icon.png"/>
+	<link rel="stylesheet" href="../resources/header.css">
+	<title>HYM visual preview</title>
+	<script title="root">
+		const rootPath = "..";
+	</script>
+	<style>
+		@font-face {
+			font-family: Beleren;
+			src: url('../resources/beleren.ttf');
+		}
+		body {
+			font-family: Arial, sans-serif;
+			margin: 0;
+			padding: 0;
+			overscroll-behavior: none;
+			background-size: cover;
+			background-attachment: fixed;
+		}
+		.main-content {
+			position: relative;
+			width: 100%;
+			float: left;
+			z-index: 2;
+			justify-items: center;
+		}
+		.sidebar {
+			position: sticky;
+			top: 0;
+			display: none;
+			text-align: center;
+			padding-right: 3%;
+			z-index: 1;
+			justify-items: center;
+		}
+		.sidebar-container {
+			width: 80%;
+			max-width: 375px;
+			position: relative;
+		}
+		.sidebar-h-img {
+			opacity: 0;
+			transform: rotateY(0deg) rotate(90deg);
+			position: absolute;
+			left: 10%;
+			top: 10%;
+			width: 85%;
+			border-radius: 3.733% / 2.677%;
+		}
+		.sidebar-img {
+			vertical-align: middle;
+			width: 100%;
+			border-radius: 3.733% / 2.677%;
+		}
+		.close-btn {
+			background: url('../img/close.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+			width: 10%;
+			height: 10%;
+			border: none;
+			cursor: pointer;
+			position: absolute;
+			right: 4%;
+		}
+		.close-btn:hover {
+			background: url('../img/close-hover.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+		}
+		.grid-container {
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+			gap: 2px;
+			padding-left: 5%;
+			padding-right: 5%;
+			padding-bottom: 1%;
+			justify-items: center;
+			max-width: 1200px;
+		}
+		.grid-container img {
+			width: 100%;
+			height: auto;
+			display: block;
+			visibility: hidden;
+			cursor: pointer;
+			border-radius: 3.733% / 2.677%;
+		}
+		.banner {
+			width: 100%;
+			height: auto;
+			padding-top: 80px;
+			padding-bottom: 50px;
+		}
+		.logo {
+			display: block;
+			margin: auto;
+			max-width: 30%;
+			max-height: 320px;
+		}
+		.container {
+			position: relative;
+			width: 100%;
+		}
+		.container img {
+			width: 100%;
+			height: auto;
+			border-radius: 3.733% / 2.677%;
+		}
+		.flip-btn {
+			background: url('../img/flip.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+			width: 15%;
+			height: 11%;
+			cursor: pointer;
+			border: none;
+			position: absolute;
+			left: 50%;
+			top: 48%;
+			transform: translate(-50%, -50%);
+			opacity: 0.5;
+		}
+		.flip-btn:hover {
+			background: url('../img/flip-hover.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+		}
+		.dropdown {
+			background: rgba(23, 23, 23, 0.8);
+			border-radius: 8px;
+			position: absolute;
+			left: 5%;
+			width: fit-content;
+			max-width: 90%;
+			margin: 20px 0;
+			padding: 5px 0;
+			display: grid;
+			grid-template-columns: 1fr;
+			z-index: 3;
+		}
+		.dropdown .set-bar {
+			font-family: Beleren;
+			font-size: 20px;
+			text-decoration: none;
+			color: #e3e3e3;
+			display: flex;
+			gap: 10px;
+			align-items: center;
+			padding: 0 12px;
+			margin: 5px;
+		}
+		.dropdown .set-bar:hover {
+			background: rgba(163, 163, 163, 0.5);
+			color: #f3f3f3;
+		}
+		.dropdown .set-bar img {
+			width: 32px;
+		}
+		.dropdown .inactive {
+			height: 0px;
+			overflow: hidden;
+			margin: 0px 5px;
+		}
+		.preload-hidden {
+			display: none;
+		}
+		.addenda-container {
+			text-align: center;
+			width: fit-content;
+			max-width: 1200px;
+			padding: 0 5%;
+		}
+		/* This is here to enable the stickiness in a Float environment. I don't know why it works but it does */
+		.footer {
+			clear: both;
+		}
+	</style>
+</head>
+<body>
+	<img class="preload-hidden" src="../img/dot.png" />
+	<img class="preload-hidden" src="../sets/HYM-files/logo.png" />
+	<img class="preload-hidden" src="../sets/HYM-files/icon.png" />
+		<img class="preload-hidden" src="../sets/MEOW-files/icon.png" />
+		<div class="header">
+		<div class="search-grid">
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
+		</div>
+	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
+
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
+
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
+
+	<div class="dropdown" id="dropdown" onmouseenter="rolldown()" onmouseleave="rollup()">
+	
+		<a class="set-bar" href="../previews/HYM"><img src="../sets/HYM-files/icon.png">Hybrid Harmony - Near Twins</a>
+	
+		<a class="set-bar inactive" href="../previews/MEOW"><img src="../sets/MEOW-files/icon.png">MEOW</a>
+	
+		</div>
+		<div class="banner">
+		<img class="logo" src="../sets/HYM-files/logo.png">
+		</div>
+		<div class="main-content" id="main-content">
+			<div class="grid-container">
+					<div class="container"><img loading="lazy" alt="sets\HYM-files\img\24.png" id="HYM_24" data-flag="@X" onclick="openSidebar('HYM_24',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\48.png" id="HYM_48" data-flag="@X" onclick="openSidebar('HYM_48',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\207.png" id="HYM_207" data-flag="@X" onclick="openSidebar('HYM_207',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\213.png" id="HYM_213" data-flag="@X" onclick="openSidebar('HYM_213',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\153.png" id="HYM_153" data-flag="@X" onclick="openSidebar('HYM_153',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\174.png" id="HYM_174" data-flag="@X" onclick="openSidebar('HYM_174',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\50.png" id="HYM_50" data-flag="@X" onclick="openSidebar('HYM_50',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\205.png" id="HYM_205" data-flag="@X" onclick="openSidebar('HYM_205',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\216.png" id="HYM_216" data-flag="@X" onclick="openSidebar('HYM_216',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\220.png" id="HYM_220" data-flag="@X" onclick="openSidebar('HYM_220',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\173.png" id="HYM_173" data-flag="@X" onclick="openSidebar('HYM_173',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\137.png" id="HYM_137" data-flag="@X" onclick="openSidebar('HYM_137',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\88.png" id="HYM_88" data-flag="@X" onclick="openSidebar('HYM_88',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\215.png" id="HYM_215" data-flag="@X" onclick="openSidebar('HYM_215',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\150.png" id="HYM_150" data-flag="@X" onclick="openSidebar('HYM_150',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\179.png" id="HYM_179" data-flag="@X" onclick="openSidebar('HYM_179',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\189.png" id="HYM_189" data-flag="@X" onclick="openSidebar('HYM_189',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\140.png" id="HYM_140" data-flag="@X" onclick="openSidebar('HYM_140',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\217.png" id="HYM_217" data-flag="@X" onclick="openSidebar('HYM_217',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\221.png" id="HYM_221" data-flag="@X" onclick="openSidebar('HYM_221',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\178.png" id="HYM_178" data-flag="@X" onclick="openSidebar('HYM_178',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\192.png" id="HYM_192" data-flag="@X" onclick="openSidebar('HYM_192',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\141.png" id="HYM_141" data-flag="@X" onclick="openSidebar('HYM_141',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\109.png" id="HYM_109" data-flag="@X" onclick="openSidebar('HYM_109',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\222.png" id="HYM_222" data-flag="@X" onclick="openSidebar('HYM_222',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\30.png" id="HYM_30" data-flag="@X" onclick="openSidebar('HYM_30',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\190.png" id="HYM_190" data-flag="@X" onclick="openSidebar('HYM_190',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\15.png" id="HYM_15" data-flag="@X" onclick="openSidebar('HYM_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\214.png" id="HYM_214" data-flag="@X" onclick="openSidebar('HYM_214',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\110.png" id="HYM_110" data-flag="@X" onclick="openSidebar('HYM_110',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\32.png" id="HYM_32" data-flag="@X" onclick="openSidebar('HYM_32',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\45.png" id="HYM_45" data-flag="@X" onclick="openSidebar('HYM_45',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\16.png" id="HYM_16" data-flag="@X" onclick="openSidebar('HYM_16',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\100.png" id="HYM_100" data-flag="@X" onclick="openSidebar('HYM_100',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\148.png" id="HYM_148" data-flag="@X" onclick="openSidebar('HYM_148',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\133.png" id="HYM_133" data-flag="@X" onclick="openSidebar('HYM_133',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\187.png" id="HYM_187" data-flag="@X" onclick="openSidebar('HYM_187',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\14.png" id="HYM_14" data-flag="@X" onclick="openSidebar('HYM_14',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\165.png" id="HYM_165" data-flag="@X" onclick="openSidebar('HYM_165',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\218.png" id="HYM_218" data-flag="@X" onclick="openSidebar('HYM_218',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\132.png" id="HYM_132" data-flag="@X" onclick="openSidebar('HYM_132',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\44.png" id="HYM_44" data-flag="@X" onclick="openSidebar('HYM_44',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\85.png" id="HYM_85" data-flag="@X" onclick="openSidebar('HYM_85',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\103.png" id="HYM_103" data-flag="@X" onclick="openSidebar('HYM_103',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\119.png" id="HYM_119" data-flag="@X" onclick="openSidebar('HYM_119',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\175.png" id="HYM_175" data-flag="@X" onclick="openSidebar('HYM_175',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\43.png" id="HYM_43" data-flag="@X" onclick="openSidebar('HYM_43',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\17.png" id="HYM_17" data-flag="@X" onclick="openSidebar('HYM_17',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\144.png" id="HYM_144" data-flag="@X" onclick="openSidebar('HYM_144',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\121.png" id="HYM_121" data-flag="@X" onclick="openSidebar('HYM_121',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\154.png" id="HYM_154" data-flag="@X" onclick="openSidebar('HYM_154',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\186.png" id="HYM_186" data-flag="@X" onclick="openSidebar('HYM_186',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\83.png" id="HYM_83" data-flag="@X" onclick="openSidebar('HYM_83',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\99.png" id="HYM_99" data-flag="@X" onclick="openSidebar('HYM_99',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\167.png" id="HYM_167" data-flag="@X" onclick="openSidebar('HYM_167',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\6.png" id="HYM_6" data-flag="@X" onclick="openSidebar('HYM_6',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\8.png" id="HYM_8" data-flag="@X" onclick="openSidebar('HYM_8',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\206.png" id="HYM_206" data-flag="@X" onclick="openSidebar('HYM_206',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\101.png" id="HYM_101" data-flag="@X" onclick="openSidebar('HYM_101',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\112.png" id="HYM_112" data-flag="@X" onclick="openSidebar('HYM_112',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\28.png" id="HYM_28" data-flag="@X" onclick="openSidebar('HYM_28',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\46.png" id="HYM_46" data-flag="@X" onclick="openSidebar('HYM_46',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\79.png" id="HYM_79" data-flag="@X" onclick="openSidebar('HYM_79',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\102.png" id="HYM_102" data-flag="@X" onclick="openSidebar('HYM_102',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\116.png" id="HYM_116" data-flag="@X" onclick="openSidebar('HYM_116',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\31.png" id="HYM_31" data-flag="@X" onclick="openSidebar('HYM_31',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\49.png" id="HYM_49" data-flag="@X" onclick="openSidebar('HYM_49',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\80.png" id="HYM_80" data-flag="@X" onclick="openSidebar('HYM_80',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\105.png" id="HYM_105" data-flag="@X" onclick="openSidebar('HYM_105',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\111.png" id="HYM_111" data-flag="@X" onclick="openSidebar('HYM_111',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\23.png" id="HYM_23" data-flag="@X" onclick="openSidebar('HYM_23',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\157.png" id="HYM_157" data-flag="@X" onclick="openSidebar('HYM_157',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\160.png" id="HYM_160" data-flag="@X" onclick="openSidebar('HYM_160',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\108.png" id="HYM_108" data-flag="@X" onclick="openSidebar('HYM_108',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\223.png" id="HYM_223" data-flag="@X" onclick="openSidebar('HYM_223',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\25.png" id="HYM_25" data-flag="@X" onclick="openSidebar('HYM_25',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\188.png" id="HYM_188" data-flag="@X" onclick="openSidebar('HYM_188',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\84.png" id="HYM_84" data-flag="@X" onclick="openSidebar('HYM_84',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\22.png" id="HYM_22" data-flag="@X" onclick="openSidebar('HYM_22',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\219.png" id="HYM_219" data-flag="@X" onclick="openSidebar('HYM_219',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\26.png" id="HYM_26" data-flag="@X" onclick="openSidebar('HYM_26',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\7.png" id="HYM_7" data-flag="@X" onclick="openSidebar('HYM_7',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\161.png" id="HYM_161" data-flag="@X" onclick="openSidebar('HYM_161',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\104.png" id="HYM_104" data-flag="@X" onclick="openSidebar('HYM_104',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\117.png" id="HYM_117" data-flag="@X" onclick="openSidebar('HYM_117',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\27.png" id="HYM_27" data-flag="@X" onclick="openSidebar('HYM_27',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\47.png" id="HYM_47" data-flag="@X" onclick="openSidebar('HYM_47',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\208.png" id="HYM_208" data-flag="@X" onclick="openSidebar('HYM_208',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\107.png" id="HYM_107" data-flag="@X" onclick="openSidebar('HYM_107',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\151.png" id="HYM_151" data-flag="@X" onclick="openSidebar('HYM_151',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\29.png" id="HYM_29" data-flag="@X" onclick="openSidebar('HYM_29',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\185.png" id="HYM_185" data-flag="@X" onclick="openSidebar('HYM_185',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\81.png" id="HYM_81" data-flag="@X" onclick="openSidebar('HYM_81',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\21.png" id="HYM_21" data-flag="@X" onclick="openSidebar('HYM_21',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\113.png" id="HYM_113" data-flag="@X" onclick="openSidebar('HYM_113',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\177.png" id="HYM_177" data-flag="@X" onclick="openSidebar('HYM_177',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\191.png" id="HYM_191" data-flag="@X" onclick="openSidebar('HYM_191',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\82.png" id="HYM_82" data-flag="@X" onclick="openSidebar('HYM_82',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\98.png" id="HYM_98" data-flag="@X" onclick="openSidebar('HYM_98',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\166.png" id="HYM_166" data-flag="@X" onclick="openSidebar('HYM_166',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\5.png" id="HYM_5" data-flag="@X" onclick="openSidebar('HYM_5',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\86.png" id="HYM_86" data-flag="@X" onclick="openSidebar('HYM_86',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\106.png" id="HYM_106" data-flag="@X" onclick="openSidebar('HYM_106',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\170.png" id="HYM_170" data-flag="@X" onclick="openSidebar('HYM_170',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\4.png" id="HYM_4" data-flag="@X" onclick="openSidebar('HYM_4',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\162.png" id="HYM_162" data-flag="@X" onclick="openSidebar('HYM_162',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\115.png" id="HYM_115" data-flag="@X" onclick="openSidebar('HYM_115',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\176.png" id="HYM_176" data-flag="@X" onclick="openSidebar('HYM_176',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\87.png" id="HYM_87" data-flag="@X" onclick="openSidebar('HYM_87',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\118.png" id="HYM_118" data-flag="@X" onclick="openSidebar('HYM_118',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\168.png" id="HYM_168" data-flag="@X" onclick="openSidebar('HYM_168',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\120.png" id="HYM_120" data-flag="@X" onclick="openSidebar('HYM_120',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\146.png" id="HYM_146" data-flag="@X" onclick="openSidebar('HYM_146',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\152.png" id="HYM_152" data-flag="@X" onclick="openSidebar('HYM_152',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\114.png" id="HYM_114" data-flag="@X" onclick="openSidebar('HYM_114',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\145.png" id="HYM_145" data-flag="@X" onclick="openSidebar('HYM_145',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\149.png" id="HYM_149" data-flag="@X" onclick="openSidebar('HYM_149',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\147.png" id="HYM_147" data-flag="@X" onclick="openSidebar('HYM_147',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\169.png" id="HYM_169" data-flag="@X" onclick="openSidebar('HYM_169',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\183.png" id="HYM_183" data-flag="@X" onclick="openSidebar('HYM_183',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\65.png" id="HYM_65" data-flag="@X" onclick="openSidebar('HYM_65',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\211.png" id="HYM_211" data-flag="@X" onclick="openSidebar('HYM_211',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\224.png" id="HYM_224" data-flag="@X" onclick="openSidebar('HYM_224',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\200.png" id="HYM_200" data-flag="@X" onclick="openSidebar('HYM_200',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\180.png" id="HYM_180" data-flag="@X" onclick="openSidebar('HYM_180',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\53.png" id="HYM_53" data-flag="@X" onclick="openSidebar('HYM_53',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\95.png" id="HYM_95" data-flag="@X" onclick="openSidebar('HYM_95',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\124.png" id="HYM_124" data-flag="@X" onclick="openSidebar('HYM_124',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\78.png" id="HYM_78" data-flag="@X" onclick="openSidebar('HYM_78',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\134.png" id="HYM_134" data-flag="@X" onclick="openSidebar('HYM_134',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\57.png" id="HYM_57" data-flag="@X" onclick="openSidebar('HYM_57',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\97.png" id="HYM_97" data-flag="@X" onclick="openSidebar('HYM_97',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\127.png" id="HYM_127" data-flag="@X" onclick="openSidebar('HYM_127',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\71.png" id="HYM_71" data-flag="@X" onclick="openSidebar('HYM_71',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\182.png" id="HYM_182" data-flag="@X" onclick="openSidebar('HYM_182',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\66.png" id="HYM_66" data-flag="@X" onclick="openSidebar('HYM_66',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\210.png" id="HYM_210" data-flag="@X" onclick="openSidebar('HYM_210',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\226.png" id="HYM_226" data-flag="@X" onclick="openSidebar('HYM_226',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\201.png" id="HYM_201" data-flag="@X" onclick="openSidebar('HYM_201',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\35.png" id="HYM_35" data-flag="@X" onclick="openSidebar('HYM_35',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\193.png" id="HYM_193" data-flag="@X" onclick="openSidebar('HYM_193',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\212.png" id="HYM_212" data-flag="@X" onclick="openSidebar('HYM_212',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\227.png" id="HYM_227" data-flag="@X" onclick="openSidebar('HYM_227',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\159.png" id="HYM_159" data-flag="@X" onclick="openSidebar('HYM_159',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\181.png" id="HYM_181" data-flag="@X" onclick="openSidebar('HYM_181',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\194.png" id="HYM_194" data-flag="@X" onclick="openSidebar('HYM_194',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\143.png" id="HYM_143" data-flag="@X" onclick="openSidebar('HYM_143',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\122.png" id="HYM_122" data-flag="@X" onclick="openSidebar('HYM_122',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\203.png" id="HYM_203" data-flag="@X" onclick="openSidebar('HYM_203',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\184.png" id="HYM_184" data-flag="@X" onclick="openSidebar('HYM_184',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\195.png" id="HYM_195" data-flag="@X" onclick="openSidebar('HYM_195',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\209.png" id="HYM_209" data-flag="@X" onclick="openSidebar('HYM_209',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\126.png" id="HYM_126" data-flag="@X" onclick="openSidebar('HYM_126',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\202.png" id="HYM_202" data-flag="@X" onclick="openSidebar('HYM_202',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\33.png" id="HYM_33" data-flag="@X" onclick="openSidebar('HYM_33',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\68.png" id="HYM_68" data-flag="@X" onclick="openSidebar('HYM_68',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\94.png" id="HYM_94" data-flag="@X" onclick="openSidebar('HYM_94',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\129.png" id="HYM_129" data-flag="@X" onclick="openSidebar('HYM_129',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\74.png" id="HYM_74" data-flag="@X" onclick="openSidebar('HYM_74',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\38.png" id="HYM_38" data-flag="@X" onclick="openSidebar('HYM_38',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\55.png" id="HYM_55" data-flag="@X" onclick="openSidebar('HYM_55',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\18.png" id="HYM_18" data-flag="@X" onclick="openSidebar('HYM_18',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\228.png" id="HYM_228" data-flag="@X" onclick="openSidebar('HYM_228',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\139.png" id="HYM_139" data-flag="@X" onclick="openSidebar('HYM_139',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\42.png" id="HYM_42" data-flag="@X" onclick="openSidebar('HYM_42',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\138.png" id="HYM_138" data-flag="@X" onclick="openSidebar('HYM_138',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\20.png" id="HYM_20" data-flag="@X" onclick="openSidebar('HYM_20',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\123.png" id="HYM_123" data-flag="@X" onclick="openSidebar('HYM_123',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\204.png" id="HYM_204" data-flag="@X" onclick="openSidebar('HYM_204',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\36.png" id="HYM_36" data-flag="@X" onclick="openSidebar('HYM_36',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\10.png" id="HYM_10" data-flag="@X" onclick="openSidebar('HYM_10',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\90.png" id="HYM_90" data-flag="@X" onclick="openSidebar('HYM_90',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\225.png" id="HYM_225" data-flag="@X" onclick="openSidebar('HYM_225',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\199.png" id="HYM_199" data-flag="@X" onclick="openSidebar('HYM_199',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\136.png" id="HYM_136" data-flag="@X" onclick="openSidebar('HYM_136',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\54.png" id="HYM_54" data-flag="@X" onclick="openSidebar('HYM_54',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\91.png" id="HYM_91" data-flag="@X" onclick="openSidebar('HYM_91',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\131.png" id="HYM_131" data-flag="@X" onclick="openSidebar('HYM_131',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\198.png" id="HYM_198" data-flag="@X" onclick="openSidebar('HYM_198',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\34.png" id="HYM_34" data-flag="@X" onclick="openSidebar('HYM_34',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\61.png" id="HYM_61" data-flag="@X" onclick="openSidebar('HYM_61',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\142.png" id="HYM_142" data-flag="@X" onclick="openSidebar('HYM_142',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\0.png" id="HYM_0" data-flag="@X" onclick="openSidebar('HYM_0',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\72.png" id="HYM_72" data-flag="@X" onclick="openSidebar('HYM_72',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\3.png" id="HYM_3" data-flag="@X" onclick="openSidebar('HYM_3',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\62.png" id="HYM_62" data-flag="@X" onclick="openSidebar('HYM_62',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\92.png" id="HYM_92" data-flag="@X" onclick="openSidebar('HYM_92',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\128.png" id="HYM_128" data-flag="@X" onclick="openSidebar('HYM_128',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\73.png" id="HYM_73" data-flag="@X" onclick="openSidebar('HYM_73',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\37.png" id="HYM_37" data-flag="@X" onclick="openSidebar('HYM_37',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\67.png" id="HYM_67" data-flag="@X" onclick="openSidebar('HYM_67',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\19.png" id="HYM_19" data-flag="@X" onclick="openSidebar('HYM_19',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\171.png" id="HYM_171" data-flag="@X" onclick="openSidebar('HYM_171',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\75.png" id="HYM_75" data-flag="@X" onclick="openSidebar('HYM_75',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\41.png" id="HYM_41" data-flag="@X" onclick="openSidebar('HYM_41',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\196.png" id="HYM_196" data-flag="@X" onclick="openSidebar('HYM_196',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\89.png" id="HYM_89" data-flag="@X" onclick="openSidebar('HYM_89',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\130.png" id="HYM_130" data-flag="@X" onclick="openSidebar('HYM_130',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\13.png" id="HYM_13" data-flag="@X" onclick="openSidebar('HYM_13',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\135.png" id="HYM_135" data-flag="@X" onclick="openSidebar('HYM_135',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\70.png" id="HYM_70" data-flag="@X" onclick="openSidebar('HYM_70',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\93.png" id="HYM_93" data-flag="@X" onclick="openSidebar('HYM_93',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\1.png" id="HYM_1" data-flag="@X" onclick="openSidebar('HYM_1',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\76.png" id="HYM_76" data-flag="@X" onclick="openSidebar('HYM_76',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\40.png" id="HYM_40" data-flag="@X" onclick="openSidebar('HYM_40',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\51.png" id="HYM_51" data-flag="@X" onclick="openSidebar('HYM_51',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\163.png" id="HYM_163" data-flag="@X" onclick="openSidebar('HYM_163',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\125.png" id="HYM_125" data-flag="@X" onclick="openSidebar('HYM_125',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\11.png" id="HYM_11" data-flag="@X" onclick="openSidebar('HYM_11',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\39.png" id="HYM_39" data-flag="@X" onclick="openSidebar('HYM_39',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\58.png" id="HYM_58" data-flag="@X" onclick="openSidebar('HYM_58',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\164.png" id="HYM_164" data-flag="@X" onclick="openSidebar('HYM_164',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\172.png" id="HYM_172" data-flag="@X" onclick="openSidebar('HYM_172',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\77.png" id="HYM_77" data-flag="@X" onclick="openSidebar('HYM_77',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\155.png" id="HYM_155" data-flag="@X" onclick="openSidebar('HYM_155',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\64.png" id="HYM_64" data-flag="@X" onclick="openSidebar('HYM_64',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\96.png" id="HYM_96" data-flag="@X" onclick="openSidebar('HYM_96',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\2.png" id="HYM_2" data-flag="@X" onclick="openSidebar('HYM_2',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\156.png" id="HYM_156" data-flag="@X" onclick="openSidebar('HYM_156',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\197.png" id="HYM_197" data-flag="@X" onclick="openSidebar('HYM_197',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\59.png" id="HYM_59" data-flag="@X" onclick="openSidebar('HYM_59',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\158.png" id="HYM_158" data-flag="@X" onclick="openSidebar('HYM_158',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\56.png" id="HYM_56" data-flag="@X" onclick="openSidebar('HYM_56',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\60.png" id="HYM_60" data-flag="@X" onclick="openSidebar('HYM_60',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\52.png" id="HYM_52" data-flag="@X" onclick="openSidebar('HYM_52',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\63.png" id="HYM_63" data-flag="@X" onclick="openSidebar('HYM_63',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\69.png" id="HYM_69" data-flag="@X" onclick="openSidebar('HYM_69',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\9.png" id="HYM_9" data-flag="@X" onclick="openSidebar('HYM_9',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\HYM-files\img\12.png" id="HYM_12" data-flag="@X" onclick="openSidebar('HYM_12',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="HYM_e" data-flag="@E" onclick="openSidebar('HYM_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="HYM_er" data-flag="@E" onclick="openSidebar('HYM_er',false)"></div>
+	</div>
+	</div>
+	<div class="sidebar" id="sidebar">
+		<div class="sidebar-container">
+			<img id="sidebar_img" class="sidebar-img">
+			<img id="sidebar_h_img" class="sidebar-h-img">
+			<button class="flip-btn" id="sidebar-flip-btn" onclick="imgFlip('sidebar_img')"></button>
+		</div>
+		<button class="close-btn" onclick="closeSidebar()"></button>
+	</div>
+	<div class="footer"></div>
+
+	<script>
+	const delay = ms => new Promise(res => setTimeout(res, ms));
+		let specialchars = "";
+
+	document.addEventListener('DOMContentLoaded', async function() {
+		await fetch(rootPath + '/lists/all-cards.json')
+					.then(response => response.json())
+					.then(json => {
+						card_list = json;
+				}).catch(error => console.error('Error:', error));
+
+				await fetch(rootPath + '/resources/replacechars.txt')
+					.then(response => response.text())
+					.then(text => {
+						specialchars = text; 
+				}).catch(error => console.error('Error:', error));
+
+				card_list_arrayified = card_list.cards;
+
+				let all_tags = new Set();
+				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.notes) {
+						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						for (const match of tagMatches) {
+							all_tags.add(match[1].toLowerCase());
+						}
+					}
+				});
+
+				const searchInput = document.getElementById("search");
+				const tagDropdown = document.getElementById("tag-dropdown");
+
+				// Create a mirror element for position calculation
+				const mirror = document.createElement("div");
+				Object.assign(mirror.style, {
+					position: "absolute",
+					visibility: "hidden",
+					whiteSpace: "pre",
+					font: getComputedStyle(searchInput).font,
+					padding: "0", // No padding for pure text measurement
+					border: "none",
+					boxSizing: "content-box"
+				});
+				document.body.appendChild(mirror);
+
+				if (searchInput && tagDropdown) {
+					tagDropdown.style.width = "auto";
+					tagDropdown.style.minWidth = "75px";
+					tagDropdown.style.maxWidth = "300px";
+					tagDropdown.style.maxHeight = "200px";
+					tagDropdown.style.overflowY = "auto";
+
+					const updateDropdown = function() {
+						const value = searchInput.value;
+						const cursorPosition = searchInput.selectionStart;
+						
+						// Find the tag: prefix immediately preceding the cursor
+						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
+						
+						if (lastTagIndex !== -1) {
+							const queryStart = lastTagIndex + 4;
+							const query = value.substring(queryStart, cursorPosition);
+							
+							if (!query.includes(" ")) {
+								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+								if (filteredTags.length > 0) {
+									tagDropdown.innerHTML = "";
+									filteredTags.forEach(tag => {
+										const div = document.createElement("div");
+										div.innerText = tag;
+										div.style.padding = "5px 10px";
+										div.style.cursor = "pointer";
+										div.style.whiteSpace = "nowrap";
+										div.onmouseover = () => div.style.background = "#f0f0f0";
+										div.onmouseout = () => div.style.background = "white";
+										div.onclick = () => {
+											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											searchInput.value = newValue;
+											tagDropdown.style.display = "none";
+											searchInput.focus();
+											const newCursorPos = queryStart + tag.length + 1;
+											searchInput.setSelectionRange(newCursorPos, newCursorPos);
+										};
+										tagDropdown.appendChild(div);
+									});
+
+									// Calculate position
+									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									const textWidth = mirror.getBoundingClientRect().width;
+									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
+									
+									tagDropdown.style.left = Math.min(textWidth + inputPaddingLeft, searchInput.offsetWidth - tagDropdown.offsetWidth) + "px";
+									tagDropdown.style.display = "block";
+									return;
+								}
+							}
+						}
+						tagDropdown.style.display = "none";
+					};
+
+					searchInput.addEventListener("input", updateDropdown);
+					searchInput.addEventListener("click", updateDropdown);
+					searchInput.addEventListener("keyup", updateDropdown);
+
+					document.addEventListener("click", function(e) {
+						if (e.target !== searchInput && e.target !== tagDropdown) {
+							tagDropdown.style.display = "none";
+						}
+					});
+				}
+
+		preloadImgs = document.getElementsByClassName('preload-hidden');
+
+		let images_loaded = [];
+
+		do {
+			await delay(100);
+			images_loaded = []
+			for (const img of preloadImgs)
+			{
+				images_loaded.push(isImageOk(img));
+			}
+		}
+		while (images_loaded.includes(false));
+
+		
+		loadImages();
+	});
+
+	function isImageOk(img) {
+		if (!img.complete || img.naturalWidth == 0) {
+			return false;
+		}
+
+		return true;
+	}
+
+	function loadImages() {
+		const images = document.querySelectorAll('.grid-container img');
+
+		images.forEach(img => {
+			const flag = img.getAttribute('data-flag');
+
+			if (flag === '@N') {
+				img.src = rootPath + '/img/card_back.png';
+				img.removeAttribute("onclick");
+				img.style.cursor = 'default';
+			}
+			else
+			{
+				img.src = rootPath + '/' + img.alt;
+				if (img.dataset.alt_src) {
+					img.dataset.alt_src = rootPath + '/' + img.dataset.alt_src;
+				}
+
+				if (flag === '@E') {
+					img.removeAttribute("onclick");
+					img.style.cursor = 'default';
+				}
+			}
+
+			img.style.visibility = 'visible';
+		});
+	}
+
+	window.addEventListener('resize', function(event) {
+		setSidebarTop();
+	}, true);
+
+	function setSidebarTop() {
+		let vh = Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);
+		let sh = document.getElementById('sidebar').offsetHeight;
+		let height = 100 * ((vh - sh) / 2) / vh;
+		document.getElementById('sidebar').style.top = height + '%';
+	}
+
+	let horizontal = false;
+
+	function imgFlip(num) {
+		const img = document.getElementById(num);
+		const seconds = 0.2;
+		const rotated_img = document.getElementById('sidebar_h_img');
+
+        img.style.transition = seconds.toString() + "s";
+        img.style.transform = "rotateY(90deg)";
+
+        if (num == 'sidebar_img')
+		{
+			const sidebar_img = document.getElementById('sidebar_img');
+
+			if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(90deg) rotate(90deg)";
+
+           		if (rotated_img.style.opacity != "0") {
+		            setTimeout(() => {
+		                rotated_img.style.opacity = "0";
+		                img.style.filter = "none";
+		            }, (seconds / 2) * 1000);
+		        }
+		        else {
+		        	setTimeout(() => {
+		                rotated_img.style.opacity = "1";
+		                img.style.filter = "blur(2px) brightness(0.7)";
+		            }, (seconds / 2) * 1000);
+		        }
+            }
+		}
+
+         setTimeout(function() {
+            tmp = document.getElementById(num).src;
+			document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
+			document.getElementById(num).dataset.alt_src = tmp;
+
+            img.style.transition = seconds.toString() + "s";
+            img.style.transform = "rotateY(0deg)";
+
+            if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(0deg) rotate(90deg)";
+            }
+        }, seconds * 1000);
+	}
+
+	function openSidebar(id, h = false) {
+		horizontal = h;
+		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
+
+		document.getElementById('sidebar').style.display = 'grid';
+
+		const rotated_img = document.getElementById('sidebar_h_img');
+		const sidebar_img = document.getElementById('sidebar_img');
+
+		sidebar_img.style.transition = "none";
+		rotated_img.style.transition = "none";
+		sidebar_img.src = document.getElementById(id).src;
+		rotated_img.src = document.getElementById(id).src.replace("_back", "_front");
+
+		if (horizontal && !sidebar_img.src.includes("_back"))
+		{
+			rotated_img.style.opacity = "1";
+			sidebar_img.style.filter = "blur(2px) brightness(0.7)";
+		}
+		else
+		{
+			rotated_img.style.opacity = "0";
+			sidebar_img.style.filter = "";
+		}
+
+		if (document.getElementById(id).dataset.alt_src)
+		{
+			document.getElementById('sidebar_img').dataset.alt_src = document.getElementById(id).dataset.alt_src;
+			document.getElementById('sidebar-flip-btn').style.display = 'block';
+		}
+		else
+		{
+			delete document.getElementById('sidebar_img').dataset.alt_src;
+			document.getElementById('sidebar-flip-btn').style.display = 'none';
+		}
+		document.getElementById('main-content').style.width = '60%';
+
+		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
+		window.scrollTo(window.scrollX, scroll_pos);
+		setSidebarTop();
+	}
+
+	function closeSidebar() {
+		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
+
+		document.getElementById('sidebar').style.display = 'none';
+		document.getElementById('main-content').style.width = '100%';
+
+
+		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
+		window.scrollTo(window.scrollX, scroll_pos);
+	}
+
+	function rolldown() {
+		dropdown.style.gridTemplateColumns = "repeat(3, 1fr)";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "auto";
+			set.style.margin = "5px";
+		}
+	}
+
+	function rollup() {
+		dropdown.style.gridTemplateColumns = "1fr";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "0px";
+			set.style.margin = "0px 5px";
+		}
+	}
+
+	document.getElementById("search").addEventListener("keypress", function(event) {
+		if (event.key === "Enter") {
+			event.preventDefault();
+			search();
+		}
+	});
+
+	function search() {
+		const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+		url.searchParams.append('search', document.getElementById("search").value);
+		window.location.href = url.pathname + url.search;
+	}
+
+		function randomCard() {
+				let i = Math.floor(Math.random() * (card_list_arrayified.length + 1));
+				let random_card = card_list_arrayified[i];
+
+				const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+				const params = {
+					set: random_card.set,
+					num: random_card.number,
+					name: random_card.card_name
+				}
+				for (const key in params) {
+					url.searchParams.append(key, params[key]);
+				}
+
+				window.location.href = url.pathname + url.search;
+			}
+	</script>
+</body>
+</html>

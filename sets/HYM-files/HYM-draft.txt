@@ -1,0 +1,3091 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Savannah Lions",
+			"rarity": "common",
+			"mana_cost": "{R/W}",
+			"type": "Creature — Cat Warrior",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/0.png"
+			}
+		},
+		{
+			"name": "Raise the Alarm",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Instant",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/1.png"
+			}
+		},
+		{
+			"name": "Trumpet Blast",
+			"rarity": "common",
+			"mana_cost": "{2}{R/W}",
+			"type": "Instant",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/2.png"
+			}
+		},
+		{
+			"name": "Child of Night",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Vampire Cleric",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/3.png"
+			}
+		},
+		{
+			"name": "Pacifism",
+			"rarity": "common",
+			"mana_cost": "{1}{W/U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/4.png"
+			}
+		},
+		{
+			"name": "Cloudshift",
+			"rarity": "common",
+			"mana_cost": "{W/U}",
+			"type": "Instant",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/5.png"
+			}
+		},
+		{
+			"name": "Goldmeadow Harrier",
+			"rarity": "common",
+			"mana_cost": "{W/U}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/6.png"
+			}
+		},
+		{
+			"name": "Divination",
+			"rarity": "common",
+			"mana_cost": "{2}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/7.png"
+			}
+		},
+		{
+			"name": "Wind Drake",
+			"rarity": "common",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Bat Drake",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/8.png"
+			}
+		},
+		{
+			"name": "Careful Study",
+			"rarity": "common",
+			"mana_cost": "{U/R}",
+			"type": "Sorcery",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/9.png"
+			}
+		},
+		{
+			"name": "Wheel of Fortune",
+			"rarity": "rare",
+			"mana_cost": "{2}{U/R}",
+			"type": "Sorcery",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/10.png"
+			}
+		},
+		{
+			"name": "Impulse",
+			"rarity": "common",
+			"mana_cost": "{1}{G/U}",
+			"type": "Instant",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/11.png"
+			}
+		},
+		{
+			"name": "Elvish Visionary",
+			"rarity": "common",
+			"mana_cost": "{1}{GWU}",
+			"type": "Enchantment Creature — Elf Wizard",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/12.png"
+			}
+		},
+		{
+			"name": "Dive Down",
+			"rarity": "common",
+			"mana_cost": "{G/U}",
+			"type": "Instant",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/13.png"
+			}
+		},
+		{
+			"name": "Pyroclasm",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "211",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/14.png"
+			}
+		},
+		{
+			"name": "Dark Ritual",
+			"rarity": "uncommon",
+			"mana_cost": "{B/R}",
+			"type": "Instant",
+			"collector_number": "202",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/15.png"
+			}
+		},
+		{
+			"name": "Fireball",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "203",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/16.png"
+			}
+		},
+		{
+			"name": "Carnophage",
+			"rarity": "common",
+			"mana_cost": "{B/R}",
+			"type": "Creature — Hound",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/17.png"
+			}
+		},
+		{
+			"name": "Llanowar Elves",
+			"rarity": "common",
+			"mana_cost": "{B/G}",
+			"type": "Creature — Elf Druid",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/18.png"
+			}
+		},
+		{
+			"name": "Raise Dead",
+			"rarity": "common",
+			"mana_cost": "{B/G}",
+			"type": "Sorcery",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/19.png"
+			}
+		},
+		{
+			"name": "Typhoid Rats",
+			"rarity": "common",
+			"mana_cost": "{B/G}",
+			"type": "Creature — Rat",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/20.png"
+			}
+		},
+		{
+			"name": "Shatter",
+			"rarity": "common",
+			"mana_cost": "{1}{R/G}",
+			"type": "Instant",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/21.png"
+			}
+		},
+		{
+			"name": "Centaur Courser",
+			"rarity": "common",
+			"mana_cost": "{2}{R/G}",
+			"type": "Creature — Centaur Giant",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/22.png"
+			}
+		},
+		{
+			"name": "Kor Skyfisher",
+			"rarity": "common",
+			"mana_cost": "{1}{W/U}",
+			"type": "Creature — Kor Soldier",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/23.png"
+			}
+		},
+		{
+			"name": "Containment Priest",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/U}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/24.png"
+			}
+		},
+		{
+			"name": "Frost Trickster",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Bird Wizard",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/25.png"
+			}
+		},
+		{
+			"name": "Pegasus Courser",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Pegasus",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/26.png"
+			}
+		},
+		{
+			"name": "Cloudkin Seer",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Elemental Wizard",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/27.png"
+			}
+		},
+		{
+			"name": "Segovian Angel",
+			"rarity": "common",
+			"mana_cost": "{W/U}",
+			"type": "Creature — Angel",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/28.png"
+			}
+		},
+		{
+			"name": "Iguana Parrot",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Lizard Bird Pirate",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/29.png"
+			}
+		},
+		{
+			"name": "Nightveil Sprite",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/U}",
+			"type": "Creature — Faerie Rogue",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/30.png"
+			}
+		},
+		{
+			"name": "Wingcrafter",
+			"rarity": "common",
+			"mana_cost": "{W/U}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/31.png"
+			}
+		},
+		{
+			"name": "Quickling",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/U}",
+			"type": "Creature — Faerie Rogue",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/32.png"
+			}
+		},
+		{
+			"name": "Fiend Hunter",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/B}{W/B}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/33.png"
+			}
+		},
+		{
+			"name": "Healer's Hawk",
+			"rarity": "common",
+			"mana_cost": "{W/B}",
+			"type": "Creature — Bird",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/34.png"
+			}
+		},
+		{
+			"name": "Ajani's Pridemate",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Cat Soldier",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/35.png"
+			}
+		},
+		{
+			"name": "Helping Hand",
+			"rarity": "uncommon",
+			"mana_cost": "{W/B}",
+			"type": "Sorcery",
+			"collector_number": "204",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/36.png"
+			}
+		},
+		{
+			"name": "Suture Priest",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Phyrexian Cleric",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/37.png"
+			}
+		},
+		{
+			"name": "Healer's Flock",
+			"rarity": "uncommon",
+			"mana_cost": "{W/B}{W/B}{W/B}",
+			"type": "Creature — Bird",
+			"collector_number": "186",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/38.png"
+			}
+		},
+		{
+			"name": "Take Up the Shield",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Instant",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/39.png"
+			}
+		},
+		{
+			"name": "Gavony Unhallowed",
+			"rarity": "common",
+			"mana_cost": "{3}{W/B}",
+			"type": "Creature — Zombie",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/40.png"
+			}
+		},
+		{
+			"name": "Red Room Recruit",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Human Spy Villain",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/41.png"
+			}
+		},
+		{
+			"name": "Abzan Battle Priest",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W/B}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "194",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/42.png"
+			}
+		},
+		{
+			"name": "Minion's Return",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "220",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/43.png"
+			}
+		},
+		{
+			"name": "Phantasmal Dragon",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/B}{U/B}",
+			"type": "Creature — Dragon Illusion",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/44.png"
+			}
+		},
+		{
+			"name": "Il Mheg Pixie",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U/B}",
+			"type": "Creature — Faerie",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/45.png"
+			}
+		},
+		{
+			"name": "Advanced Stitchwing",
+			"rarity": "common",
+			"mana_cost": "{3}{U/B}{U/B}",
+			"type": "Creature — Zombie Horror",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/46.png"
+			}
+		},
+		{
+			"name": "Scattered Thoughts",
+			"rarity": "common",
+			"mana_cost": "{3}{U/B}",
+			"type": "Instant",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/47.png"
+			}
+		},
+		{
+			"name": "Dark Impostor",
+			"rarity": "rare",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Vampire Assassin",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/48.png"
+			}
+		},
+		{
+			"name": "Nagging Thoughts",
+			"rarity": "common",
+			"mana_cost": "{1}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/49.png"
+			}
+		},
+		{
+			"name": "Serendib Efreet",
+			"rarity": "rare",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Efreet",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/50.png"
+			}
+		},
+		{
+			"name": "Rapacious Dragon",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U/R}",
+			"type": "Creature — Dragon",
+			"collector_number": "196",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/51.png"
+			}
+		},
+		{
+			"name": "Ardent Elementalist",
+			"rarity": "common",
+			"mana_cost": "{3}{U/R}",
+			"type": "Creature — Human Shaman",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/52.png"
+			}
+		},
+		{
+			"name": "Naru Meha, Master Wizard",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U/R}{U/R}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/53.png"
+			}
+		},
+		{
+			"name": "Shunt",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/R}{U/R}",
+			"type": "Instant",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/54.png"
+			}
+		},
+		{
+			"name": "Narset's Reversal",
+			"rarity": "rare",
+			"mana_cost": "{U/R}{U/R}",
+			"type": "Instant",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/55.png"
+			}
+		},
+		{
+			"name": "Rummaging Goblin",
+			"rarity": "common",
+			"mana_cost": "{2}{U/R}",
+			"type": "Creature — Goblin Rogue",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/56.png"
+			}
+		},
+		{
+			"name": "Sphinx of Forgotten Lore",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U/R}{U/R}",
+			"type": "Creature — Sphinx",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/57.png"
+			}
+		},
+		{
+			"name": "Daring Waverider",
+			"rarity": "uncommon",
+			"mana_cost": "{4}{U/R}{U/R}",
+			"type": "Creature — Otter Wizard",
+			"collector_number": "200",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/58.png"
+			}
+		},
+		{
+			"name": "Burning Prophet",
+			"rarity": "common",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/59.png"
+			}
+		},
+		{
+			"name": "Sailor of Means",
+			"rarity": "common",
+			"mana_cost": "{2}{U/R}",
+			"type": "Creature — Human Pirate",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/60.png"
+			}
+		},
+		{
+			"name": "Reiterate",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/R}{U/R}",
+			"type": "Instant",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/61.png"
+			}
+		},
+		{
+			"name": "Wild Ricochet",
+			"rarity": "rare",
+			"mana_cost": "{2}{U/R}{U/R}",
+			"type": "Instant",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/62.png"
+			}
+		},
+		{
+			"name": "Nimble Thopterist",
+			"rarity": "common",
+			"mana_cost": "{3}{U/R}",
+			"type": "Creature — Vedalken Artificer",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/63.png"
+			}
+		},
+		{
+			"name": "Shreds of Sanity",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/R}",
+			"type": "Sorcery",
+			"collector_number": "221",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/64.png"
+			}
+		},
+		{
+			"name": "Snapcaster Mage",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/65.png"
+			}
+		},
+		{
+			"name": "Thundertrap Trainer",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Otter Wizard",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/66.png"
+			}
+		},
+		{
+			"name": "Marauding Mako",
+			"rarity": "uncommon",
+			"mana_cost": "{U/R}",
+			"type": "Creature — Shark Pirate",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/67.png"
+			}
+		},
+		{
+			"name": "Bedlam Reveler",
+			"rarity": "rare",
+			"mana_cost": "{6}{U/R}{U/R}",
+			"type": "Creature — Devil Horror",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/68.png"
+			}
+		},
+		{
+			"name": "Mnemonic Wall",
+			"rarity": "common",
+			"mana_cost": "{4}{U/R}",
+			"type": "Creature — Wall",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/69.png"
+			}
+		},
+		{
+			"name": "Slickshot Lockpicker",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/R}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/70.png"
+			}
+		},
+		{
+			"name": "Eidolon of Blossoms",
+			"rarity": "rare",
+			"mana_cost": "{2}{G/U}{G/U}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/71.png"
+			}
+		},
+		{
+			"name": "Purple-Crystal Crab",
+			"rarity": "common",
+			"mana_cost": "{1}{G/U}",
+			"type": "Creature — Crab",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/72.png"
+			}
+		},
+		{
+			"name": "Ashcoat Bear",
+			"rarity": "common",
+			"mana_cost": "{1}{G/U}",
+			"type": "Creature — Bear",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/73.png"
+			}
+		},
+		{
+			"name": "Carven Caryatid",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/U}{G/U}",
+			"type": "Creature — Spirit",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/74.png"
+			}
+		},
+		{
+			"name": "Octoprophet",
+			"rarity": "common",
+			"mana_cost": "{3}{G/U}",
+			"type": "Creature — Octopus",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/75.png"
+			}
+		},
+		{
+			"name": "Portent",
+			"rarity": "common",
+			"mana_cost": "{G/U}",
+			"type": "Sorcery",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/76.png"
+			}
+		},
+		{
+			"name": "Aquitect's Defenses",
+			"rarity": "common",
+			"mana_cost": "{1}{G/U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/77.png"
+			}
+		},
+		{
+			"name": "Mist-Syndicate Naga",
+			"rarity": "rare",
+			"mana_cost": "{2}{G/U}",
+			"type": "Creature — Snake Ninja",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/78.png"
+			}
+		},
+		{
+			"name": "Reckless Barbarian",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Creature — Dragon Barbarian",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/79.png"
+			}
+		},
+		{
+			"name": "Patron of the Arts",
+			"rarity": "common",
+			"mana_cost": "{2}{B/R}",
+			"type": "Creature — Dragon Noble",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/80.png"
+			}
+		},
+		{
+			"name": "Frenzied Rage",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/81.png"
+			}
+		},
+		{
+			"name": "Fists of the Anvil",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Instant",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/82.png"
+			}
+		},
+		{
+			"name": "Nightshade Stinger",
+			"rarity": "common",
+			"mana_cost": "{B/R}",
+			"type": "Creature — Faerie Rogue",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/83.png"
+			}
+		},
+		{
+			"name": "Twins of Maurer Estate",
+			"rarity": "common",
+			"mana_cost": "{4}{B/R}",
+			"type": "Creature — Vampire",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/84.png"
+			}
+		},
+		{
+			"name": "Sickening Dreams",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "212",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/85.png"
+			}
+		},
+		{
+			"name": "Harvest Pyre",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Instant",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/86.png"
+			}
+		},
+		{
+			"name": "Evincar's Justice",
+			"rarity": "common",
+			"mana_cost": "{2}{B/R}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/87.png"
+			}
+		},
+		{
+			"name": "Final Strike",
+			"rarity": "rare",
+			"mana_cost": "{2}{B/R}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "159",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/88.png"
+			}
+		},
+		{
+			"name": "Corpse Churn",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Instant",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/89.png"
+			}
+		},
+		{
+			"name": "Pestilent Wolf",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Creature — Wolf",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/90.png"
+			}
+		},
+		{
+			"name": "Flesh Burrower",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Creature — Insect",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/91.png"
+			}
+		},
+		{
+			"name": "Jewel-Eyed Cobra",
+			"rarity": "common",
+			"mana_cost": "{2}{B/G}",
+			"type": "Creature — Snake",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/92.png"
+			}
+		},
+		{
+			"name": "Grim Discovery",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Sorcery",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/93.png"
+			}
+		},
+		{
+			"name": "Meltstrider Eulogist",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B/G}",
+			"type": "Creature — Insect Soldier",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/94.png"
+			}
+		},
+		{
+			"name": "Predator Ooze",
+			"rarity": "rare",
+			"mana_cost": "{B/G}{B/G}{B/G}",
+			"type": "Creature — Ooze",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/95.png"
+			}
+		},
+		{
+			"name": "Aspect of Gorgon",
+			"rarity": "common",
+			"mana_cost": "{2}{B/G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/96.png"
+			}
+		},
+		{
+			"name": "Juzám Djinn",
+			"rarity": "rare",
+			"mana_cost": "{2}{B/G}{B/G}",
+			"type": "Creature — Djinn",
+			"collector_number": "132",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/97.png"
+			}
+		},
+		{
+			"name": "Rabid Bite",
+			"rarity": "common",
+			"mana_cost": "{1}{R/G}",
+			"type": "Sorcery",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/98.png"
+			}
+		},
+		{
+			"name": "Rancor",
+			"rarity": "uncommon",
+			"mana_cost": "{R/G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/99.png"
+			}
+		},
+		{
+			"name": "Fear of Being Hunted",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/G}{R/G}",
+			"type": "Enchantment Creature — Nightmare",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/100.png"
+			}
+		},
+		{
+			"name": "Impolite Entrance",
+			"rarity": "uncommon",
+			"mana_cost": "{R/G}",
+			"type": "Sorcery",
+			"collector_number": "206",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/101.png"
+			}
+		},
+		{
+			"name": "Giantfall",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/G}",
+			"type": "Instant",
+			"collector_number": "213",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/102.png"
+			}
+		},
+		{
+			"name": "Quaketusk Boar",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R/G}{R/G}",
+			"type": "Creature — Elemental Boar",
+			"collector_number": "197",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/103.png"
+			}
+		},
+		{
+			"name": "Jewel Thief",
+			"rarity": "common",
+			"mana_cost": "{2}{R/G}",
+			"type": "Creature — Cat Rogue",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/104.png"
+			}
+		},
+		{
+			"name": "Rabid Gnaw",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/G}",
+			"type": "Instant",
+			"collector_number": "214",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/105.png"
+			}
+		},
+		{
+			"name": "Gilt-Leaf's Embrace",
+			"rarity": "common",
+			"mana_cost": "{2}{R/G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/106.png"
+			}
+		},
+		{
+			"name": "Topiary Panther",
+			"rarity": "common",
+			"mana_cost": "{4}{R/G}{R/G}",
+			"type": "Creature — Plant Cat",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/107.png"
+			}
+		},
+		{
+			"name": "Leaf Gilder",
+			"rarity": "common",
+			"mana_cost": "{1}{R/G}",
+			"type": "Creature — Elf Druid",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/108.png"
+			}
+		},
+		{
+			"name": "Wily Goblin",
+			"rarity": "uncommon",
+			"mana_cost": "{R/G}{R/G}",
+			"type": "Creature — Goblin Pirate",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/109.png"
+			}
+		},
+		{
+			"name": "Heroic Intervention",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/W}",
+			"type": "Instant",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/110.png"
+			}
+		},
+		{
+			"name": "Blossoming Defense",
+			"rarity": "uncommon",
+			"mana_cost": "{G/W}",
+			"type": "Instant",
+			"collector_number": "207",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/111.png"
+			}
+		},
+		{
+			"name": "Thrashing Brontodon",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/W}{G/W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/112.png"
+			}
+		},
+		{
+			"name": "Impassioned Orator",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/113.png"
+			}
+		},
+		{
+			"name": "Adamant Will",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Instant",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/114.png"
+			}
+		},
+		{
+			"name": "Hyrax Tower Scout",
+			"rarity": "common",
+			"mana_cost": "{2}{G/W}",
+			"type": "Creature — Human Scout",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/115.png"
+			}
+		},
+		{
+			"name": "Bellowing Aegisaur",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{G/W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "201",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/116.png"
+			}
+		},
+		{
+			"name": "Sunshower Druid",
+			"rarity": "common",
+			"mana_cost": "{G/W}",
+			"type": "Creature — Frog Druid",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/117.png"
+			}
+		},
+		{
+			"name": "Stickytongue Sentinel",
+			"rarity": "common",
+			"mana_cost": "{2}{G/W}",
+			"type": "Creature — Frog Warrior",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/118.png"
+			}
+		},
+		{
+			"name": "Eumidian Terrabotanist",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Insect Druid",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/119.png"
+			}
+		},
+		{
+			"name": "Supply Runners",
+			"rarity": "common",
+			"mana_cost": "{4}{G/W}",
+			"type": "Creature — Dog",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/120.png"
+			}
+		},
+		{
+			"name": "Prosperous Innkeeper",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Halfling Citizen",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/121.png"
+			}
+		},
+		{
+			"name": "Fencing Ace",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/122.png"
+			}
+		},
+		{
+			"name": "Uncaged Fury",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R/W}",
+			"type": "Instant",
+			"collector_number": "222",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/123.png"
+			}
+		},
+		{
+			"name": "Silverblade Paladin",
+			"rarity": "rare",
+			"mana_cost": "{1}{R/W}{R/W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "125",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/124.png"
+			}
+		},
+		{
+			"name": "Fire-Rim Form",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/125.png"
+			}
+		},
+		{
+			"name": "Accorder Paladin",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Human Knight",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/126.png"
+			}
+		},
+		{
+			"name": "Markov Blademaster",
+			"rarity": "rare",
+			"mana_cost": "{1}{R/W}{R/W}",
+			"type": "Creature — Vampire Warrior",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/127.png"
+			}
+		},
+		{
+			"name": "Whiskerquill Scribe",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Mouse Citizen",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/128.png"
+			}
+		},
+		{
+			"name": "Elspeth's Smite",
+			"rarity": "uncommon",
+			"mana_cost": "{R/W}",
+			"type": "Instant",
+			"collector_number": "208",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/129.png"
+			}
+		},
+		{
+			"name": "Coming In Hot",
+			"rarity": "common",
+			"mana_cost": "{R/W}",
+			"type": "Instant",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/130.png"
+			}
+		},
+		{
+			"name": "Inner Struggle",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R/W}",
+			"type": "Instant",
+			"collector_number": "227",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/131.png"
+			}
+		},
+		{
+			"name": "Humble",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/U}",
+			"type": "Instant",
+			"collector_number": "215",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/132.png"
+			}
+		},
+		{
+			"name": "Serra Angel",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W/U}{W/U}",
+			"type": "Creature — Angel Sphinx",
+			"collector_number": "198",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/133.png"
+			}
+		},
+		{
+			"name": "Wrath of God",
+			"rarity": "rare",
+			"mana_cost": "{2}{W/B}{W/B}",
+			"type": "Sorcery",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/134.png"
+			}
+		},
+		{
+			"name": "Drudge Skeletons",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Spirit Skeleton",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/135.png"
+			}
+		},
+		{
+			"name": "Spirit Link",
+			"rarity": "uncommon",
+			"mana_cost": "{W/B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "209",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/136.png"
+			}
+		},
+		{
+			"name": "Sorceress Queen",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/B}{U/B}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/137.png"
+			}
+		},
+		{
+			"name": "Twincast",
+			"rarity": "rare",
+			"mana_cost": "{U/R}{U/R}",
+			"type": "Instant",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/138.png"
+			}
+		},
+		{
+			"name": "Curiosity",
+			"rarity": "uncommon",
+			"mana_cost": "{G/U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "210",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/139.png"
+			}
+		},
+		{
+			"name": "Pestilence",
+			"rarity": "rare",
+			"mana_cost": "{2}{B/R}{B/R}",
+			"type": "Enchantment",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/140.png"
+			}
+		},
+		{
+			"name": "Black Knight",
+			"rarity": "uncommon",
+			"mana_cost": "{B/R}{B/R}",
+			"type": "Creature — Human Knight",
+			"collector_number": "178",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/141.png"
+			}
+		},
+		{
+			"name": "Grizzly Bears",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Creature — Bear",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/142.png"
+			}
+		},
+		{
+			"name": "Recycle",
+			"rarity": "rare",
+			"mana_cost": "{4}{B/G}{B/G}",
+			"type": "Enchantment",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/143.png"
+			}
+		},
+		{
+			"name": "Arrogant Wurm",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R/G}{R/G}",
+			"type": "Creature — Wurm",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/144.png"
+			}
+		},
+		{
+			"name": "Disenchant",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Instant",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/145.png"
+			}
+		},
+		{
+			"name": "Fog",
+			"rarity": "common",
+			"mana_cost": "{G/W}",
+			"type": "Instant",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/146.png"
+			}
+		},
+		{
+			"name": "Tranquility",
+			"rarity": "common",
+			"mana_cost": "{2}{G/W}",
+			"type": "Sorcery",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/147.png"
+			}
+		},
+		{
+			"name": "Glorious Anthem",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/W}{G/W}",
+			"type": "Enchantment",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/148.png"
+			}
+		},
+		{
+			"name": "Seal of Cleansing",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Enchantment",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/149.png"
+			}
+		},
+		{
+			"name": "Veduran Enchantress",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/W}{G/W}",
+			"type": "Creature — Human Druid",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/150.png"
+			}
+		},
+		{
+			"name": "Soul Warden",
+			"rarity": "common",
+			"mana_cost": "{G/W}",
+			"type": "Creature — Elf Cleric",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/151.png"
+			}
+		},
+		{
+			"name": "Healing Salve",
+			"rarity": "common",
+			"mana_cost": "{G/W}",
+			"type": "Instant",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/152.png"
+			}
+		},
+		{
+			"name": "Mycologist",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Human Druid",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/153.png"
+			}
+		},
+		{
+			"name": "Propaganda",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W/U}",
+			"type": "Enchantment",
+			"collector_number": "223",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/154.png"
+			}
+		},
+		{
+			"name": "Give In to Violence",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Instant",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/155.png"
+			}
+		},
+		{
+			"name": "Swift Response",
+			"rarity": "common",
+			"mana_cost": "{1}{W/B}",
+			"type": "Instant",
+			"collector_number": "87",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/156.png"
+			}
+		},
+		{
+			"name": "Strategic Planning",
+			"rarity": "common",
+			"mana_cost": "{1}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/157.png"
+			}
+		},
+		{
+			"name": "Lightning Visionary",
+			"rarity": "common",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Minotaur Shaman",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/158.png"
+			}
+		},
+		{
+			"name": "Plated Slagwurm",
+			"rarity": "rare",
+			"mana_cost": "{4}{G/U}{G/U}{G/U}",
+			"type": "Creature — Wurm",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/159.png"
+			}
+		},
+		{
+			"name": "Boggart Brute",
+			"rarity": "common",
+			"mana_cost": "{2}{B/R}",
+			"type": "Creature — Goblin Warrior",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/160.png"
+			}
+		},
+		{
+			"name": "Flowstone Infusion",
+			"rarity": "common",
+			"mana_cost": "{B/R}",
+			"type": "Instant",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/161.png"
+			}
+		},
+		{
+			"name": "Rain of Embers",
+			"rarity": "common",
+			"mana_cost": "{1}{B/R}",
+			"type": "Sorcery",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/162.png"
+			}
+		},
+		{
+			"name": "Bladebrand",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Instant",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/163.png"
+			}
+		},
+		{
+			"name": "Offer Immortality",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Instant",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/164.png"
+			}
+		},
+		{
+			"name": "Uktabi Orangutan",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R/G}",
+			"type": "Creature — Ape",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/165.png"
+			}
+		},
+		{
+			"name": "Alpine Watchdog",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Dog",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/166.png"
+			}
+		},
+		{
+			"name": "Wall of Blossoms",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Plant Wall",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/167.png"
+			}
+		},
+		{
+			"name": "Crusader of Odric",
+			"rarity": "common",
+			"mana_cost": "{2}{G/W}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/168.png"
+			}
+		},
+		{
+			"name": "Inspiring Roar",
+			"rarity": "common",
+			"mana_cost": "{3}{G/W}",
+			"type": "Sorcery",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/169.png"
+			}
+		},
+		{
+			"name": "Rot Shambler",
+			"rarity": "common",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Fungus",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/170.png"
+			}
+		},
+		{
+			"name": "Sanguinary Mage",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Vampire Wizard",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/171.png"
+			}
+		},
+		{
+			"name": "Thunder Strike",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Instant",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/172.png"
+			}
+		},
+		{
+			"name": "Aven Interrupter",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/U}{W/U}",
+			"type": "Creature — Bird Rogue",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/173.png"
+			}
+		},
+		{
+			"name": "Dour Port-Mage",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/U}",
+			"type": "Creature — Frog Wizard",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/174.png"
+			}
+		},
+		{
+			"name": "Reality Shift",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/U}",
+			"type": "Instant",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/175.png"
+			}
+		},
+		{
+			"name": "Hithlain Knots",
+			"rarity": "common",
+			"mana_cost": "{1}{W/U}",
+			"type": "Instant",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/176.png"
+			}
+		},
+		{
+			"name": "Starnheim Courser",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Pegasus",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/177.png"
+			}
+		},
+		{
+			"name": "Galadriel's Dismissal",
+			"rarity": "rare",
+			"mana_cost": "{W/U}",
+			"type": "Instant",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/178.png"
+			}
+		},
+		{
+			"name": "Restoration Angel",
+			"rarity": "rare",
+			"mana_cost": "{3}{W/U}",
+			"type": "Creature — Angel",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/179.png"
+			}
+		},
+		{
+			"name": "Get Lost",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/B}",
+			"type": "Instant",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/180.png"
+			}
+		},
+		{
+			"name": "Deep-Cavern Bat",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Bat",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/181.png"
+			}
+		},
+		{
+			"name": "Damning Verdict",
+			"rarity": "rare",
+			"mana_cost": "{3}{W/B}{W/B}",
+			"type": "Sorcery",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/182.png"
+			}
+		},
+		{
+			"name": "Remorseful Cleric",
+			"rarity": "rare",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Spirit Cleric",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/183.png"
+			}
+		},
+		{
+			"name": "Kitesail Freebooter",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/B}",
+			"type": "Creature — Human Pirate",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/184.png"
+			}
+		},
+		{
+			"name": "Deep Analysis",
+			"rarity": "common",
+			"mana_cost": "{3}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/185.png"
+			}
+		},
+		{
+			"name": "Tormented Soul",
+			"rarity": "common",
+			"mana_cost": "{U/B}",
+			"type": "Creature — Spirit",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/186.png"
+			}
+		},
+		{
+			"name": "Marang River Prowler",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "193",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/187.png"
+			}
+		},
+		{
+			"name": "Nasty End",
+			"rarity": "common",
+			"mana_cost": "{1}{U/B}",
+			"type": "Instant",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/188.png"
+			}
+		},
+		{
+			"name": "Twilight Diviner",
+			"rarity": "rare",
+			"mana_cost": "{2}{U/B}",
+			"type": "Creature — Elf Cleric",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/189.png"
+			}
+		},
+		{
+			"name": "Stolen Goods",
+			"rarity": "rare",
+			"mana_cost": "{3}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/190.png"
+			}
+		},
+		{
+			"name": "Dark Bargain",
+			"rarity": "common",
+			"mana_cost": "{3}{U/B}",
+			"type": "Instant",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/191.png"
+			}
+		},
+		{
+			"name": "Marshland Bloodcaster",
+			"rarity": "rare",
+			"mana_cost": "{4}{U/B}",
+			"type": "Creature — Vampire Warlock",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/192.png"
+			}
+		},
+		{
+			"name": "Harmonic Prodigy",
+			"rarity": "rare",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/193.png"
+			}
+		},
+		{
+			"name": "Forgotten Creation",
+			"rarity": "rare",
+			"mana_cost": "{3}{U/R}",
+			"type": "Creature — Zombie Horror",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/194.png"
+			}
+		},
+		{
+			"name": "Crackling Spellslinger",
+			"rarity": "rare",
+			"mana_cost": "{3}{U/R}{U/R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/195.png"
+			}
+		},
+		{
+			"name": "Willbender",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U/R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "182",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/196.png"
+			}
+		},
+		{
+			"name": "Sorceress's Schemes",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U/R}",
+			"type": "Sorcery",
+			"collector_number": "228",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/197.png"
+			}
+		},
+		{
+			"name": "Coastal Piracy",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G/U}{G/U}",
+			"type": "Enchantment",
+			"collector_number": "229",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/198.png"
+			}
+		},
+		{
+			"name": "Snake Umbra",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G/U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "224",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/199.png"
+			}
+		},
+		{
+			"name": "Bramble Sovereign",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G/U}{G/U}",
+			"type": "Creature — Dryad",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/200.png"
+			}
+		},
+		{
+			"name": "Deepglow Skate",
+			"rarity": "rare",
+			"mana_cost": "{4}{G/U}",
+			"type": "Creature — Fish",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/201.png"
+			}
+		},
+		{
+			"name": "Soul's Majesty",
+			"rarity": "rare",
+			"mana_cost": "{4}{G/U}",
+			"type": "Sorcery",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/202.png"
+			}
+		},
+		{
+			"name": "Benefactor's Draught",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/U}",
+			"type": "Instant",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/203.png"
+			}
+		},
+		{
+			"name": "Up the Beanstalk",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/U}",
+			"type": "Enchantment",
+			"collector_number": "217",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/204.png"
+			}
+		},
+		{
+			"name": "Demanding Dragon",
+			"rarity": "rare",
+			"mana_cost": "{3}{B/R}{B/R}",
+			"type": "Creature — Dragon",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/205.png"
+			}
+		},
+		{
+			"name": "Impulsive Pilferer",
+			"rarity": "common",
+			"mana_cost": "{B/R}",
+			"type": "Creature — Goblin Pirate",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/206.png"
+			}
+		},
+		{
+			"name": "Neheb, the Eternal",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B/R}{B/R}",
+			"type": "Legendary Creature — Zombie Minotaur Warrior",
+			"collector_number": "109",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/207.png"
+			}
+		},
+		{
+			"name": "Sticky Fingers",
+			"rarity": "common",
+			"mana_cost": "{B/R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/208.png"
+			}
+		},
+		{
+			"name": "Fynn, the Fangbearer",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B/G}",
+			"type": "Legendary Creature — Human Warrior",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/209.png"
+			}
+		},
+		{
+			"name": "Golgari Grave-Troll",
+			"rarity": "rare",
+			"mana_cost": "{4}{B/G}",
+			"type": "Creature — Troll Skeleton",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/210.png"
+			}
+		},
+		{
+			"name": "Scavenging Ooze",
+			"rarity": "rare",
+			"mana_cost": "{1}{B/G}",
+			"type": "Creature — Ooze",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/211.png"
+			}
+		},
+		{
+			"name": "Momentous Fall",
+			"rarity": "rare",
+			"mana_cost": "{2}{B/G}{B/G}",
+			"type": "Instant",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/212.png"
+			}
+		},
+		{
+			"name": "Frenzied Baloth",
+			"rarity": "rare",
+			"mana_cost": "{R/G}{R/G}",
+			"type": "Creature — Beast",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/213.png"
+			}
+		},
+		{
+			"name": "Sunset Strikemaster",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/G}",
+			"type": "Creature — Human Monk",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/214.png"
+			}
+		},
+		{
+			"name": "Surly Badgersaur",
+			"rarity": "rare",
+			"mana_cost": "{3}{R/G}",
+			"type": "Creature — Badger Dinosaur",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/215.png"
+			}
+		},
+		{
+			"name": "Beastcaller Savant",
+			"rarity": "rare",
+			"mana_cost": "{1}{R/G}",
+			"type": "Creature — Elf Shaman Ally",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/216.png"
+			}
+		},
+		{
+			"name": "Surrak and Goreclaw",
+			"rarity": "rare",
+			"mana_cost": "{4}{R/G}{R/G}",
+			"type": "Legendary Creature — Human Bear",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/217.png"
+			}
+		},
+		{
+			"name": "Cathars' Crusade",
+			"rarity": "rare",
+			"mana_cost": "{3}{G/W}{G/W}",
+			"type": "Enchantment",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/218.png"
+			}
+		},
+		{
+			"name": "Generous Gift",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G/W}",
+			"type": "Instant",
+			"collector_number": "225",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/219.png"
+			}
+		},
+		{
+			"name": "Dusk Legion Duelist",
+			"rarity": "rare",
+			"mana_cost": "{1}{G/W}",
+			"type": "Creature — Vampire Soldier",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/220.png"
+			}
+		},
+		{
+			"name": "Nykthos Paragon",
+			"rarity": "rare",
+			"mana_cost": "{4}{G/W}{G/W}",
+			"type": "Enchantment Creature — Human Soldier",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/221.png"
+			}
+		},
+		{
+			"name": "Verdant Sun's Avatar",
+			"rarity": "rare",
+			"mana_cost": "{5}{G/W}{G/W}",
+			"type": "Creature — Dinosaur Avatar",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/222.png"
+			}
+		},
+		{
+			"name": "Well Rested",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G/W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "218",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/223.png"
+			}
+		},
+		{
+			"name": "Adorned Pouncer",
+			"rarity": "rare",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Cat",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/224.png"
+			}
+		},
+		{
+			"name": "Battle Mastery",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R/W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "226",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/225.png"
+			}
+		},
+		{
+			"name": "Goring Ceratops",
+			"rarity": "rare",
+			"mana_cost": "{5}{R/W}{R/W}",
+			"type": "Creature — Dinosaur",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/226.png"
+			}
+		},
+		{
+			"name": "Terror of Mount Velus",
+			"rarity": "rare",
+			"mana_cost": "{5}{R/W}{R/W}",
+			"type": "Creature — Dragon",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/227.png"
+			}
+		},
+		{
+			"name": "Dual-Sun Technique",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R/W}",
+			"type": "Instant",
+			"collector_number": "219",
+			"image_uris": {
+				"en": "https://mymaloney.github.io/sets/HYM-files/img/228.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Wheel of Fortune
+	2 Containment Priest
+	2 Dark Impostor
+	2 Serendib Efreet
+	1 Naru Meha, Master Wizard
+	2 Shunt
+	2 Narset's Reversal
+	1 Sphinx of Forgotten Lore
+	2 Reiterate
+	2 Wild Ricochet
+	1 Snapcaster Mage
+	2 Thundertrap Trainer
+	2 Bedlam Reveler
+	2 Eidolon of Blossoms
+	2 Mist-Syndicate Naga
+	2 Final Strike
+	2 Predator Ooze
+	2 Juzám Djinn
+	2 Heroic Intervention
+	2 Silverblade Paladin
+	2 Markov Blademaster
+	2 Wrath of God
+	2 Sorceress Queen
+	2 Twincast
+	2 Pestilence
+	2 Recycle
+	2 Glorious Anthem
+	2 Veduran Enchantress
+	2 Mycologist
+	2 Plated Slagwurm
+	2 Aven Interrupter
+	2 Dour Port-Mage
+	2 Galadriel's Dismissal
+	2 Restoration Angel
+	2 Get Lost
+	2 Damning Verdict
+	2 Remorseful Cleric
+	2 Twilight Diviner
+	2 Stolen Goods
+	2 Marshland Bloodcaster
+	2 Harmonic Prodigy
+	2 Forgotten Creation
+	2 Crackling Spellslinger
+	1 Bramble Sovereign
+	2 Deepglow Skate
+	2 Soul's Majesty
+	2 Benefactor's Draught
+	2 Demanding Dragon
+	1 Neheb, the Eternal
+	2 Golgari Grave-Troll
+	2 Scavenging Ooze
+	2 Momentous Fall
+	2 Frenzied Baloth
+	2 Surly Badgersaur
+	2 Beastcaller Savant
+	2 Surrak and Goreclaw
+	2 Cathars' Crusade
+	2 Dusk Legion Duelist
+	2 Nykthos Paragon
+	2 Verdant Sun's Avatar
+	2 Adorned Pouncer
+	2 Goring Ceratops
+	2 Terror of Mount Velus
+[uncommon(3)]
+	4 Pyroclasm
+	4 Dark Ritual
+	4 Fireball
+	4 Nightveil Sprite
+	4 Quickling
+	4 Fiend Hunter
+	4 Ajani's Pridemate
+	4 Helping Hand
+	4 Healer's Flock
+	4 Abzan Battle Priest
+	4 Minion's Return
+	4 Phantasmal Dragon
+	4 Il Mheg Pixie
+	4 Rapacious Dragon
+	4 Daring Waverider
+	4 Shreds of Sanity
+	4 Marauding Mako
+	4 Slickshot Lockpicker
+	4 Carven Caryatid
+	4 Sickening Dreams
+	4 Meltstrider Eulogist
+	4 Rancor
+	4 Fear of Being Hunted
+	4 Impolite Entrance
+	4 Giantfall
+	4 Quaketusk Boar
+	4 Rabid Gnaw
+	4 Wily Goblin
+	4 Blossoming Defense
+	4 Thrashing Brontodon
+	4 Bellowing Aegisaur
+	4 Eumidian Terrabotanist
+	4 Prosperous Innkeeper
+	4 Fencing Ace
+	4 Uncaged Fury
+	4 Accorder Paladin
+	4 Elspeth's Smite
+	4 Inner Struggle
+	4 Humble
+	4 Serra Angel
+	4 Spirit Link
+	4 Curiosity
+	4 Black Knight
+	4 Arrogant Wurm
+	4 Propaganda
+	4 Uktabi Orangutan
+	4 Wall of Blossoms
+	4 Reality Shift
+	4 Deep-Cavern Bat
+	4 Kitesail Freebooter
+	4 Marang River Prowler
+	4 Willbender
+	4 Sorceress's Schemes
+	4 Coastal Piracy
+	4 Snake Umbra
+	4 Up the Beanstalk
+	4 Fynn, the Fangbearer
+	4 Sunset Strikemaster
+	4 Generous Gift
+	4 Well Rested
+	4 Battle Mastery
+	4 Dual-Sun Technique
+[common(6)]
+	8 Savannah Lions
+	8 Raise the Alarm
+	8 Trumpet Blast
+	8 Child of Night
+	8 Pacifism
+	8 Cloudshift
+	8 Goldmeadow Harrier
+	8 Divination
+	8 Wind Drake
+	8 Careful Study
+	8 Impulse
+	8 Elvish Visionary
+	8 Dive Down
+	8 Carnophage
+	8 Llanowar Elves
+	8 Raise Dead
+	8 Typhoid Rats
+	8 Shatter
+	8 Centaur Courser
+	8 Kor Skyfisher
+	8 Frost Trickster
+	8 Pegasus Courser
+	8 Cloudkin Seer
+	8 Segovian Angel
+	8 Iguana Parrot
+	8 Wingcrafter
+	8 Healer's Hawk
+	8 Suture Priest
+	8 Take Up the Shield
+	8 Gavony Unhallowed
+	8 Red Room Recruit
+	8 Advanced Stitchwing
+	8 Scattered Thoughts
+	8 Nagging Thoughts
+	8 Ardent Elementalist
+	8 Rummaging Goblin
+	8 Burning Prophet
+	8 Sailor of Means
+	8 Nimble Thopterist
+	8 Mnemonic Wall
+	8 Purple-Crystal Crab
+	8 Ashcoat Bear
+	8 Octoprophet
+	8 Portent
+	8 Aquitect's Defenses
+	8 Reckless Barbarian
+	8 Patron of the Arts
+	8 Frenzied Rage
+	8 Fists of the Anvil
+	8 Nightshade Stinger
+	8 Twins of Maurer Estate
+	8 Harvest Pyre
+	8 Evincar's Justice
+	8 Corpse Churn
+	8 Pestilent Wolf
+	8 Flesh Burrower
+	8 Jewel-Eyed Cobra
+	8 Grim Discovery
+	8 Aspect of Gorgon
+	8 Rabid Bite
+	8 Jewel Thief
+	8 Gilt-Leaf's Embrace
+	8 Topiary Panther
+	8 Leaf Gilder
+	8 Impassioned Orator
+	8 Adamant Will
+	8 Hyrax Tower Scout
+	8 Sunshower Druid
+	8 Stickytongue Sentinel
+	8 Supply Runners
+	8 Fire-Rim Form
+	8 Whiskerquill Scribe
+	8 Coming In Hot
+	8 Drudge Skeletons
+	8 Grizzly Bears
+	8 Disenchant
+	8 Fog
+	8 Tranquility
+	8 Seal of Cleansing
+	8 Soul Warden
+	8 Healing Salve
+	8 Give In to Violence
+	8 Swift Response
+	8 Strategic Planning
+	8 Lightning Visionary
+	8 Boggart Brute
+	8 Flowstone Infusion
+	8 Rain of Embers
+	8 Bladebrand
+	8 Offer Immortality
+	8 Alpine Watchdog
+	8 Crusader of Odric
+	8 Inspiring Roar
+	8 Rot Shambler
+	8 Sanguinary Mage
+	8 Thunder Strike
+	8 Hithlain Knots
+	8 Starnheim Courser
+	8 Deep Analysis
+	8 Tormented Soul
+	8 Nasty End
+	8 Dark Bargain
+	8 Impulsive Pilferer
+	8 Sticky Fingers
+[common | masterpiece(1)]
+	8 Savannah Lions
+	8 Raise the Alarm
+	8 Trumpet Blast
+	8 Child of Night
+	8 Pacifism
+	8 Cloudshift
+	8 Goldmeadow Harrier
+	8 Divination
+	8 Wind Drake
+	8 Careful Study
+	8 Impulse
+	8 Elvish Visionary
+	8 Dive Down
+	8 Carnophage
+	8 Llanowar Elves
+	8 Raise Dead
+	8 Typhoid Rats
+	8 Shatter
+	8 Centaur Courser
+	8 Kor Skyfisher
+	8 Frost Trickster
+	8 Pegasus Courser
+	8 Cloudkin Seer
+	8 Segovian Angel
+	8 Iguana Parrot
+	8 Wingcrafter
+	8 Healer's Hawk
+	8 Suture Priest
+	8 Take Up the Shield
+	8 Gavony Unhallowed
+	8 Red Room Recruit
+	8 Advanced Stitchwing
+	8 Scattered Thoughts
+	8 Nagging Thoughts
+	8 Ardent Elementalist
+	8 Rummaging Goblin
+	8 Burning Prophet
+	8 Sailor of Means
+	8 Nimble Thopterist
+	8 Mnemonic Wall
+	8 Purple-Crystal Crab
+	8 Ashcoat Bear
+	8 Octoprophet
+	8 Portent
+	8 Aquitect's Defenses
+	8 Reckless Barbarian
+	8 Patron of the Arts
+	8 Frenzied Rage
+	8 Fists of the Anvil
+	8 Nightshade Stinger
+	8 Twins of Maurer Estate
+	8 Harvest Pyre
+	8 Evincar's Justice
+	8 Corpse Churn
+	8 Pestilent Wolf
+	8 Flesh Burrower
+	8 Jewel-Eyed Cobra
+	8 Grim Discovery
+	8 Aspect of Gorgon
+	8 Rabid Bite
+	8 Jewel Thief
+	8 Gilt-Leaf's Embrace
+	8 Topiary Panther
+	8 Leaf Gilder
+	8 Impassioned Orator
+	8 Adamant Will
+	8 Hyrax Tower Scout
+	8 Sunshower Druid
+	8 Stickytongue Sentinel
+	8 Supply Runners
+	8 Fire-Rim Form
+	8 Whiskerquill Scribe
+	8 Coming In Hot
+	8 Drudge Skeletons
+	8 Grizzly Bears
+	8 Disenchant
+	8 Fog
+	8 Tranquility
+	8 Seal of Cleansing
+	8 Soul Warden
+	8 Healing Salve
+	8 Give In to Violence
+	8 Swift Response
+	8 Strategic Planning
+	8 Lightning Visionary
+	8 Boggart Brute
+	8 Flowstone Infusion
+	8 Rain of Embers
+	8 Bladebrand
+	8 Offer Immortality
+	8 Alpine Watchdog
+	8 Crusader of Odric
+	8 Inspiring Roar
+	8 Rot Shambler
+	8 Sanguinary Mage
+	8 Thunder Strike
+	8 Hithlain Knots
+	8 Starnheim Courser
+	8 Deep Analysis
+	8 Tormented Soul
+	8 Nasty End
+	8 Dark Bargain
+	8 Impulsive Pilferer
+	8 Sticky Fingers
+[foil(1)]
+	12 Savannah Lions
+	12 Raise the Alarm
+	12 Trumpet Blast
+	12 Child of Night
+	12 Pacifism
+	12 Cloudshift
+	12 Goldmeadow Harrier
+	12 Divination
+	12 Wind Drake
+	12 Careful Study
+	2 Wheel of Fortune
+	12 Impulse
+	12 Elvish Visionary
+	12 Dive Down
+	6 Pyroclasm
+	6 Dark Ritual
+	6 Fireball
+	12 Carnophage
+	12 Llanowar Elves
+	12 Raise Dead
+	12 Typhoid Rats
+	12 Shatter
+	12 Centaur Courser
+	12 Kor Skyfisher
+	2 Containment Priest
+	12 Frost Trickster
+	12 Pegasus Courser
+	12 Cloudkin Seer
+	12 Segovian Angel
+	12 Iguana Parrot
+	6 Nightveil Sprite
+	12 Wingcrafter
+	6 Quickling
+	6 Fiend Hunter
+	12 Healer's Hawk
+	6 Ajani's Pridemate
+	6 Helping Hand
+	12 Suture Priest
+	6 Healer's Flock
+	12 Take Up the Shield
+	12 Gavony Unhallowed
+	12 Red Room Recruit
+	6 Abzan Battle Priest
+	6 Minion's Return
+	6 Phantasmal Dragon
+	6 Il Mheg Pixie
+	12 Advanced Stitchwing
+	12 Scattered Thoughts
+	2 Dark Impostor
+	12 Nagging Thoughts
+	2 Serendib Efreet
+	6 Rapacious Dragon
+	12 Ardent Elementalist
+	1 Naru Meha, Master Wizard
+	2 Shunt
+	2 Narset's Reversal
+	12 Rummaging Goblin
+	1 Sphinx of Forgotten Lore
+	6 Daring Waverider
+	12 Burning Prophet
+	12 Sailor of Means
+	2 Reiterate
+	2 Wild Ricochet
+	12 Nimble Thopterist
+	6 Shreds of Sanity
+	1 Snapcaster Mage
+	2 Thundertrap Trainer
+	6 Marauding Mako
+	2 Bedlam Reveler
+	12 Mnemonic Wall
+	6 Slickshot Lockpicker
+	2 Eidolon of Blossoms
+	12 Purple-Crystal Crab
+	12 Ashcoat Bear
+	6 Carven Caryatid
+	12 Octoprophet
+	12 Portent
+	12 Aquitect's Defenses
+	2 Mist-Syndicate Naga
+	12 Reckless Barbarian
+	12 Patron of the Arts
+	12 Frenzied Rage
+	12 Fists of the Anvil
+	12 Nightshade Stinger
+	12 Twins of Maurer Estate
+	6 Sickening Dreams
+	12 Harvest Pyre
+	12 Evincar's Justice
+	2 Final Strike
+	12 Corpse Churn
+	12 Pestilent Wolf
+	12 Flesh Burrower
+	12 Jewel-Eyed Cobra
+	12 Grim Discovery
+	6 Meltstrider Eulogist
+	2 Predator Ooze
+	12 Aspect of Gorgon
+	2 Juzám Djinn
+	12 Rabid Bite
+	6 Rancor
+	6 Fear of Being Hunted
+	6 Impolite Entrance
+	6 Giantfall
+	6 Quaketusk Boar
+	12 Jewel Thief
+	6 Rabid Gnaw
+	12 Gilt-Leaf's Embrace
+	12 Topiary Panther
+	12 Leaf Gilder
+	6 Wily Goblin
+	2 Heroic Intervention
+	6 Blossoming Defense
+	6 Thrashing Brontodon
+	12 Impassioned Orator
+	12 Adamant Will
+	12 Hyrax Tower Scout
+	6 Bellowing Aegisaur
+	12 Sunshower Druid
+	12 Stickytongue Sentinel
+	6 Eumidian Terrabotanist
+	12 Supply Runners
+	6 Prosperous Innkeeper
+	6 Fencing Ace
+	6 Uncaged Fury
+	2 Silverblade Paladin
+	12 Fire-Rim Form
+	6 Accorder Paladin
+	2 Markov Blademaster
+	12 Whiskerquill Scribe
+	6 Elspeth's Smite
+	12 Coming In Hot
+	6 Inner Struggle
+	6 Humble
+	6 Serra Angel
+	2 Wrath of God
+	12 Drudge Skeletons
+	6 Spirit Link
+	2 Sorceress Queen
+	2 Twincast
+	6 Curiosity
+	2 Pestilence
+	6 Black Knight
+	12 Grizzly Bears
+	2 Recycle
+	6 Arrogant Wurm
+	12 Disenchant
+	12 Fog
+	12 Tranquility
+	2 Glorious Anthem
+	12 Seal of Cleansing
+	2 Veduran Enchantress
+	12 Soul Warden
+	12 Healing Salve
+	2 Mycologist
+	6 Propaganda
+	12 Give In to Violence
+	12 Swift Response
+	12 Strategic Planning
+	12 Lightning Visionary
+	2 Plated Slagwurm
+	12 Boggart Brute
+	12 Flowstone Infusion
+	12 Rain of Embers
+	12 Bladebrand
+	12 Offer Immortality
+	6 Uktabi Orangutan
+	12 Alpine Watchdog
+	6 Wall of Blossoms
+	12 Crusader of Odric
+	12 Inspiring Roar
+	12 Rot Shambler
+	12 Sanguinary Mage
+	12 Thunder Strike
+	2 Aven Interrupter
+	2 Dour Port-Mage
+	6 Reality Shift
+	12 Hithlain Knots
+	12 Starnheim Courser
+	2 Galadriel's Dismissal
+	2 Restoration Angel
+	2 Get Lost
+	6 Deep-Cavern Bat
+	2 Damning Verdict
+	2 Remorseful Cleric
+	6 Kitesail Freebooter
+	12 Deep Analysis
+	12 Tormented Soul
+	6 Marang River Prowler
+	12 Nasty End
+	2 Twilight Diviner
+	2 Stolen Goods
+	12 Dark Bargain
+	2 Marshland Bloodcaster
+	2 Harmonic Prodigy
+	2 Forgotten Creation
+	2 Crackling Spellslinger
+	6 Willbender
+	6 Sorceress's Schemes
+	6 Coastal Piracy
+	6 Snake Umbra
+	1 Bramble Sovereign
+	2 Deepglow Skate
+	2 Soul's Majesty
+	2 Benefactor's Draught
+	6 Up the Beanstalk
+	2 Demanding Dragon
+	12 Impulsive Pilferer
+	1 Neheb, the Eternal
+	12 Sticky Fingers
+	6 Fynn, the Fangbearer
+	2 Golgari Grave-Troll
+	2 Scavenging Ooze
+	2 Momentous Fall
+	2 Frenzied Baloth
+	6 Sunset Strikemaster
+	2 Surly Badgersaur
+	2 Beastcaller Savant
+	2 Surrak and Goreclaw
+	2 Cathars' Crusade
+	6 Generous Gift
+	2 Dusk Legion Duelist
+	2 Nykthos Paragon
+	2 Verdant Sun's Avatar
+	6 Well Rested
+	2 Adorned Pouncer
+	6 Battle Mastery
+	2 Goring Ceratops
+	2 Terror of Mount Velus
+	6 Dual-Sun Technique
+[wildcard(1)]
+	6 Savannah Lions
+	6 Raise the Alarm
+	6 Trumpet Blast
+	6 Child of Night
+	6 Pacifism
+	6 Cloudshift
+	6 Goldmeadow Harrier
+	6 Divination
+	6 Wind Drake
+	6 Careful Study
+	7 Wheel of Fortune
+	6 Impulse
+	6 Elvish Visionary
+	6 Dive Down
+	15 Pyroclasm
+	15 Dark Ritual
+	15 Fireball
+	6 Carnophage
+	6 Llanowar Elves
+	6 Raise Dead
+	6 Typhoid Rats
+	6 Shatter
+	6 Centaur Courser
+	6 Kor Skyfisher
+	7 Containment Priest
+	6 Frost Trickster
+	6 Pegasus Courser
+	6 Cloudkin Seer
+	6 Segovian Angel
+	6 Iguana Parrot
+	15 Nightveil Sprite
+	6 Wingcrafter
+	15 Quickling
+	15 Fiend Hunter
+	6 Healer's Hawk
+	15 Ajani's Pridemate
+	15 Helping Hand
+	6 Suture Priest
+	15 Healer's Flock
+	6 Take Up the Shield
+	6 Gavony Unhallowed
+	6 Red Room Recruit
+	15 Abzan Battle Priest
+	15 Minion's Return
+	15 Phantasmal Dragon
+	15 Il Mheg Pixie
+	6 Advanced Stitchwing
+	6 Scattered Thoughts
+	7 Dark Impostor
+	6 Nagging Thoughts
+	7 Serendib Efreet
+	15 Rapacious Dragon
+	6 Ardent Elementalist
+	4 Naru Meha, Master Wizard
+	7 Shunt
+	7 Narset's Reversal
+	6 Rummaging Goblin
+	4 Sphinx of Forgotten Lore
+	15 Daring Waverider
+	6 Burning Prophet
+	6 Sailor of Means
+	7 Reiterate
+	7 Wild Ricochet
+	6 Nimble Thopterist
+	15 Shreds of Sanity
+	4 Snapcaster Mage
+	7 Thundertrap Trainer
+	15 Marauding Mako
+	7 Bedlam Reveler
+	6 Mnemonic Wall
+	15 Slickshot Lockpicker
+	7 Eidolon of Blossoms
+	6 Purple-Crystal Crab
+	6 Ashcoat Bear
+	15 Carven Caryatid
+	6 Octoprophet
+	6 Portent
+	6 Aquitect's Defenses
+	7 Mist-Syndicate Naga
+	6 Reckless Barbarian
+	6 Patron of the Arts
+	6 Frenzied Rage
+	6 Fists of the Anvil
+	6 Nightshade Stinger
+	6 Twins of Maurer Estate
+	15 Sickening Dreams
+	6 Harvest Pyre
+	6 Evincar's Justice
+	7 Final Strike
+	6 Corpse Churn
+	6 Pestilent Wolf
+	6 Flesh Burrower
+	6 Jewel-Eyed Cobra
+	6 Grim Discovery
+	15 Meltstrider Eulogist
+	7 Predator Ooze
+	6 Aspect of Gorgon
+	7 Juzám Djinn
+	6 Rabid Bite
+	15 Rancor
+	15 Fear of Being Hunted
+	15 Impolite Entrance
+	15 Giantfall
+	15 Quaketusk Boar
+	6 Jewel Thief
+	15 Rabid Gnaw
+	6 Gilt-Leaf's Embrace
+	6 Topiary Panther
+	6 Leaf Gilder
+	15 Wily Goblin
+	7 Heroic Intervention
+	15 Blossoming Defense
+	15 Thrashing Brontodon
+	6 Impassioned Orator
+	6 Adamant Will
+	6 Hyrax Tower Scout
+	15 Bellowing Aegisaur
+	6 Sunshower Druid
+	6 Stickytongue Sentinel
+	15 Eumidian Terrabotanist
+	6 Supply Runners
+	15 Prosperous Innkeeper
+	15 Fencing Ace
+	15 Uncaged Fury
+	7 Silverblade Paladin
+	6 Fire-Rim Form
+	15 Accorder Paladin
+	7 Markov Blademaster
+	6 Whiskerquill Scribe
+	15 Elspeth's Smite
+	6 Coming In Hot
+	15 Inner Struggle
+	15 Humble
+	15 Serra Angel
+	7 Wrath of God
+	6 Drudge Skeletons
+	15 Spirit Link
+	7 Sorceress Queen
+	7 Twincast
+	15 Curiosity
+	7 Pestilence
+	15 Black Knight
+	6 Grizzly Bears
+	7 Recycle
+	15 Arrogant Wurm
+	6 Disenchant
+	6 Fog
+	6 Tranquility
+	7 Glorious Anthem
+	6 Seal of Cleansing
+	7 Veduran Enchantress
+	6 Soul Warden
+	6 Healing Salve
+	7 Mycologist
+	15 Propaganda
+	6 Give In to Violence
+	6 Swift Response
+	6 Strategic Planning
+	6 Lightning Visionary
+	7 Plated Slagwurm
+	6 Boggart Brute
+	6 Flowstone Infusion
+	6 Rain of Embers
+	6 Bladebrand
+	6 Offer Immortality
+	15 Uktabi Orangutan
+	6 Alpine Watchdog
+	15 Wall of Blossoms
+	6 Crusader of Odric
+	6 Inspiring Roar
+	6 Rot Shambler
+	6 Sanguinary Mage
+	6 Thunder Strike
+	7 Aven Interrupter
+	7 Dour Port-Mage
+	15 Reality Shift
+	6 Hithlain Knots
+	6 Starnheim Courser
+	7 Galadriel's Dismissal
+	7 Restoration Angel
+	7 Get Lost
+	15 Deep-Cavern Bat
+	7 Damning Verdict
+	7 Remorseful Cleric
+	15 Kitesail Freebooter
+	6 Deep Analysis
+	6 Tormented Soul
+	15 Marang River Prowler
+	6 Nasty End
+	7 Twilight Diviner
+	7 Stolen Goods
+	6 Dark Bargain
+	7 Marshland Bloodcaster
+	7 Harmonic Prodigy
+	7 Forgotten Creation
+	7 Crackling Spellslinger
+	15 Willbender
+	15 Sorceress's Schemes
+	15 Coastal Piracy
+	15 Snake Umbra
+	4 Bramble Sovereign
+	7 Deepglow Skate
+	7 Soul's Majesty
+	7 Benefactor's Draught
+	15 Up the Beanstalk
+	7 Demanding Dragon
+	6 Impulsive Pilferer
+	4 Neheb, the Eternal
+	6 Sticky Fingers
+	15 Fynn, the Fangbearer
+	7 Golgari Grave-Troll
+	7 Scavenging Ooze
+	7 Momentous Fall
+	7 Frenzied Baloth
+	15 Sunset Strikemaster
+	7 Surly Badgersaur
+	7 Beastcaller Savant
+	7 Surrak and Goreclaw
+	7 Cathars' Crusade
+	15 Generous Gift
+	7 Dusk Legion Duelist
+	7 Nykthos Paragon
+	7 Verdant Sun's Avatar
+	15 Well Rested
+	7 Adorned Pouncer
+	15 Battle Mastery
+	7 Goring Ceratops
+	7 Terror of Mount Velus
+	15 Dual-Sun Technique
